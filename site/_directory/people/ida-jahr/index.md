@@ -16,7 +16,7 @@ roles:
 - Deputy Director
 urls:
   personal_website: ''
-  institutional_website: ''
+  institutional_website: https://www.inn.no/english/find-an-employee/ida-jahr.html
   github: ''
   linkedin: ''
   orcid: https://orcid.org/0009-0005-5622-0074

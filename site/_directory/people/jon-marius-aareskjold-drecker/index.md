@@ -35,7 +35,7 @@ roles:
 - Work Package Leader
 urls:
   personal_website: ''
-  institutional_website: ''
+  institutional_website: https://en.uit.no/ansatte/person?p_document_id=93949&p_dimension_id=88175
   github: ''
   linkedin: ''
   orcid: https://orcid.org/0009-0000-9188-0557

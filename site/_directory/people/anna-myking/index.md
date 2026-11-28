@@ -19,7 +19,7 @@ roles:
 - Work Package Leader
 urls:
   personal_website: https://www.annamyking.com/
-  institutional_website: ''
+  institutional_website: https://www.inn.no/english/find-an-employee/anna-myking.html
   github: ''
   linkedin: ''
   orcid: ''

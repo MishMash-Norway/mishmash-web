@@ -41,7 +41,7 @@ roles:
 - Work Package Leader
 urls:
   personal_website: https://jensknigge.info/
-  institutional_website: http://jensknigge.info
+  institutional_website: https://www.nord.no/en/about/employees/jens-knigge
   github: ''
   linkedin: https://www.linkedin.com/in/jens-knigge-558490117/
   orcid: https://orcid.org/0000-0002-3910-7716

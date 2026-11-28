@@ -17,7 +17,7 @@ roles:
 - Work Package Leader
 urls:
   personal_website: https://budhaditya.org
-  institutional_website: ''
+  institutional_website: https://www.uib.no/en/find-employees/budhaditya.chattopadhyay
   github: ''
   linkedin: ''
   orcid: https://orcid.org/0000-0001-9489-2721

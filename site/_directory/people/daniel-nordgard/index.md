@@ -25,7 +25,7 @@ roles:
 - Deputy Director
 urls:
   personal_website: ''
-  institutional_website: ''
+  institutional_website: https://www.uia.no/english/about-uia/employees/danieln/index.html
   github: ''
   linkedin: ''
   orcid: https://orcid.org/0000-0002-0169-963X
