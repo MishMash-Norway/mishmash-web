@@ -44,13 +44,36 @@ jobs:
         run: python3 scripts/build_knowledge_base.py
 
       - name: Install Apertium (Bokmål to Nynorsk)
-        run: sudo apt-get update -q && sudo apt-get install -y -q apertium apertium-nno-nob
+        run: |
+          start=$(date +%s)
+          sudo apt-get update -q && sudo apt-get install -y -q apertium apertium-nno-nob
+          elapsed=$(( $(date +%s) - start ))
+          echo "APERTIUM_SECONDS=$elapsed" >> "$GITHUB_ENV"
 
       - name: Generate the Nynorsk mirror, measure the languages, build the open data and the AVIF variants
-        run: pip install -q PyYAML requests lingua-language-detector && python3 scripts/build_nynorsk.py && python3 scripts/measure_languages.py && python3 scripts/build_open_data.py && pip install -q Pillow && python3 scripts/build_avif.py
+        run: |
+          start=$(date +%s)
+          pip install -q PyYAML requests lingua-language-detector && python3 scripts/build_nynorsk.py && python3 scripts/measure_languages.py && python3 scripts/build_open_data.py && pip install -q Pillow && python3 scripts/build_avif.py
+          elapsed=$(( $(date +%s) - start ))
+          echo "GENERATED_DATA_SECONDS=$elapsed" >> "$GITHUB_ENV"
 
       - name: Build site
-        run: bundle exec jekyll build --trace
+        run: |
+          start=$(date +%s)
+          bundle exec jekyll build --trace
+          elapsed=$(( $(date +%s) - start ))
+          echo "JEKYLL_SECONDS=$elapsed" >> "$GITHUB_ENV"
+
+      - name: Report build timing
+        if: always()
+        run: |
+          echo "## Build timing" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Stage | Seconds |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| --- | ---: |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Apertium setup | ${APERTIUM_SECONDS:-not completed} |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Generated data | ${GENERATED_DATA_SECONDS:-not completed} |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Jekyll build | ${JEKYLL_SECONDS:-not completed} |" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Subset the web fonts to the characters the site uses
         run: pip install -q "fonttools[woff]" && python3 scripts/subset_fonts.py
