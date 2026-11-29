@@ -535,3 +535,5 @@ python3 scripts/sync_courses_from_dbh.py --year 2025
 The keywords only propose: many relevant courses do not name AI or the
 creative field in their title, and many AI courses are about finance or
 security. The education work package decides what goes in.
+
+The WebXR lab prototype uses Three.js from `site/assets/js/lib/three/` and reads people and projects directly from Jekyll collection data. `scripts/test_webxr.py` checks the fallback, data bindings and vendored modules.

@@ -1,0 +1,48 @@
+---
+layout: lab
+title: WebXR network prototype
+permalink: /lab/webxr/
+custom_css: /assets/css/webxr.css
+description: "A spatial view of people and projects in the MishMash directory, with a flat fallback and optional headset viewing."
+lab:
+  authors: [mishmash.no]
+  date: 2026-11-29
+  status: experiment
+  data: "The people and projects in the MishMash directory, built directly from Jekyll collection data."
+  ai: "Designed and coded with an AI assistant and reviewed by the site maintainers; see the AI colophon."
+---
+
+<p>The page places people and projects in a spatial scene. It uses the directory as its source and keeps a flat, keyboard-readable fallback on browsers without WebXR.</p>
+
+<div id="webxr-prototype" class="webxr-prototype">
+  <div class="webxr-toolbar">
+    <button id="webxr-enter" type="button" disabled>Enter headset view</button>
+    <span id="webxr-status" aria-live="polite">Checking headset support…</span>
+  </div>
+  <canvas id="webxr-canvas" aria-label="Spatial view of MishMash people and projects" role="img"></canvas>
+  <details class="webxr-list">
+    <summary>People and projects in this view</summary>
+    <ul>
+      {% for doc in site.directory %}{% if doc.type == "person" and doc.published != false %}
+      <li><a href="{{ doc.url | relative_url }}">{{ doc.name | default: doc.title }}</a>{% if doc.wps and doc.wps.size > 0 %}: {{ doc.wps | join: ", " }}{% endif %}</li>
+      {% endif %}{% endfor %}
+      {% for doc in site.directory %}{% if doc.type == "project" and doc.name %}
+      <li><a href="{{ doc.url | relative_url }}">Project: {{ doc.name }}</a>{% if doc.wps and doc.wps.size > 0 %}: {{ doc.wps | join: ", " }}{% endif %}</li>
+      {% endif %}{% endfor %}
+    </ul>
+  </details>
+</div>
+
+<script>
+window.WEBXR_PEOPLE = [
+{% for doc in site.directory %}{% if doc.type == "person" and doc.published != false %}
+  { name: {{ doc.name | default: doc.title | jsonify }}, wps: {{ doc.wps | jsonify }}, url: {{ doc.url | relative_url | jsonify }} },
+{% endif %}{% endfor %}
+];
+window.WEBXR_PROJECTS = [
+{% for doc in site.directory %}{% if doc.type == "project" and doc.name %}
+  { name: {{ doc.name | jsonify }}, wps: {{ doc.wps | jsonify }}, url: {{ doc.url | relative_url | jsonify }} },
+{% endif %}{% endfor %}
+];
+</script>
+<script type="module" src="{{ '/assets/js/webxr.js' | relative_url }}"></script>
