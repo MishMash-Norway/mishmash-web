@@ -105,6 +105,29 @@ layout: default
         </div>
     {% else %}
     <h1>{{ page_heading }}</h1>
+    {% if page.type == 'project' %}
+      {% assign project_status = page.status | default: 'active' %}
+      <p>Project status: {{ project_status }}</p>
+      {% if page.parent and page.parent != '' %}
+        {% assign parent_projects = site.directory | where: 'type', 'project' | where: 'slug', page.parent %}
+        {% for parent_project in parent_projects %}
+        <p>Parent project: <a href="{{ parent_project.url | relative_url }}">{{ parent_project.title | default: parent_project.name }}</a></p>
+        {% endfor %}
+      {% endif %}
+      {% assign all_projects = site.directory | where: 'type', 'project' %}
+      {% assign subprojects = all_projects | where_exp: 'candidate', 'candidate.parent == page.slug' %}
+      {% assign active_subprojects = subprojects | where_exp: 'candidate', 'candidate.status != "completed"' %}
+      {% if active_subprojects.size > 0 %}
+      <section class="project-subprojects" aria-label="Sub-projects">
+        <h2>Sub-projects</h2>
+        <ul>
+          {% for subproject in active_subprojects %}
+          <li><a href="{{ subproject.url | relative_url }}">{{ subproject.title | default: subproject.name }}</a></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+    {% endif %}
     {% endif %}
     {% endif %}
     {% unless page.type == 'institution' %}

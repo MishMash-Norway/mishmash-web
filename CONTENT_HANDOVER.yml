@@ -345,6 +345,29 @@ content_types:
       metadata_refresh: python3 scripts/fetch_partner_og_data.py
       caveat: Partner events are entered by hand; the OG refresh only fills title, description and image.
 
+  directory_project:
+    source_directory: site/_directory/projects/
+    required_front_matter:
+      type: project
+      slug: lowercase ASCII letters, digits, and hyphens
+      permalink: /projects/{slug}/
+      name: project name
+    recommended_front_matter:
+      status: active or completed; active is the default
+      parent: parent project slug for a sub-project
+      people: person slugs
+      institutions: institution slugs
+      wps: work package identifiers
+      tags: existing project category tags
+    rules:
+      - Use active projects as the default; mark a finished project completed.
+      - A parent names an existing project in the same directory.
+      - A project cannot name itself or take part in a parent cycle.
+      - A sub-project is shown under its active parent and hidden from the completed section unless it is completed itself.
+    automation:
+      listing: site/_directory/projects/index.md
+      validate: python3 scripts/validate_directory.py
+
   directory_person:
     source_directory: site/_directory/people/
     template: site/_directory/people/_template/index.md
