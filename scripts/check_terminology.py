@@ -27,6 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from repo_paths import SITE_ROOT
 
 GLOSSARY = SITE_ROOT / "_data" / "glossary.yml"
+TERMS = SITE_ROOT / "_data" / "terms.yml"
 LANGUAGES = ("en", "nb", "nn")
 
 
@@ -61,6 +62,24 @@ def same_in_both_norwegians(entries: list[dict]) -> list[str]:
     return out
 
 
+def term_list_problems(entries: list[dict]) -> list[str]:
+    found: list[str] = []
+    labels = [str(entry.get("nb") or "") for entry in entries]
+    ordered = sorted(labels, key=str.casefold)
+    if labels != ordered:
+        found.append("terms.yml: Bokmål labels are not in alphabetical order")
+    seen: set[str] = set()
+    for label in labels:
+        if not label:
+            found.append("terms.yml: entry has no nb label")
+            continue
+        folded = label.casefold()
+        if folded in seen:
+            found.append(f"terms.yml: duplicate Bokmål label '{label}'")
+        seen.add(folded)
+    return found
+
+
 def main() -> int:
     if not GLOSSARY.exists():
         print(f"no glossary at {GLOSSARY}", file=sys.stderr)
@@ -68,6 +87,14 @@ def main() -> int:
     entries = yaml.safe_load(GLOSSARY.read_text(encoding="utf-8")) or []
     found = problems(entries)
     same = same_in_both_norwegians(entries)
+
+    if TERMS.exists():
+        term_entries = yaml.safe_load(TERMS.read_text(encoding="utf-8")) or []
+        term_found = term_list_problems(term_entries)
+    else:
+        term_entries = []
+        term_found = [f"terms.yml: missing at {TERMS}"]
+
     print(f"terminology: {len(entries)} terms in {', '.join(LANGUAGES)}")
     if same:
         print(f"  {len(same)} written the same way in Bokmål and Nynorsk:")
@@ -75,10 +102,14 @@ def main() -> int:
             print(f"    {line}")
     for line in found:
         print(f"  MISSING: {line}")
+    for line in term_found:
+        print(f"  ORDER: {line}")
     if found:
         print("\nEvery term needs all three languages, so the Nynorsk pages and the open data\n"
-              "have something to show. Add the missing one to site/_data/glossary.yml.",
-              file=sys.stderr)
+              "have something to show. Add the missing one to site/_data/glossary.yml.", file=sys.stderr)
+        return 1
+    if term_found:
+        print("\nThe Bokmål term list should be unique and sorted alphabetically by its nb label.", file=sys.stderr)
         return 1
     return 0
 
