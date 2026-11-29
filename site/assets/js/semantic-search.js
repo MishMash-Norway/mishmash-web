@@ -43,12 +43,12 @@ async function keywordMatches(query, n) {
   return hits;
 }
 
-function renderInto(target, rows) {
+function renderInto(target, rows, emptyText) {
   target.textContent = '';
   if (!rows.length) {
     const li = document.createElement('li');
     li.className = 'small muted';
-    li.textContent = 'Nothing contains all of those words.';
+    li.textContent = emptyText || 'Nothing contains all of those words.';
     target.appendChild(li);
     return;
   }
@@ -93,12 +93,14 @@ form.addEventListener('submit', async (e) => {
     const t0 = performance.now();
     const out = await extractor(q, { pooling: 'mean', normalize: true });
     const hits = topMatches(out.data, 12);
-    renderInto(list, hits.map(([score, i]) => ({ ...index.items[i], score })));
+    renderInto(list, hits.map(([score, i]) => ({ ...index.items[i], score })), 'Nothing similar was found in the document.');
     const elapsed = Math.round(performance.now() - t0);
-    renderInto(keywordList, await keywordMatches(q, 12));
+    renderInto(keywordList, await keywordMatches(q, 12), 'No keyword matches found.');
     status.textContent = `${hits.length} closest of ${index.count} items, in ${elapsed} ms on your device.`;
   } catch (err) {
-    status.textContent = 'The model could not be loaded. The keyword search still works.';
+    status.textContent = 'The model could not be loaded. Showing keyword matches instead.';
+    renderInto(keywordList, await keywordMatches(q, 12), 'No keyword matches found.');
+    renderInto(list, [], 'Meaning search is unavailable.');
     console.error(err);
   }
 });
