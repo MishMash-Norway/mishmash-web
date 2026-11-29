@@ -32,7 +32,7 @@ Automated tools find only part of the barriers a person can meet. The rest depen
 
 ## Known limitations
 
-- Embedded videos from YouTube do not always have captions, and none has audio description.
+- Embedded videos from YouTube do not always have captions. The opening ceremony now has captions, and a bilingual text alternative has been prepared. It remains unpublished until someone reads it against the recording. The video has no approved audio description.
 - The chat page depends on JavaScript and on an external language model service.
 - The interface themes under `/ui/` are experimental and outside the automated checks.
 - The pieces in the [lab](/lab/) are also experiments; each is scanned like any page but may need JavaScript, sound or a pointer, and says so.
