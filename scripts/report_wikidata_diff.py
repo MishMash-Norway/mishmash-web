@@ -102,6 +102,31 @@ def fetch_people(qids: list[str]) -> dict[str, dict]:
     return out
 
 
+def unresolved_people_by_role(people: list[tuple], pq: dict) -> dict[str, list[str]]:
+    """Group unresolved people by directory role for coverage planning."""
+    grouped: dict[str, list[str]] = {}
+    for slug, _index_md, data, _body in people:
+        if pq.get(slug):
+            continue
+        name = data.get("name") or slug
+        roles = data.get("roles") or []
+        if isinstance(roles, str):
+            roles = [roles]
+        clean_roles = []
+        for role in roles:
+            if isinstance(role, dict):
+                value = role.get("role") or role.get("name") or role.get("label")
+            else:
+                value = role
+            if value and str(value).strip():
+                clean_roles.append(str(value).strip())
+        for role in sorted(set(clean_roles)) or ["No role listed"]:
+            grouped.setdefault(role, []).append(name)
+    for names in grouped.values():
+        names.sort(key=str.lower)
+    return dict(sorted(grouped.items(), key=lambda item: item[0].lower()))
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path)
@@ -195,6 +220,7 @@ def main() -> int:
             p_pull.append(f"- {name}: website {', '.join(sorted(w['website']))}")
     p_unresolved = sum(1 for q in pq.values() if not q)
     lines += [f"People: {len(people)} entries, {len(pq) - p_unresolved} with a Wikidata item, {p_unresolved} without (no ORCID match).", ""]
+    p_unresolved_roles = unresolved_people_by_role(people, pq)
 
     def section(title: str, items: list[str]) -> None:
         lines.append(f"## {title} ({len(items)})")
@@ -206,11 +232,11 @@ def main() -> int:
     section("Institutions: facts Wikidata has and the site could pull", pull)
     section("Institutions: facts the site has and Wikidata lacks (write-back candidates)", push)
     section("Institutions without a Wikidata item", [f"- {s}" for s in unresolved])
-    section("People: facts that differ", p_differ)
-    section("People: facts Wikidata has and the site could pull", p_pull)
-    section("People: facts the site has and Wikidata lacks (write-back candidates)", p_push)
-    section("People: opted-out of write-back", p_writeback_optout)
-    section("People: Wikidata write-back candidates without explicit opt-in", p_writeback_unknown)
+    people_without_wikidata_by_role = [
+        f"- {role} ({len(names)}): {', '.join(names)}"
+        for role, names in p_unresolved_roles.items()
+    ]
+    section("People without a Wikidata item, by role", people_without_wikidata_by_role)
 
     text = "\n".join(lines)
     if args.out:
