@@ -3,6 +3,9 @@ import * as THREE from '/assets/js/lib/three/three.module.min.js';
 const canvas = document.getElementById('webxr-canvas');
 const status = document.getElementById('webxr-status');
 const enterButton = document.getElementById('webxr-enter');
+const kioskButton = document.getElementById('webxr-kiosk');
+const kioskRequested = new URLSearchParams(window.location.search).get('kiosk') === '1';
+let kioskActive = kioskRequested;
 const people = Array.isArray(window.WEBXR_PEOPLE) ? window.WEBXR_PEOPLE : [];
 const projects = Array.isArray(window.WEBXR_PROJECTS) ? window.WEBXR_PROJECTS : [];
 
@@ -130,7 +133,12 @@ function resize() {
 window.addEventListener('resize', resize);
 resize();
 
-function animate() {
+let previousFrame = performance.now();
+function animate(now) {
+  const delta = Math.min(now - previousFrame, 50);
+  previousFrame = now;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (kioskActive && !reduceMotion) root.rotation.y += delta * 0.00008;
   renderer.render(scene, camera);
 }
 renderer.setAnimationLoop(animate);
@@ -159,5 +167,31 @@ enterButton.addEventListener('click', async () => {
     console.error(error);
   }
 });
+
+function setKiosk(active) {
+  kioskActive = active;
+  kioskButton.setAttribute('aria-pressed', active ? 'true' : 'false');
+  kioskButton.textContent = active ? 'Exit kiosk mode' : 'Kiosk mode';
+  document.documentElement.classList.toggle('webxr-kiosk', active);
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (active && reduceMotion) {
+    status.textContent = 'Kiosk mode: slow rotation is paused for reduced motion.';
+  } else {
+    status.textContent = active ? 'Kiosk mode: the scene rotates slowly.' : 'Kiosk mode off.';
+  }
+  resize();
+}
+
+kioskButton.addEventListener('click', async () => {
+  const next = !kioskActive;
+  setKiosk(next);
+  if (next && document.documentElement.requestFullscreen) {
+    try { await document.documentElement.requestFullscreen(); } catch (error) { console.warn(error); }
+  } else if (!next && document.fullscreenElement && document.exitFullscreen) {
+    try { await document.exitFullscreen(); } catch (error) { console.warn(error); }
+  }
+});
+
+if (kioskRequested) setKiosk(true);
 
 checkWebXR();

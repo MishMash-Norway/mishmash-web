@@ -46,3 +46,33 @@
 @media (max-width: 42rem) {
   .webxr-list ul { columns: 1; }
 }
+
+.webxr-kiosk .page-header,
+.webxr-kiosk .mm-page-top,
+.webxr-kiosk .mm-lab-meta,
+.webxr-kiosk .main-content h1,
+.webxr-kiosk .main-content > p,
+.webxr-kiosk .webxr-prototype > p,
+.webxr-kiosk .site-footer,
+.webxr-kiosk .page-about,
+.webxr-kiosk .webxr-toolbar,
+.webxr-kiosk .webxr-list {
+  display: none;
+}
+
+.webxr-kiosk .main-content {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.webxr-kiosk #webxr-canvas {
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #webxr-canvas { scroll-behavior: auto; }
+}
