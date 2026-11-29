@@ -92,6 +92,38 @@ def normalized_name_key(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", ascii_name).strip()
 
 
+PROJECT_STATUSES = {"active", "completed"}
+
+
+def project_hierarchy_errors(projects: dict) -> list[str]:
+    found = []
+    for slug, project in projects.items():
+        path = project["path"].relative_to(SITE_ROOT)
+        status = str(project.get("status") or "active")
+        if status not in PROJECT_STATUSES:
+            found.append(f"{path}: status '{status}' should be active or completed")
+
+        parent = str(project.get("parent") or "").strip()
+        if not parent:
+            continue
+        if parent == slug:
+            found.append(f"{path}: parent '{parent}' cannot name the project itself")
+            continue
+        if parent not in projects:
+            found.append(f"{path}: unknown parent project '{parent}'")
+            continue
+
+        seen = {slug}
+        current = parent
+        while current:
+            if current in seen:
+                found.append(f"{path}: parent relationship contains a cycle")
+                break
+            seen.add(current)
+            current = str(projects[current].get("parent") or "").strip()
+    return found
+
+
 def main():
     parser = argparse.ArgumentParser(description="Validate directory people/institutions/projects entries.")
     parser.add_argument("--root", default=str(SITE_ROOT), help="Jekyll site source directory")
@@ -209,6 +241,8 @@ def main():
                 "projects": as_slug_list(fm.get("projects", [])),
                 "people": as_slug_list(fm.get("people", [])),
                 "selected_works": fm.get("selected_works") or [],
+                "status": str(fm.get("status") or "active").strip(),
+                "parent": str(fm.get("parent") or "").strip(),
             }
 
             rel = index_md.relative_to(root)
@@ -359,6 +393,9 @@ def main():
                 errors.append(
                     f"{prpath}: project.institutions '{islug}' not reciprocated in institution.projects"
                 )
+
+    for err in project_hierarchy_errors(projects):
+        errors.append(err)
 
     people_by_name_key = {}
     for pslug, p in people.items():
