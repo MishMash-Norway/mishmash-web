@@ -90,7 +90,7 @@ If you have questions or comments about the code, please use the [issues tracker
 - Semantic search keeps the keyword fallback available if the on-device model cannot load.
 - Wikidata pull and report scripts are read-only for write-back: a person field must explicitly opt in before any public-professional fact can be proposed for Wikidata.
 - Visitor analytics remain disabled. Only generated measurements of the site itself are published.
-- The lab includes a WebXR prototype that spatially displays directory people and projects with a flat fallback.
+- The lab includes a WebXR prototype that spatially displays directory people and projects with a flat fallback. It offers kiosk mode with `?kiosk=1` and pauses slow rotation when reduced motion is requested.
 
 ## How this document has developed
 
