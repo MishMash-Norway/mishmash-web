@@ -82,6 +82,14 @@ If you have questions or comments about the code, please use the [issues tracker
 [students]: https://github.com/MishMash-Norway/mishmash-web/wiki/Student-Development
 [brand]: https://github.com/MishMash-Norway/mishmash-web/wiki/Visual-Identity-and-Theming
 
+## Maintained mechanisms
+
+- Project status and parent/sub-project fields are validated and rendered in the directory.
+- Institution pages show verified register facts and honest fallbacks without inventing prose.
+- WP1 has a hand-drafted Norwegian mirror with adaptive reading levels; the remaining work-package mirrors and their review are in issue #61.
+- Semantic search keeps the keyword fallback available if the on-device model cannot load.
+- Wikidata pull and report scripts are read-only for write-back: a person field must explicitly opt in before any public-professional fact can be proposed for Wikidata.
+
 ## How this document has developed
 
 - Until 13 September 2026 the main site used the bubbles look, kept since as the `bubbles` theme.

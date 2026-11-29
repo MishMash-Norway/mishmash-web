@@ -222,3 +222,7 @@ GitHub Actions uses repository secrets `NVA_CLIENT_ID` and `NVA_CLIENT_SECRET` f
 - The site source moved into `site/`; public URLs did not change.
 - The tag conventions were decided in issue #13.
 - September 2026: the purple/green palette (`#A7A1F4`, `#C1F7AE`, `#363644`) was replaced by the 2026 identity.
+
+## Institution and Wikidata fields
+
+Institution entries may carry verified `register` facts from Enhetsregisteret, including founding year, industry, employee count and legal form. They are written only after the organisation number and website pass the identity check. Person entries carry `wikidata_writeback`; leave it unset until explicit consent, set true for opt-in and false for opt-out. The current pull and report scripts never write facts to Wikidata.

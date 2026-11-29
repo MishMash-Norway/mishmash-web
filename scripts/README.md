@@ -376,6 +376,8 @@ is an explicit opt-in to candidate public-professional facts; `false` records an
 opt-out, and an unset field stays unknown. No person or item is changed by the
 report or the pull sync.
 
+The read-only Wikidata report has unit coverage in `scripts/test_report_wikidata_diff.py` for opt-in, opt-out and unknown consent values.
+
 The directory validator warns about malformed `urls.wikidata` values.
 
 Nynorsk, terminology and abbreviations
