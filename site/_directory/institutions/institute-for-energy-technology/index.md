@@ -31,5 +31,10 @@ summary: Institute for Energy Technology (IFE) is a Norwegian research institute
   changed in 1980. Its main office is at Kjeller, Norway, and slightly under half
   of the institute’s activities are based in Halden. In Halden IFE is host to the
   international OECD Halden Reactor Project, with 18 member states.
+register:
+  founded: '1953'
+  industry: Forskning og eksperimentell utvikling innenfor naturvitenskap og teknikk
+  employees: 559
+  legal_form: Stiftelse
 ---
 

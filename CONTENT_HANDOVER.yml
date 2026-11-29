@@ -441,6 +441,25 @@ content_types:
       fix_reciprocity: python3 scripts/sync_directory_reciprocity.py
       nightly_workflow: .github/workflows/enrich-directory-people.yml
 
+  directory_institution:
+    source_directory: site/_directory/institutions/
+    recommended_front_matter:
+      summary: short authoritative prose when an organisation has a reliable source
+      country: country name
+      city: city name
+      urls: website, Wikipedia, Wikidata, ROR and Brønnøysund register links
+      register:
+        founded: four-digit founding year
+        industry: Norwegian industry description from the register
+        employees: employee count from the register
+        legal_form: legal-form description from the register
+    rules:
+      - Prefer a hand-written or authoritative description over publishing marketing copy.
+      - Register facts come only from an organisation number that resolves and matches the institution identity.
+      - A missing summary is displayed honestly from location and directory participation, not invented prose.
+    automation:
+      sync_registers: python3 scripts/sync_institution_registers.py --dry-run
+
 automation:
   event_importers:
     meshups: python3 scripts/import_meshups_from_xlsx.py --xlsx "temp/MishMash Meetups.xlsx"

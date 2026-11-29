@@ -30,5 +30,10 @@ summary: Norsk Folkemuseum, at Bygdøy, Oslo, Norway, is a museum of cultural hi
   with extensive collections of artifacts from all social groups and all regions of
   the country. It also incorporates a large open-air museum with more than 150 buildings,
   relocated from towns and rural districts.
+register:
+  founded: '1894'
+  industry: Drift av kulturhistoriske museer
+  employees: 569
+  legal_form: Stiftelse
 ---
 

@@ -42,5 +42,9 @@ summary: The University of Tromsø – The Arctic University of Norway is a stat
   and educational institution in Northern Norway and the fifth-largest university
   in Norway. The university's location makes it a natural venue for the development
   of studies of the region's natural environment, culture, and society.
+register:
+  industry: Undervisning ved universiteter
+  employees: 5251
+  legal_form: Organisasjonsledd
 ---
 

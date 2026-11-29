@@ -40,5 +40,10 @@ summary: NLA University College is a private Norwegian Christian college accredi
   after the colleges there merged with NLA University College on January 1, 2013.
   NLA University College is the only private college in Norway offering primary school
   teacher education.
+register:
+  founded: '2009'
+  industry: Undervisning ved andre høgskoler
+  employees: 360
+  legal_form: Aksjeselskap
 ---
 

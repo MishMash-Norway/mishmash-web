@@ -57,5 +57,10 @@ source_mentions:
 summary: Kristiania University College is an educational institution in Norway organized
   through the Ernst G. Mortensen foundation. As of 2022, Kristiania has approximately
   19 000 students and provides higher education in Oslo, Bergen and online.
+register:
+  founded: '1976'
+  industry: Undervisning ved andre høgskoler
+  employees: 1150
+  legal_form: Stiftelse
 ---
 

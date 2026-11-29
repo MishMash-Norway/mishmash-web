@@ -61,5 +61,9 @@ summary: The University of Agder, formerly known as Agder College and Agder Univ
   the merger of the Agder University College and five other colleges, including a
   technical college and a nursing school, and was granted the status of a full university
   in 2007.
+register:
+  industry: Undervisning ved universiteter
+  employees: 2375
+  legal_form: Organisasjonsledd
 ---
 

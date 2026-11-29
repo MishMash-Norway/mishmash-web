@@ -41,5 +41,9 @@ summary: Østfold University College is a university college in Østfold county,
   employees. The university college is one of the public university colleges in Norway,
   and is a result of five public colleges in Halden, Sarpsborg and Fredrikstad which
   were joined together as a part of the University College Reform of 1994.
+register:
+  industry: Undervisning ved andre høgskoler
+  employees: 928
+  legal_form: Organisasjonsledd
 ---
 

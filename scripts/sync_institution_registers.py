@@ -120,6 +120,24 @@ def registered(number: str) -> dict | None:
     return fetch(f"{BRREG}/{number}")
 
 
+def register_facts(entity: dict) -> dict:
+    """Extract stable facts from an Enhetsregisteret entity response."""
+    facts = {}
+    founded = str(entity.get("stiftelsesdato") or "").strip()
+    if founded:
+        facts["founded"] = founded[:4]
+    industry = (entity.get("naeringskode1") or {}).get("beskrivelse")
+    if industry:
+        facts["industry"] = str(industry).strip()
+    employees = entity.get("antallAnsatte")
+    if isinstance(employees, int):
+        facts["employees"] = employees
+    legal_form = (entity.get("organisasjonsform") or {}).get("beskrivelse")
+    if legal_form:
+        facts["legal_form"] = str(legal_form).strip()
+    return facts
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", default=str(SITE_ROOT))
@@ -165,7 +183,7 @@ def main() -> int:
             changes.append("ror")
 
         number = fact.get("orgnr")
-        if number and not urls.get("brreg"):
+        if number:
             checked += 1
             entity = registered(number)
             time.sleep(0.2)
@@ -185,8 +203,18 @@ def main() -> int:
                           f"at {theirs}, but the directory says {ours}. Left alone.")
                     flagged += 1
                 else:
-                    urls["brreg"] = BRREG_PAGE + number
-                    changes.append("brreg")
+                    if not urls.get("brreg"):
+                        urls["brreg"] = BRREG_PAGE + number
+                        changes.append("brreg")
+                    facts_to_store = register_facts(entity)
+                    existing_register = data.get("register") or {}
+                    register_changes = {}
+                    for key, value in facts_to_store.items():
+                        if existing_register.get(key) != value:
+                            register_changes[key] = value
+                    if register_changes:
+                        data["register"] = {**existing_register, **register_changes}
+                        changes.append("register facts")
 
         if changes:
             if not args.dry_run:

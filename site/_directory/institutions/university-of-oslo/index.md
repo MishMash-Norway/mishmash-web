@@ -108,5 +108,9 @@ summary: The University of Oslo is a public research university located in Oslo,
   and received its current name in 1939. The university was commonly nicknamed "The
   Royal Frederick's" before the name change, and informally also referred to simply
   as Universitetet.
+register:
+  industry: Undervisning ved universiteter
+  employees: 9389
+  legal_form: Organisasjonsledd
 ---
 

@@ -74,5 +74,9 @@ summary: The University of Bergen is a public research university in Bergen, Nor
   50 universities worldwide in some fields, such as earth and marine sciences. It
   is part of the Coimbra Group and of the U5 group of Norway's oldest and highest-ranked
   universities.
+register:
+  industry: Undervisning ved universiteter
+  employees: 5667
+  legal_form: Organisasjonsledd
 ---
 
