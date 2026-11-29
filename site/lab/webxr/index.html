@@ -24,10 +24,10 @@ lab:
     <summary>People and projects in this view</summary>
     <ul>
       {% for doc in site.directory %}{% if doc.type == "person" and doc.published != false %}
-      <li><a href="{{ doc.url | relative_url }}">{{ doc.name | default: doc.title }}</a>{% if doc.wps and doc.wps.size > 0 %} — {{ doc.wps | join: ", " }}{% endif %}</li>
+      <li><a href="{{ doc.url | relative_url }}">{{ doc.name | default: doc.title }}</a>{% if doc.wps and doc.wps.size > 0 %}: {{ doc.wps | join: ", " }}{% endif %}</li>
       {% endif %}{% endfor %}
       {% for doc in site.directory %}{% if doc.type == "project" and doc.name %}
-      <li><a href="{{ doc.url | relative_url }}">Project: {{ doc.name }}</a>{% if doc.wps and doc.wps.size > 0 %} — {{ doc.wps | join: ", " }}{% endif %}</li>
+      <li><a href="{{ doc.url | relative_url }}">Project: {{ doc.name }}</a>{% if doc.wps and doc.wps.size > 0 %}: {{ doc.wps | join: ", " }}{% endif %}</li>
       {% endif %}{% endfor %}
     </ul>
   </details>
