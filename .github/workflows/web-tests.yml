@@ -118,6 +118,20 @@ jobs:
       - name: Check every event page describes itself as a schema.org Event
         run: python3 scripts/check_event_jsonld.py
 
+      - name: Verify open-data exports
+        run: |
+          python3 scripts/build_open_data.py
+          rm -rf _site/data
+          cp -a site/data _site/data
+          test -f _site/data/centre.json
+          test -f _site/data/people.json
+          test -f _site/data/institutions.json
+          test -f _site/data/projects.json
+          test -f _site/data/results.json
+          test -f _site/data/events.json
+          test -f _site/data/terminology.json
+          test -f _site/data/terms.json
+
       - name: Keep the generated site
         uses: actions/upload-artifact@v4
         with:
