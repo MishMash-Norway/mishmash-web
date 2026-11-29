@@ -62,7 +62,7 @@ replace:
   # The code of conduct, October 2026: one more present tense read as an
   # infinitive, and two a-infinitives on a page that uses the e-infinitive.
   "Vi ta omsyn": "Vi tek omsyn"
-  "handla med ein gong": "handle med ein gong"
+  "handla med ein gong": "handle with ein gong"
   "eller endra korleis": "eller endre korleis"
   # "verket" read as a past tense of "verke".
   "dei verkte handlar om": "dei verket handlar om"
@@ -99,6 +99,9 @@ replace:
   "har gå gjennom": "har gått gjennom"
   "respekterer kvarandres arbeidstid, pausar og feriar": "respekterer arbeidstida, pausane og feriane til kvarandre"
   "som ta i bruk": "som tek i bruk"
+  # Term-list check: Bokmål "generativ KI" must not become the adjective form
+  # "generative KI" in generated Nynorsk.
+  "generative KI": "generativ KI"
 
 # Replacement rules that may match nothing in a given run, with the reason.
 # The build reports every rule that did no work, and fails on any rule not
