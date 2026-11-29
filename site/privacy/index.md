@@ -7,6 +7,12 @@ translation_url: /no/privacy/
 
 This website does not set cookies in your browser, and it does not use third-party analytics or advertising tools that track visitors.
 
+## Measurement
+
+The centre publishes generated measurements of the site itself, such as page weight, accessibility, language share and build results. These measurements do not observe individual readers or record their visits.
+
+We do not currently count page views or reader journeys, collect location data or add a reader-feedback service. This remains the preferred position until a communication question requires aggregate numbers and a privacy-preserving service can be assessed, agreed and disclosed.
+
 ## Content from other websites
 
 Two kinds of material on these pages come from other websites.
