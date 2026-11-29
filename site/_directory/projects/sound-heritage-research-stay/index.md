@@ -3,6 +3,9 @@ layout: page
 type: project
 title: "Forskningsopphold ved Senter for samiske studier i forbindelse med PhD-prosjektet Sound Heritage"
 permalink: /projects/sound-heritage-research-stay/
+published: false
+sitemap: false
+noindex: true
 wps:
 - WP1
 - WP6
@@ -20,6 +23,8 @@ institutions:
 - university-of-agder
 projects: []
 ---
+
+> [Unpublished project draft: the project details are not ready for public publication.] 
 
 ## Summary
 
