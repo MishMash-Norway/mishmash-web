@@ -2317,3 +2317,9 @@ input:not([type=hidden]):not([type=checkbox]):not([type=radio]) {
 .project-subprojects ul {
   margin-left: 1.25rem;
 }
+
+.institution-register-facts {
+  margin: 0.75rem 0 0;
+  color: #333;
+  font-size: 0.95rem;
+}

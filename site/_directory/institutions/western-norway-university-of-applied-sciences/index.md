@@ -46,5 +46,9 @@ summary: 'Western Norway University of Applied Sciences, or HVL, is a Norwegian 
   be traced to 1839. The total number of students at HVL is about 16000, and there
   are 1800 academic and administrative staff. Its main campus is in the Kronstad neighborhood
   of Bergen, Norway.'
+register:
+  industry: Undervisning ved andre høgskoler
+  employees: 2705
+  legal_form: Organisasjonsledd
 ---
 

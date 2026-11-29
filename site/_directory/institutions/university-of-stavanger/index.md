@@ -30,5 +30,9 @@ aliases:
 - Universitetet i Stavanger
 country: Norway
 city: Stavanger
+register:
+  industry: Undervisning ved universiteter
+  employees: 2549
+  legal_form: Organisasjonsledd
 ---
 

@@ -102,6 +102,14 @@ layout: default
             {% endif %}
           </p>
           {% endif %}
+          {% if page.register %}
+          <p class="institution-register-facts">
+            {% if page.register.legal_form %}{{ page.register.legal_form }}{% endif %}
+            {% if page.register.founded %}{% if page.register.legal_form %} · {% endif %}Founded {{ page.register.founded }}{% endif %}
+            {% if page.register.industry %}{% if page.register.legal_form or page.register.founded %} · {% endif %}{{ page.register.industry }}{% endif %}
+            {% if page.register.employees %}{% if page.register.legal_form or page.register.founded or page.register.industry %} · {% endif %}{{ page.register.employees }} employees{% endif %}
+          </p>
+          {% endif %}
         </div>
     {% else %}
     <h1>{{ page_heading }}</h1>

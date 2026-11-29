@@ -44,5 +44,9 @@ summary: Nord University is a state university in Nordland and Trøndelag counti
   and Levanger, a university town on the south shore of the Trondheim Fjord. Other
   campuses are located in Mo i Rana, Namsos, Nesna, Sandnessjøen, Steinkjer, Stjørdalshalsen,
   and Vesterålen.
+register:
+  industry: Undervisning ved universiteter
+  employees: 1939
+  legal_form: Organisasjonsledd
 ---
 

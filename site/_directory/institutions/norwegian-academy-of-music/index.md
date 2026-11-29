@@ -51,5 +51,9 @@ summary: The Norwegian Academy of Music is a university-level music conservatory
   music academy in Norway and offers the country's highest level of music education.
   As a specialized university, it offers both undergraduate and postgraduate courses.
   Throughout the years the Academy has educated many of Norway's most renowned musicians.
+register:
+  industry: Undervisning ved vitenskapelige høgskoler
+  employees: 426
+  legal_form: Organisasjonsledd
 ---
 

@@ -29,5 +29,11 @@ search_keywords: []
 source_mentions:
 - about/organisation/council/index.md
 summary: null
+register:
+  founded: '2006'
+  industry: Forskning og eksperimentell utvikling innenfor samfunnsvitenskap og humanistiske
+    fag
+  employees: 42
+  legal_form: Aksjeselskap
 ---
 

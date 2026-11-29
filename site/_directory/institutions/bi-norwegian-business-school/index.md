@@ -40,5 +40,10 @@ summary: BI Norwegian Business School is a Norwegian private business school. BI
   As of 2024, with over 21,000 students, BI is the largest business school and the
   fourth-largest university in Norway. BI's main campus is located in Nydalen, Oslo,
   with regional campuses in Bergen, Stavanger, and Trondheim.
+register:
+  founded: '1968'
+  industry: Undervisning ved vitenskapelige høgskoler
+  employees: 2021
+  legal_form: Stiftelse
 ---
 

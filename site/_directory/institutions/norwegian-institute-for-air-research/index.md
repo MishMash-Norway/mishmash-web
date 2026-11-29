@@ -35,5 +35,10 @@ summary: The climate and environmental research institute NILU is one of the lea
   projects annually for research councils, industries, international banks and local,
   national and international authorities and organizations. Its first director was
   Brynjulf Ottar.
+register:
+  founded: '1985'
+  industry: Forskning og eksperimentell utvikling innenfor naturvitenskap og teknikk
+  employees: 179
+  legal_form: Stiftelse
 ---
 

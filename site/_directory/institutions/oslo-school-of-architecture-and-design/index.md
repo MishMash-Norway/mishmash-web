@@ -38,5 +38,9 @@ source_mentions:
 summary: The Oslo School of Architecture and Design is an autonomous institution within
   the Norwegian university system. The School offers education in the fields of architecture,
   urbanism, design, and landscape architecture.
+register:
+  industry: Undervisning ved vitenskapelige høgskoler
+  employees: 255
+  legal_form: Organisasjonsledd
 ---
 

@@ -35,5 +35,10 @@ summary: The Barratt Due Institute of Music in Oslo, Norway, is a music educatio
   for many age groups, including infants and children, school-aged adolescents, and
   undergraduate and postgraduate students.
 image: /images/institutions/barratt-due-institute-of-music.svg
+register:
+  founded: '1986'
+  industry: Undervisning ved andre høgskoler
+  employees: 143
+  legal_form: Stiftelse
 ---
 
