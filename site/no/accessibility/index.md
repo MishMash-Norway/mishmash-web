@@ -33,7 +33,7 @@ Automatiske verktøy finner bare en del av barrierene en person kan møte. Reste
 
 ## Kjente begrensninger
 
-- Innebygde videoer fra YouTube har ikke alltid teksting, og ingen av dem har synstolking.
+- Innebygde videoer fra YouTube har ikke alltid teksting. Åpningsseremonien har nå teksting, og et tospråklig tekstalternativ er utarbeidet. Det forblir upublisert til noen har lest det mot opptaket. Videoen har ikke godkjent synstolking.
 - Chat-siden er avhengig av JavaScript og av en ekstern språkmodelltjeneste.
 - Grensesnittene under `/ui/` er eksperimentelle og ligger utenfor de automatiske sjekkene.
 - Bidragene i [laben](/lab/) er også eksperimenter; hvert av dem sjekkes som alle andre sider, men kan kreve JavaScript, lyd eller pekeredskap, og sier fra om det.
