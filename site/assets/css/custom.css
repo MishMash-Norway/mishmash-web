@@ -2309,3 +2309,11 @@ input:not([type=hidden]):not([type=checkbox]):not([type=radio]) {
   color: var(--mm-ink);
   font-weight: 700;
 }
+
+.project-subprojects {
+  margin: 1.25rem 0;
+}
+
+.project-subprojects ul {
+  margin-left: 1.25rem;
+}
