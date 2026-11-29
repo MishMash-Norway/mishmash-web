@@ -93,7 +93,10 @@ body {
 }
 
 .page-header .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.55rem;
+  box-sizing: border-box;
   margin: 0 !important;
   padding: 0.4rem 0.85rem;
   background-color: transparent !important;
