@@ -389,6 +389,7 @@ content_types:
       tags: 2 to 6 existing human-readable research tags
       summary: short profile summary
       image: site asset path when manually curated
+      wikidata_writeback: true for explicit opt-in, false for opt-out, unset for unknown
     manual_fields_preserved_by_nightly_sync:
       - name
       - title
@@ -415,6 +416,7 @@ content_types:
       - image
     rules:
       - Copy the template; set slug, name, and at least urls.nva or urls.orcid when available.
+      - Do not write public-professional facts to Wikidata without explicit wikidata_writeback: true consent.
       - Use slugs in people, institutions, and projects lists, not path-style URLs.
       - Keep cross-links reciprocal.
       - Do not commit NVA credentials.
@@ -597,7 +599,8 @@ validation:
         div.adaptive blocks with data-for naming the level (simple, standard or
         advanced) and sets adaptive to true. The default level is advanced, set
         in site/_data/audiences.yml. check_readability.py --strict fails when a
-        section covers some levels but not all. WP1 is the model.
+        section covers some levels but not all. WP1 has an English source and a
+        hand-drafted Bokmål mirror under site/no/wp1/.
     opening_ceremony_transcript: >-
       The text alternative to the opening ceremony recording (1.2.8) is built by
       scripts/build_opening_transcript.py from the caption files in the archive

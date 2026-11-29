@@ -35,6 +35,9 @@ feeds: []
 consent:
   date:
   scope: directory
+# Separate opt-in for public-professional facts to be written to Wikidata.
+# Leave unset until a person has given explicit permission.
+wikidata_writeback:
 tags: []
 search_keywords: []
 selected_works: []
