@@ -32,6 +32,16 @@ def qid_of(data: dict) -> str | None:
     return m.group(1) if m else None
 
 
+def wikidata_writeback_status(data: dict) -> str:
+    """Return opt-in, opt-out or unknown for the public-professional write-back."""
+    value = data.get("wikidata_writeback")
+    if value is True:
+        return "opt-in"
+    if value is False:
+        return "opt-out"
+    return "unknown"
+
+
 def norm_url(u: str | None) -> str:
     u = (u or "").strip().lower().rstrip("/")
     u = re.sub(r"^https?://", "", u)
@@ -71,8 +81,8 @@ def fetch_institutions(qids: list[str]) -> dict[str, dict]:
 
 def fetch_people(qids: list[str]) -> dict[str, dict]:
     out: dict[str, dict] = defaultdict(lambda: {"employers": {}, "orcid": set(), "website": set()})
-    for i in range(0, len(qids), 60):
-        chunk = qids[i:i + 60]
+    for i in range(0, len(qids), 40):
+        chunk = qids[i:i + 40]
         rows = sparql(f"""
           SELECT ?item ?label ?orcid ?employer ?employerLabel ?website WHERE {{
             VALUES ?item {{ {values_clause(chunk)} }}
@@ -145,12 +155,15 @@ def main() -> int:
     p_differ: list[str] = []
     p_pull: list[str] = []
     p_push: list[str] = []
+    p_writeback_unknown: list[str] = []
+    p_writeback_optout: list[str] = []
     for slug, _, d, _ in people:
         q = pq[slug]
         if not q:
             continue
         w = wp.get(q, {})
         name = d.get("name") or slug
+        writeback_status = wikidata_writeback_status(d)
         if w.get("label") and w["label"] != name:
             p_differ.append(f"- {name} ({q}): Wikidata label is \"{w['label']}\"")
         oid = orcid_id((d.get("urls") or {}).get("orcid"))
@@ -162,10 +175,22 @@ def main() -> int:
         if site_inst_qids and emp and not (site_inst_qids & set(emp)):
             p_differ.append(f"- {name} ({q}): employer on Wikidata is {', '.join(sorted(emp.values()))}; the site lists {', '.join(s for s in site_insts if s)}")
         if site_inst_qids and not emp:
-            p_push.append(f"- {name} ({q}): employer (P108) {', '.join(qid_inst[x] for x in site_inst_qids)}")
+            candidate = f"- {name} ({q}): employer (P108) {', '.join(qid_inst[x] for x in site_inst_qids)}"
+            if writeback_status == "opt-in":
+                p_push.append(candidate)
+            elif writeback_status == "opt-out":
+                p_writeback_optout.append(candidate)
+            else:
+                p_writeback_unknown.append(candidate)
         web = (d.get("urls") or {}).get("personal_website")
         if web and not w.get("website"):
-            p_push.append(f"- {name} ({q}): official website (P856) {web}")
+            candidate = f"- {name} ({q}): official website (P856) {web}"
+            if writeback_status == "opt-in":
+                p_push.append(candidate)
+            elif writeback_status == "opt-out":
+                p_writeback_optout.append(candidate)
+            else:
+                p_writeback_unknown.append(candidate)
         if not web and w.get("website"):
             p_pull.append(f"- {name}: website {', '.join(sorted(w['website']))}")
     p_unresolved = sum(1 for q in pq.values() if not q)
@@ -184,6 +209,8 @@ def main() -> int:
     section("People: facts that differ", p_differ)
     section("People: facts Wikidata has and the site could pull", p_pull)
     section("People: facts the site has and Wikidata lacks (write-back candidates)", p_push)
+    section("People: opted-out of write-back", p_writeback_optout)
+    section("People: Wikidata write-back candidates without explicit opt-in", p_writeback_unknown)
 
     text = "\n".join(lines)
     if args.out:

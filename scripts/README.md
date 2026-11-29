@@ -367,6 +367,17 @@ python3 scripts/sync_wikidata.py --skip-facts   # only resolve QIDs; skip facts 
 
 The directory validator warns about malformed `urls.wikidata` values.
 
+Wikidata diff report and write-back opt-in
+-------------------------------------------
+
+`report_wikidata_diff.py --out temp/wikidata-diff.md` compares the directory
+with Wikidata without writing anything. For people, `wikidata_writeback: true`
+is an explicit opt-in to candidate public-professional facts; `false` records an
+opt-out, and an unset field stays unknown. No person or item is changed by the
+report or the pull sync.
+
+The directory validator warns about malformed `urls.wikidata` values.
+
 Nynorsk, terminology and abbreviations
 --------------------------------------
 

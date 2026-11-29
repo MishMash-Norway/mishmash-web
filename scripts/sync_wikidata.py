@@ -84,14 +84,20 @@ def qid_to_url(qid: str) -> str:
 
 
 def sparql(query: str) -> list[dict]:
-    resp = requests.get(
-        SPARQL_ENDPOINT,
-        params={"query": query, "format": "json"},
-        headers={"User-Agent": USER_AGENT},
-        timeout=60,
-    )
-    resp.raise_for_status()
-    return resp.json()["results"]["bindings"]
+    for attempt in range(3):
+        resp = requests.get(
+            SPARQL_ENDPOINT,
+            params={"query": query, "format": "json"},
+            headers={"User-Agent": USER_AGENT},
+            timeout=60,
+        )
+        if resp.status_code == 429:
+            if attempt < 2:
+                time.sleep(2 * (attempt + 1))
+                continue
+        resp.raise_for_status()
+        return resp.json()["results"]["bindings"]
+    return []
 
 
 def entries(root: Path, section: str):
