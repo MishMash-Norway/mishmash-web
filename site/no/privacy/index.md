@@ -8,6 +8,12 @@ translation_url: /privacy/
 
 Denne nettsiden setter ikke informasjonskapsler (cookies) i nettleseren din, og den bruker ikke tredjeparts analyse- eller reklameverktøy som sporer besøkende.
 
+## Måling
+
+Senteret publiserer målbare opplysninger om selve nettstedet, for eksempel sidevekt, tilgjengelighet, språkfordeling og byggresultater. Disse målingene registrerer ikke enkeltlesere eller lesernes besøk.
+
+Vi teller ikke sidevisninger eller leserveier, samler ikke posisjonsdata og har ikke lagt til en tjeneste for tilbakemeldinger fra lesere. Dette er den foretrukne praksisen inntil et kommunikasjonsspørsmål krever samlede tall og en personverntjeneste kan vurderes, godkjennes og opplyses om.
+
 ## Innhold fra andre nettsteder
 
 To slags innhold på disse sidene kommer fra andre nettsteder.
