@@ -125,8 +125,8 @@ jobs:
       - name: Verify open-data exports
         run: |
           python3 scripts/build_open_data.py
-          rm -rf _site/data
-          cp -a site/data _site/data
+          mkdir -p _site/data
+          cp -a site/data/*.json site/data/*.csv _site/data/
           test -f _site/data/centre.json
           test -f _site/data/people.json
           test -f _site/data/institutions.json
