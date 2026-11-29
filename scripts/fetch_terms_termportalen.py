@@ -43,6 +43,7 @@ BASE = "https://www.termportalen.no/tb"
 TERMBASES = [("UHR", "uhr-termbase", "CC BY 4.0"), ("KI", "termportalen-ki", "CC0")]
 HEADER = """\
 # The centre's everyday vocabulary in English, Bokmål and Nynorsk (issue #78).
+# Entries are sorted alphabetically by their Bokmål `nb` label.
 #
 # Add an entry with `nb` (and `en` if you know it); scripts/fetch_terms_termportalen.py
 # fills `en`, `nn`, `definition`, `source`, `url` and `checked` from Termportalen:
@@ -147,13 +148,25 @@ def fill(entry: dict, hit: dict) -> dict:
     return out
 
 
+def sort_entries(entries: list[dict]) -> list:
+    return sorted(entries, key=lambda entry: str(entry.get("nb") or "").casefold())
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--refresh", action="store_true", help="re-read entries already filled from Termportalen")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--sort-only", action="store_true", help="sort the existing term list without network lookups")
     args = ap.parse_args()
 
     entries = yaml.safe_load(TERMS.read_text(encoding="utf-8")) or []
+    entries = sort_entries(entries)
+    if args.sort_only:
+        if not args.dry_run:
+            TERMS.write_text(HEADER + "\n" + yaml.safe_dump(entries, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
+        print(f"sorted {len(entries)} terms alphabetically by Bokmål label")
+        return 0
+
     session = requests.Session()
     session.headers["User-Agent"] = "mishmash.no term list (https://mishmash.no/; contact@mishmash.no)"
     found = missing = skipped = 0
@@ -171,7 +184,7 @@ def main() -> int:
         print(f"  {e['nb']} → nn {entries[i].get('nn')!r}, en {entries[i].get('en')!r} ({hit['source']})")
     print(f"found {found}, not found {missing}, left alone {skipped}")
     if not args.dry_run:
-        TERMS.write_text(HEADER + "\n" + yaml.safe_dump(entries, allow_unicode=True, sort_keys=False, width=1000),
+        TERMS.write_text(HEADER + "\n" + yaml.safe_dump(sort_entries(entries), allow_unicode=True, sort_keys=False, width=1000),
                          encoding="utf-8")
     return 0
 
