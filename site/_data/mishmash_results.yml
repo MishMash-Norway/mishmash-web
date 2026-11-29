@@ -1,4 +1,4 @@
-synced_at: '2026-11-28T14:12:05Z'
+synced_at: '2026-11-29T14:11:59Z'
 project:
   nva_id: '2744839'
   nva_url: https://nva.sikt.no/projects/2744839
@@ -6498,6 +6498,68 @@ results:
     nva_url: https://nva.sikt.no/registration/019b219ea17f-4491402b-6ffd-4439-84dd-e9b86296138b
   url: https://intellectdiscover.com/content/journals/10.1386/jmpr_00005_1
   nva_url: https://nva.sikt.no/registration/019b219ea17f-4491402b-6ffd-4439-84dd-e9b86296138b
+- title: 'MeshUp #29: Curating, collaboration and working with AI | MishMash Centre
+    for AI and Creativity'
+  lang: en
+  year: '2026'
+  type: Lecture
+  type_label: Lecture
+  group_type: Lecture
+  contributors:
+  - name: Eamon O'Kane
+    role: Creator
+    slug: eamon-okane
+    url: /people/eamon-okane/
+  institutions:
+  - name: University of Bergen
+    slug: university-of-bergen
+    url: /institutions/university-of-bergen/
+  citation:
+    authors:
+    - display: O'Kane, Eamon
+      name: Eamon O'Kane
+      slug: eamon-okane
+      url: /people/eamon-okane/
+    title: 'MeshUp #29: Curating, collaboration and working with AI | MishMash Centre
+      for AI and Creativity'
+    container: 'MeshUp #29: Curating, collaboration and working with AI.'
+    details: Online.
+    abstract: 'This online lecture follows a series of exhibitions and research projects
+      developed with Scott Rettberg and the Centre for Digital Narratives at the University
+      of Bergen, and asks what happens when exhibition-making is treated as a form
+      of research. It begins with Hyperobjects, co-curated and shown in Bergen and
+      Berkeley, which gathered artistic and research practices around climate change,
+      ecology, technology and Timothy Morton’s concept of the hyperobject. It continues
+      with Posthuman, developed around the Electronic Literature Organization conference
+      at the Faculty of Fine Art, Music and Design.
+
+
+      The main case is More Than Meets AI, an international exhibition and research
+      project shown in Bergen, Berkeley, Chicago and Lake Forest, which examines what
+      AI means for creativity, narrative and artistic production, and the questions
+      it opens about authorship, mediation and the relationship between human and
+      machine-generated images.
+
+
+      From there the talk moves into painting. O’Kane’s essay “A Human Story of Working
+      with AI in the Artist’s Studio: Painting, Mediation, and the Question of Intentionality”,
+      published in Contemporary Perspectives on AI and Narrative by the Open Library
+      of Humanities, comes out of his own studio practice. It does not ask whether
+      AI will replace painters. It asks a narrower question: what happens when an
+      AI-generated image enters the studio, and what does it mean to paint from one.
+      The argument draws on Isabelle Graw on painting as a “quasi-person”, Gilles
+      Deleuze on the diagram and bodily sensation, N. Katherine Hayles on embodied
+      cognition, and Foucault and Michael Fried on the tableau.
+
+
+      The through-line is a claim about artistic research: that it can make spaces
+      where an emerging technology is not demonstrated or discussed, but tested critically
+      and materially.'
+    full_text_url: https://hdl.handle.net/11250/5604164
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a2230744b4-5637ea3d-28c1-4e83-b27d-942a343b0cf8
+  url: https://mishmash.no/events/meshup-29/
+  nva_url: https://nva.sikt.no/registration/01a2230744b4-5637ea3d-28c1-4e83-b27d-942a343b0cf8
 - title: Steps to an Ego-logy of Mind
   lang: en
   year: '2026'

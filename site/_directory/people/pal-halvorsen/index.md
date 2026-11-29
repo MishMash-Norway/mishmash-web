@@ -194,8 +194,8 @@ selected_works:
 - title: 'ECG-IMN: Interpretable Mesomorphic Neural Networks for 12-Lead Electrocardiogram
     Interpretation'
   year: '2026'
-  source: Journal article
-  group_type: Journal article
+  source: Book chapter
+  group_type: Book chapter
   url: https://doi.org/10.1109/cbms69103.2026.00186
   contributors:
   - name: Vajira L B Thambawita
