@@ -61,7 +61,7 @@ jobs:
 
   build_site:
     name: Build static site
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: validate_directory
     steps:
       - name: Checkout
@@ -76,7 +76,17 @@ jobs:
       - name: Install Apertium (Bokmål to Nynorsk)
         run: |
           start=$(date +%s)
-          sudo apt-get update -q && sudo apt-get install -y -q apertium apertium-nno-nob
+          success=false
+          for attempt in 1 2 3; do
+            if sudo apt-get update -qq && sudo apt-get install -y -q apertium apertium-nno-nob; then
+              success=true
+              break
+            fi
+            echo "Apertium package installation attempt $attempt failed"
+          done
+          if [[ "$success" != true ]]; then
+            exit 1
+          fi
           elapsed=$(( $(date +%s) - start ))
           echo "APERTIUM_SECONDS=$elapsed" >> "$GITHUB_ENV"
 
@@ -282,7 +292,7 @@ jobs:
 
   themes:
     name: Student themes (non-blocking)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: build_site
     steps:
       - name: Checkout
@@ -301,7 +311,21 @@ jobs:
           bundler-cache: true
 
       - name: Install Apertium (Bokmål to Nynorsk)
-        run: sudo apt-get update -q && sudo apt-get install -y -q apertium apertium-nno-nob
+        run: |
+          start=$(date +%s)
+          success=false
+          for attempt in 1 2 3; do
+            if sudo apt-get update -qq && sudo apt-get install -y -q apertium apertium-nno-nob; then
+              success=true
+              break
+            fi
+            echo "Apertium package installation attempt $attempt failed"
+          done
+          if [[ "$success" != true ]]; then
+            exit 1
+          fi
+          elapsed=$(( $(date +%s) - start ))
+          echo "APERTIUM_SECONDS=$elapsed" >> "$GITHUB_ENV"
 
       - name: Generate the Nynorsk mirror
         run: pip install -q PyYAML requests && python3 scripts/build_nynorsk.py
