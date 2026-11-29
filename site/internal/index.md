@@ -26,6 +26,7 @@ This page collects internal MishMash resources.
 - [Channel strategy](/internal/kanalstrategi/)
 - [Communication strategy](/internal/communication-strategy/)
 - Surveys and plans: [partner communication strategies](/internal/partner-communication-strategies/), [Nynorsk](/internal/nynorsk/), [Sami and Kven](/internal/sami-kven/), [multilingual content](/internal/multilingual-content/)
+- [Photograph licence and consent brief](/internal/photography/)
 
 ## Work packages
 
