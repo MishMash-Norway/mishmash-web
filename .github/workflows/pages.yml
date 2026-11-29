@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -46,7 +46,17 @@ jobs:
       - name: Install Apertium (Bokmål to Nynorsk)
         run: |
           start=$(date +%s)
-          sudo apt-get update -q && sudo apt-get install -y -q apertium apertium-nno-nob
+          success=false
+          for attempt in 1 2 3; do
+            if sudo apt-get update -qq && sudo apt-get install -y -q apertium apertium-nno-nob; then
+              success=true
+              break
+            fi
+            echo "Apertium package installation attempt $attempt failed"
+          done
+          if [[ "$success" != true ]]; then
+            exit 1
+          fi
           elapsed=$(( $(date +%s) - start ))
           echo "APERTIUM_SECONDS=$elapsed" >> "$GITHUB_ENV"
 
@@ -112,6 +122,20 @@ jobs:
             rm -rf "_site/ui/$theme/internal" "_site/ui/$theme/CNAME"
           done
 
+      - name: Verify open-data exports
+        run: |
+          python3 scripts/build_open_data.py
+          mkdir -p _site/data
+          cp -a site/data/*.json site/data/*.csv _site/data/
+          test -f _site/data/centre.json
+          test -f _site/data/people.json
+          test -f _site/data/institutions.json
+          test -f _site/data/projects.json
+          test -f _site/data/results.json
+          test -f _site/data/events.json
+          test -f _site/data/terminology.json
+          test -f _site/data/terms.json
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
@@ -121,7 +145,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: build
     steps:
       # GitHub Pages intermittently fails at syncing_files with
