@@ -424,6 +424,16 @@ reports contrast at 7:1, targets under 44 pixels and lines over 80 characters
 with `--fail` for a theme whose `_config.yml` declares `wcag_target: AAA`. All
 of these run against a served `_site` at `http://127.0.0.1:4000`.
 
+Social publishing
+-----------------
+
+`prepare_social_posts.py` reads news and event front matter and prepares Mastodon
+and Bluesky drafts with the same public URLs, character limits and no network
+requests. Use `--kind news`, `--kind events`, `--since YYYY-MM-DD`, `--limit` and
+`--json` to review a small slice. Placeholder events are omitted. It is a dry-run
+tool: publishing still requires explicit account credentials and a separate
+opt-in workflow.
+
 The centre's own facts
 ----------------------
 
