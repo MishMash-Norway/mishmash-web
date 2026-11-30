@@ -16,8 +16,10 @@ people:
 - alexander-refsum-jensenius
 - eirik-slinning-karlsen
 - eskil-muan-saether
+- thomas-de-ridder
 institutions:
 - university-of-oslo
+- university-of-bergen
 projects:
 - the-mishmash-website
 ---
@@ -61,8 +63,9 @@ Cross-work-package initiative, closest to [WP7](/wp7/)
 ## People
 
 - Project leader: [Alexander Refsum Jensenius](/people/alexander-refsum-jensenius/)
-- Participants: [Eskil Muan Sæther](/people/eskil-muan-saether/), [Eirik Slinning Karlsen](/people/eirik-slinning-karlsen/)
+- Participants: [Eskil Muan Sæther](/people/eskil-muan-saether/), [Eirik Slinning Karlsen](/people/eirik-slinning-karlsen/), [Thomas de Ridder](/people/thomas-de-ridder/)
 
 ## Institutions
 
 - [University of Oslo](/institutions/university-of-oslo/)
+- [University of Bergen](/institutions/university-of-bergen/)

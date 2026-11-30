@@ -9,7 +9,8 @@ image: /assets/images/portraits/Thomas_de_Ridder_UiB.jpg
 institution: university-of-bergen
 institutions:
 - university-of-bergen
-projects: []
+projects:
+- creative-admin
 roles:
 - Research Advisor
 urls:
