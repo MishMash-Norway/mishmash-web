@@ -17,6 +17,7 @@ Alt på dette nettstedet ligger som rene filer, og kan derfor publiseres som dat
 | Resultater | Forskningsresultater registrert for senteret i NVA: tittel, år, type, DOI, bidragsytere, institusjoner. | [results.json](/data/results.json) | [results.csv](/data/results.csv) |
 | Arrangementer | MishMash-arrangementer, tidligere og kommende, med tid og sted. | [events.json](/data/events.json) | [events.csv](/data/events.csv) |
 | Terminologi | Senterets begreper på engelsk, bokmål og nynorsk, med en enkel forklaring av hvert begrep og lenke til oppslaget i [ordlisten](/no/about/glossary/). Nynorskformen er den gjennomgåtte, og den er fasiten de automatisk oversatte nynorsksidene måles mot. | [terminology.json](/data/terminology.json) | [terminology.csv](/data/terminology.csv) |
+| Kurs | Et begynnerutvalg av relevante kurs ved partnerinstitusjoner, med institusjon, nivå, studiepoeng, språk og arbeidspakker. | [courses.json](/data/courses.json) | [courses.csv](/data/courses.csv) |
 
 Hver JSON-fil har samme form: `title`, `licence`, `sources`, `terms`, `generated_at`, `count` og `items`. CSV-filene slår sammen lister med semikolon og nøstede felt med understrek. Personer og institusjoner har også identifikatorene sine som `sameAs` i de strukturerte dataene på sine egne sider, og arrangementene finnes som [kalenderstrøm](/events/calendar.ics). En kort beskrivelse for språkmodeller ligger på [/llms.txt](/llms.txt).
 

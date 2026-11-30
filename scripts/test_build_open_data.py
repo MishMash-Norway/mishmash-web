@@ -81,6 +81,26 @@ class RowTests(unittest.TestCase):
             rows = {row["slug"]: row for row in b.event_rows(root)}
             self.assertEqual(rows["nynorsk"]["lang"], "nn")
 
+    def test_course_rows_include_institution_facts(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d); make_site(root)
+            (root / "_data").mkdir(exist_ok=True)
+            (root / "_data" / "courses.yml").write_text("""- code: IN3050
+  title: Introduction to Artificial Intelligence
+  institution: university-of-oslo
+  level: bachelor
+  credits: 10
+  language: English
+  semesters: [autumn, spring]
+  work_packages: [WP1]
+  tags: [artificial intelligence]
+""", encoding="utf-8")
+            rows = b.course_rows(root)
+            self.assertEqual(rows[0]["code"], "IN3050")
+            self.assertEqual(rows[0]["institution"], "university-of-oslo")
+            self.assertEqual(rows[0]["institution_url"], "https://mishmash.no/institutions/university-of-oslo/")
+            self.assertEqual(rows[0]["semesters"], ["autumn", "spring"])
+
     def test_flatten_for_csv(self):
         flat = b.flatten({"slug": "a", "institutions": ["x", "y"], "identifiers": {"orcid": "o"}})
         self.assertEqual(flat, {"slug": "a", "institutions": "x; y", "identifiers_orcid": "o"})

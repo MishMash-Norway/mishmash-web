@@ -1,0 +1,75 @@
+# Curated course candidates from scripts/sync_courses_from_dbh.py.
+# DBH does not provide institution course-page URLs, so every row has an
+# institution link until the education work package supplies a direct URL.
+- code: IN3050
+  title: Introduction to Artificial Intelligence and Machine Learning
+  institution: university-of-oslo
+  level: bachelor
+  credits: 10
+  language: English
+  semesters: [autumn, spring]
+  work_packages: [WP1, WP4]
+  tags: [artificial intelligence, machine learning]
+- code: IN4050
+  title: Introduction to Artificial Intelligence and Machine Learning
+  institution: university-of-oslo
+  level: master
+  credits: 10
+  language: English
+  semesters: [autumn, spring]
+  work_packages: [WP1, WP4]
+  tags: [artificial intelligence, machine learning]
+- code: MCT4052
+  title: Music and Machine Learning
+  institution: university-of-oslo
+  level: master
+  credits: 10
+  language: English
+  semesters: [autumn, spring]
+  work_packages: [WP1, WP2, WP4]
+  tags: [music technology, artificial intelligence, machine learning]
+- code: MM-403-G
+  title: Interaction Design
+  institution: university-of-agder
+  level: master
+  credits: 7.5
+  language: English
+  semesters: [autumn, spring]
+  work_packages: [WP1, WP2, WP4]
+  tags: [interaction design]
+- code: MU-150
+  title: Music Technology
+  institution: university-of-agder
+  level: bachelor
+  credits: 15
+  language: Norwegian
+  semesters: [autumn, spring]
+  work_packages: [WP1, WP2]
+  tags: [music technology]
+- code: KF-604-1
+  title: Music Technology and Production
+  institution: university-of-agder
+  level: phd
+  credits: 10
+  language: Norwegian
+  semesters: [autumn, spring]
+  work_packages: [WP1, WP2]
+  tags: [music technology, production]
+- code: DES4016-1
+  title: "Interaction Design 2: Design for Digital Products"
+  institution: oslo-school-of-architecture-and-design
+  level: master
+  credits: 24
+  language: English
+  semesters: [autumn, spring]
+  work_packages: [WP1, WP2, WP4]
+  tags: [interaction design, digital products]
+- code: ITVKI10324-1
+  title: Generative Artificial Intelligence for Creative Industries
+  institution: ostfold-university-college
+  level: bachelor
+  credits: 2.5
+  language: Norwegian
+  semesters: [autumn]
+  work_packages: [WP1, WP4, WP5]
+  tags: [generative artificial intelligence, creative industries]
