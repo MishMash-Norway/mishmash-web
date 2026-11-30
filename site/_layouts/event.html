@@ -71,6 +71,10 @@ END:VCALENDAR
     {% if page.location %}
       <span class="event-location"> · {{ page.location }}</span>
     {% endif %}
+    {% if page.moderator %}
+      {% assign moderator_doc = site.directory | where: "type", "person" | where: "name", page.moderator | first %}
+      <span class="event-moderator"> · Moderator: {% if moderator_doc %}<a href="{{ moderator_doc.url | relative_url }}">{{ page.moderator }}</a>{% else %}{{ page.moderator }}{% endif %}</span>
+    {% endif %}
     <span> · <a href="{{ google_calendar_url | strip }}" rel="noopener" target="_blank">Add to calendar</a></span>
   </div>
 </section>
