@@ -180,6 +180,7 @@ DATASETS = {
     "events": ("MishMash events, past and upcoming", "CC0", ["the centre"]),
     "terminology": ("MishMash terminology in English, Bokmål and Nynorsk", "CC0", ["the centre"]),
     "terms": ("Everyday vocabulary of the centre in English, Bokmål and Nynorsk, from Termportalen", "Each row keeps its source's licence: UHR's termbase CC BY 4.0, the AI termbase CC0, the centre's own choices CC0", ["UHR", "Termportalen", "the centre"]),
+    "courses": ("Relevant courses at MishMash partner institutions", "The course catalogue is CC0; course facts originate in the DBH open course register", ["DBH", "the education work package"]),
 }
 
 
@@ -278,6 +279,34 @@ def write(name: str, rows: list[dict]) -> None:
             w.writerow(r)
 
 
+def course_rows(root: Path) -> list[dict]:
+    path = root / "_data" / "courses.yml"
+    if not path.exists():
+        return []
+    institutions = {
+        data["slug"]: data
+        for section, _folder, _file, data, _body in iter_directory_entries(root)
+        if section == "institutions"
+    }
+    rows = []
+    for course in yaml.safe_load(path.read_text(encoding="utf-8")) or []:
+        institution = institutions.get(course.get("institution")) or {}
+        rows.append({
+            "code": course.get("code", ""),
+            "title": course.get("title", ""),
+            "institution": course.get("institution", ""),
+            "institution_name": institution.get("name") or course.get("institution", ""),
+            "institution_url": SITE_URL + "/institutions/" + course.get("institution", "") + "/",
+            "level": course.get("level", ""),
+            "credits": course.get("credits"),
+            "language": course.get("language", ""),
+            "semesters": course.get("semesters") or [],
+            "work_packages": course.get("work_packages") or [],
+            "tags": course.get("tags") or [],
+        })
+    return rows
+
+
 def main() -> int:
     root = SITE_ROOT
     facts_path = root / "_data" / "wikidata_institutions.yml"
@@ -290,6 +319,7 @@ def main() -> int:
         "events": event_rows(root),
         "terminology": terminology_rows(root),
         "terms": term_rows(root),
+        "courses": course_rows(root),
     }
     for name, rows in sets.items():
         write(name, rows)

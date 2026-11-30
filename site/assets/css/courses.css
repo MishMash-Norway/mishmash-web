@@ -1,0 +1,9 @@
+.course-directory-controls { display: flex; align-items: end; gap: 1rem; flex-wrap: wrap; margin: 2rem 0 1rem; }
+.course-directory-controls label { display: block; font-weight: 700; }
+.course-directory-controls input,
+.course-directory-controls select { min-height: 2.55rem; }
+.course-directory-controls input { min-width: 18rem; }
+.course-directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem; }
+.course-directory-item { border: 1px solid var(--mm-border, #c8c8c8); padding: 1rem; }
+.course-directory-item h2 { font-size: 1.25rem; margin-top: 0; }
+.course-directory-item[hidden] { display: none; }
