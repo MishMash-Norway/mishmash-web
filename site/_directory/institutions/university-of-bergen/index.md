@@ -36,11 +36,11 @@ people:
 - trond-lossius
 projects:
 - ai-as-environment
-- creative-admin
 - ai-integration-film-tv-education
 - ai-transcription-of-music
 - archival-intelligence
 - co-designing-accessible-ai-tools-with-music-therapists
+- creative-admin
 - curating-ai-driven-artistic-processes
 - music-archive-of-the-future
 - musical-doppelgangers

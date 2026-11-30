@@ -46,6 +46,24 @@ search_keywords:
 - Class Imbalance Problem for Machine Learning
 - Unsupervised Machine Learning Algorithms
 selected_works:
+- title: Test-Time Absence Awareness in Vision-Language Models for Physical AI
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://openreview.net/pdf?id=LMVOEyYq02
+  contributors:
+  - name: DoYoung Kim
+    role: Creator
+  - name: Changkyu Choi
+    role: Creator
+    slug: changkyu-choi
+    url: /people/changkyu-choi/
+  - name: Adín Ramírez Rivera
+    role: Creator
+  - name: YunSeok Choi
+    role: Creator
+  - name: Jee-Hyong Lee
+    role: Creator
 - title: 'PubTables-QA: a Multi-Page Table Visual Question Answering for Cross-Page
     Table Reasoning'
   year: '2026'
@@ -114,7 +132,7 @@ selected_works:
   year: '2026'
   source: Journal article
   group_type: Journal article
-  url: https://arxiv.org/abs/2605.14563
+  url: https://nips.cc/virtual/2026/loc/sydney/poster/154827
   contributors:
   - name: Bae, Suyoung
     role: Creator
@@ -374,24 +392,6 @@ selected_works:
   - name: Thomas Nagler
     role: Creator
   - name: Amber Leeson
-    role: Creator
-- title: Differentiable Hierarchical Visual Tokenization
-  year: '2025'
-  source: Journal article
-  group_type: Journal article
-  url: https://doi.org/10.52202/085713-2930
-  contributors:
-  - name: Marius Aasan
-    role: Creator
-  - name: Martine Hjelkrem Tan
-    role: Creator
-  - name: Nico Catalano
-    role: Creator
-  - name: Changkyu Choi
-    role: Creator
-    slug: changkyu-choi
-    url: /people/changkyu-choi/
-  - name: Adín Ramírez Rivera
     role: Creator
 source_mentions: []
 summary: ''

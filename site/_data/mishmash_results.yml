@@ -1,4 +1,4 @@
-synced_at: '2026-11-29T14:11:59Z'
+synced_at: '2026-11-30T16:48:08Z'
 project:
   nva_id: '2744839'
   nva_url: https://nva.sikt.no/projects/2744839
@@ -5840,6 +5840,9 @@ results:
   - name: Lee, Jee-Hyong
     role: Creator
   institutions:
+  - name: University of Inland Norway
+    slug: university-of-inland-norway
+    url: /institutions/university-of-inland-norway/
   - name: University of Oslo
     slug: university-of-oslo
     url: /institutions/university-of-oslo/
@@ -5878,7 +5881,7 @@ results:
     full_text_url: https://hdl.handle.net/11250/5536607
     full_text_kind: archive
     nva_url: https://nva.sikt.no/registration/019f627caf49-605ce832-34e7-407c-891a-f3b73083f2b8
-  url: https://arxiv.org/abs/2605.14563
+  url: https://nips.cc/virtual/2026/loc/sydney/poster/154827
   nva_url: https://nva.sikt.no/registration/019f627caf49-605ce832-34e7-407c-891a-f3b73083f2b8
 - title: 'PubTables-QA: A Benchmark Toward Cross-Page Table Reasoning in Table Visual
     Question Answering'
@@ -11803,8 +11806,7 @@ results:
     nva_url: https://nva.sikt.no/registration/019be71b705a-3cdddeaa-57e9-4ed4-abad-daeea67f6b9b
   url: https://www.forskerforum.no/forskerlivet/mitt-tips-til-gjesteforskere-heng-ved-kaffemaskinen/
   nva_url: https://nva.sikt.no/registration/019be71b705a-3cdddeaa-57e9-4ed4-abad-daeea67f6b9b
-- title: 'Supervisor for Master thesis: "Moving with the Music: A Novel Robotic Floor
-    for Motion-Enhanced Music Experience" (60 ECTS)'
+- title: 'Moving with the Music: A Novel Robotic Floor for Motion-Enhanced Music Experience'
   lang: en
   year: '2026'
   type: DegreeMaster
@@ -11829,15 +11831,15 @@ results:
     authors:
     - display: Slåttum, Sigmund Kleivene
       name: Sigmund Kleivene Slåttum
-    title: 'Supervisor for Master thesis: "Moving with the Music: A Novel Robotic
-      Floor for Motion-Enhanced Music Experience" (60 ECTS)'
+    title: 'Moving with the Music: A Novel Robotic Floor for Motion-Enhanced Music
+      Experience'
     container: ''
     details: ''
     abstract: 'This thesis investigates how synchronized whole-body movement shapes
-      the experience of listening
+      the experience of listen-
 
-      to music. The two research questions ask whether floor movement changes the
-      listening
+      ing to music. The two research questions ask whether floor movement changes
+      the listening
 
       experience, and whether the specific character of the movement matters for that
       experience.
@@ -11849,15 +11851,15 @@ results:
       person standing
 
       on it in a vertical rolling motion derived from features extracted from the
-      music. Two motion patterns
+      music. Two motion pat-
 
-      were implemented for use in the study: a simple pattern oscillating at the beat
-      frequency,
+      terns were implemented for use in the study: a simple pattern oscillating at
+      the beat frequency,
 
       and a complex pattern that combines two sinusoids whose amplitudes vary with
-      the spectral content
+      the spectral con-
 
-      of the music. The hardware, software, and trajectory generation are described
+      tent of the music. The hardware, software, and trajectory generation are described
       in detail in the
 
       thesis, and form a methodological contribution alongside the empirical findings.
@@ -11873,9 +11875,9 @@ results:
       design was used.
 
       Semi-structured interviews were analyzed with reflexive thematic analysis, alongside
-      Likert ratings,
+      Likert rat-
 
-      amplitude adjustment logs, synchronization measurements, and video observations.
+      ings, amplitude adjustment logs, synchronization measurements, and video observations.
       Three
 
       themes were constructed from the interviews: Enjoyment, Emotion, and Congruence.
@@ -11897,10 +11899,10 @@ results:
       shaped the
 
       experience but its specific role could not be settled within this study.'
-    full_text_url: https://hdl.handle.net/11250/5538832
+    full_text_url: https://hdl.handle.net/11250/5542991
     full_text_kind: archive
-    nva_url: https://nva.sikt.no/registration/019fb812f3c4-da54c6b0-39a3-4359-9a7c-6af13991ed68
-  nva_url: https://nva.sikt.no/registration/019fb812f3c4-da54c6b0-39a3-4359-9a7c-6af13991ed68
+    nva_url: https://nva.sikt.no/registration/019fdb852f5a-e9835b29-6453-410d-bf99-5eca52bdfcd4
+  nva_url: https://nva.sikt.no/registration/019fdb852f5a-e9835b29-6453-410d-bf99-5eca52bdfcd4
 - title: 'Beyond Generation: What Does Critical AI Mean in Artistic Practice'
   lang: en
   year: '2026'

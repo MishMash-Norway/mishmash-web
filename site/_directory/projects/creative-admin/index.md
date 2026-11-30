@@ -18,8 +18,8 @@ people:
 - eskil-muan-saether
 - thomas-de-ridder
 institutions:
-- university-of-oslo
 - university-of-bergen
+- university-of-oslo
 projects:
 - the-mishmash-website
 ---

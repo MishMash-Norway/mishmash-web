@@ -12,7 +12,7 @@ projects: []
 roles:
 - Member
 urls:
-  personal_website: ''
+  personal_website: https://mishmash.no/people/fabio-sabetta-morales/
   institutional_website: ''
   github: ''
   linkedin: https://www.linkedin.com/in/sabetta-morales

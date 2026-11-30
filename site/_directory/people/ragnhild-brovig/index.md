@@ -42,7 +42,7 @@ selected_works:
   year: '2026'
   source: Book chapter
   group_type: Book chapter
-  url: https://www.routledge.com/The-Routledge-Handbook-to-the-Popular-Music-Cover-Song-Vivid-Versions-and-Musical-Subjectivities/Alleyne-Burns/p/book/9781032789484
+  url: https://doi.org/10.4324/9781003489924-27
   contributors:
   - name: Ragnhild Brøvig
     role: Creator

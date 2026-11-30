@@ -44,6 +44,20 @@ search_keywords:
 - Spatial Audio
 - Interaction Design
 selected_works:
+- title: Development and Cultural Adaptation of a Norwegian Version of the Test of
+    Listening Difficulties–Universal for Adults
+  year: '2026'
+  source: Conference poster
+  group_type: Conference
+  contributors:
+  - name: Cathrine Rismo Redi-Tränk
+    role: Creator
+  - name: Anders Nordahl-Hansen
+    role: Creator
+  - name: Georgios Marentakis
+    role: Creator
+    slug: georgios-marentakis
+    url: /people/georgios-marentakis/
 - title: Educational professionals' perspectives on hearing protection devices for
     autistic students
   year: '2026'
@@ -182,23 +196,6 @@ selected_works:
     role: Creator
     slug: georgios-marentakis
     url: /people/georgios-marentakis/
-- title: Diagnosing Auditory Processing Disorder in Adults - A Scoping Review of Diagnostic
-    Gaps
-  year: '2025'
-  source: Conference poster
-  group_type: Conference
-  url: https://www.researchgate.net/publication/392123286_DIAGNOSING_AUDITORY_PROCESSING_DISORDER_IN_ADULTS_-_A_SCOPING_REVIEW_OF_DIAGNOSTIC_GAPS
-  contributors:
-  - name: Cathrine Rismo Redi
-    role: Creator
-  - name: Anders Dechsling
-    role: Creator
-  - name: Georgios Marentakis
-    role: Creator
-    slug: georgios-marentakis
-    url: /people/georgios-marentakis/
-  - name: Anders  Nordahl-Hansen
-    role: Creator
 source_mentions:
 - about/organisation/wp-leaders/index.md
 summary: Georgios Marentakis has a background in HCI and Sound and Music Computing

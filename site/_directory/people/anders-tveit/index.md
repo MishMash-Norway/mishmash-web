@@ -51,6 +51,54 @@ search_keywords:
 - Music
 - Music Technology
 selected_works:
+- title: A visit to the Sibelius Academy
+  year: '2026'
+  source: Report
+  group_type: Report
+  contributors:
+  - name: Jon Balke
+    role: Creator
+  - name: Ulf Holand
+    role: Creator
+  - name: Anders Tveit
+    role: Creator
+    slug: anders-tveit
+    url: /people/anders-tveit/
+- title: Recording@nmh
+  year: '2026'
+  source: Report
+  group_type: Report
+  contributors:
+  - name: Ulf Holand
+    role: Creator
+  - name: Jon Balke
+    role: Creator
+  - name: Anders Tveit
+    role: Creator
+    slug: anders-tveit
+    url: /people/anders-tveit/
+- title: Spektrafon
+  year: '2026'
+  source: Design
+  group_type: Design
+  contributors:
+  - name: Anders Tveit
+    role: Designer
+    slug: anders-tveit
+    url: /people/anders-tveit/
+- title: Kringlyd historie
+  year: '2026'
+  source: Research report
+  group_type: Research report
+  contributors:
+  - name: Anders Tveit
+    role: Creator
+    slug: anders-tveit
+    url: /people/anders-tveit/
+  - name: Ulf Holand
+    role: Creator
+  - name: Jon Balke
+    role: Creator
 - title: Concert European Platform for Artistic Research in Music (EPARM) 2027 at
     Norwegian Academy og Music 9.4 2026
   year: '2026'
@@ -139,67 +187,6 @@ selected_works:
     role: Creator
     slug: anders-tveit
     url: /people/anders-tveit/
-- title: Electric Audio Unit - Aparte Festival
-  year: '2025'
-  source: Music performance
-  group_type: Music performance
-  contributors:
-  - name: Mathieu Lacroix
-    role: Musician
-    slug: mathieu-lacroix
-    url: /people/mathieu-lacroix/
-  - name: Natasha Barrett
-    role: Musician
-  - name: Ernst van der Loo
-    role: Musician
-  - name: Anders Tveit
-    role: Organizer
-    slug: anders-tveit
-    url: /people/anders-tveit/
-- title: Mesmerisms no.1
-  year: '2022'
-  source: Music performance
-  group_type: Music performance
-  url: https://spatialaudiogathering.github.io/April1.html#D2AV2
-  contributors:
-  - name: Anders Tveit
-    role: Composer
-    slug: anders-tveit
-    url: /people/anders-tveit/
-- title: Online Binaural concert with 3D sound and video
-  year: '2022'
-  source: Music performance
-  group_type: Music performance
-  contributors:
-  - name: Mathieu Lacroix
-    role: Organizer
-    slug: mathieu-lacroix
-    url: /people/mathieu-lacroix/
-  - name: Anders Tveit
-    role: Composer
-    slug: anders-tveit
-    url: /people/anders-tveit/
-  - name: Natasha Barrett
-    role: Organizer
-  - name: Ernst van der Loo
-    role: Organizer
-- title: EAU presents four world premiers of 3D electroacoustic music
-  year: '2022'
-  source: Music performance
-  group_type: Music performance
-  contributors:
-  - name: Mathieu Lacroix
-    role: Organizer
-    slug: mathieu-lacroix
-    url: /people/mathieu-lacroix/
-  - name: Anders Tveit
-    role: Composer
-    slug: anders-tveit
-    url: /people/anders-tveit/
-  - name: Natasha Barrett
-    role: Organizer
-  - name: Ernst van der Loo
-    role: Organizer
 source_mentions: []
 summary: ''
 description: University lecturer, Fagseksjon for musikkteori, komposisjon og musikkteknologi,

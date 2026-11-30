@@ -42,6 +42,21 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: Stochastic Parrots or True Virtuosos? Digging Deeper Into the Audio-Video
+    Understanding of AVQA Models
+  year: '2026'
+  source: Book chapter
+  group_type: Book chapter
+  url: https://aclanthology.org/2026.nlp4musa-1.3/
+  contributors:
+  - name: Sara Pernille Jensen
+    role: Creator
+  - name: Hallvard Innset Hurum
+    role: Creator
+  - name: Anna-Maria Christodoulou
+    role: Creator
+    slug: anna-maria-christodoulou
+    url: /people/anna-maria-christodoulou/
 - title: LightHearted—A Framework for Mapping ECG Signals to Light Parameters in Performing
     Arts
   year: '2026'
@@ -217,24 +232,6 @@ selected_works:
     role: Creator
     slug: kyrre-glette
     url: /people/kyrre-glette/
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-- title: Multimodal music datasets? Challenges and future goals in music processing
-  year: '2024'
-  source: Journal article
-  group_type: Journal article
-  url: https://doi.org/10.1007/s13735-024-00344-6
-  contributors:
-  - name: Anna-Maria Christodoulou
-    role: Creator
-    slug: anna-maria-christodoulou
-    url: /people/anna-maria-christodoulou/
-  - name: Olivier Lartillot
-    role: Creator
-    slug: olivier-lartillot
-    url: /people/olivier-lartillot/
   - name: Alexander Refsum Jensenius
     role: Creator
     slug: alexander-refsum-jensenius
