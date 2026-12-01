@@ -23,6 +23,10 @@ other_projects:
 - title: fourMs Lab Upgrade
   url: https://nva.sikt.no/projects/2748527
   nva_id: '2748527'
+- title: 'GROOVE: Mapping, Modeling, and Perceiving the Combinatorics of Groove-Based
+    Rhythms'
+  url: https://nva.sikt.no/projects/2763588
+  nva_id: '2763588'
 - title: MishMash - Center for AI & Creativity
   url: https://nva.sikt.no/projects/2780323
   nva_id: '2780323'
@@ -73,6 +77,21 @@ search_keywords:
 - Music Technology
 - Sound Analysis /Synthesis
 selected_works:
+- title: 'Ambiviz: A Python Toolbox For Ambisonic Audio and 360-Degree Video Visualization'
+  year: '2026'
+  source: Conference poster
+  group_type: Conference
+  contributors:
+  - name: Jinyue Guo
+    role: Creator
+  - name: Maham Riaz
+    role: Creator
+    slug: maham-riaz
+    url: /people/maham-riaz/
+  - name: Alexander Refsum Jensenius
+    role: Creator
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
 - title: Investigating the Effects of “Feeling Moved” and “Groove” on Standstill
   year: '2026'
   source: Journal article
@@ -243,22 +262,6 @@ selected_works:
     role: Researcher
     slug: victoria-johnson
     url: /people/victoria-johnson/
-- title: 'Pilot study: jazz guitar motion capture (Stein Helge Solstad, 2012)'
-  year: '2026'
-  source: Dataset
-  group_type: Dataset
-  url: https://zenodo.org/records/21360544
-  contributors:
-  - name: Voldsund, Arve
-    role: DataCollector
-  - name: Stein Helge Solstad
-    role: Researcher
-  - name: Alexander Refsum Jensenius
-    role: Researcher
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-  - name: Rolf Inge Godøy
-    role: Supervisor
 source_mentions:
 - about/organisation/board/index.md
 summary: Alexander Refsum Jensenius (BA, MA, MSc, PhD) is Professor of music technology

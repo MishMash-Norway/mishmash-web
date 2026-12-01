@@ -99,6 +99,8 @@ selected_works:
     role: Creator
   - name: Eirik Slinning Karlsen
     role: Creator
+    slug: eirik-slinning-karlsen
+    url: /people/eirik-slinning-karlsen/
   - name: Live Håndlykken Kvale
     role: Creator
   - name: Bruno Laeng

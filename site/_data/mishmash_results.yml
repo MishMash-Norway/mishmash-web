@@ -1,4 +1,4 @@
-synced_at: '2026-11-30T16:48:08Z'
+synced_at: '2026-12-01T23:40:49Z'
 project:
   nva_id: '2744839'
   nva_url: https://nva.sikt.no/projects/2744839
@@ -7136,6 +7136,56 @@ results:
     full_text_kind: archive
     nva_url: https://nva.sikt.no/registration/01a1c25a32c7-58edbff8-0542-4d03-937c-6f6e266a8fa7
   nva_url: https://nva.sikt.no/registration/01a1c25a32c7-58edbff8-0542-4d03-937c-6f6e266a8fa7
+- title: 'Panel: Solutions and Opportunities Across the Creative Value Chain'
+  lang: en
+  year: '2026'
+  type: OtherPresentation
+  type_label: Presentation
+  group_type: Lecture
+  contributors:
+  - name: Martin Clancy
+    role: Creator
+  - name: Andrew Melchior
+    role: Creator
+  - name: Sveinung Golimo
+    role: Creator
+  - name: Siri-Helen Egeland
+    role: Creator
+  - name: Torill Haugen
+    role: Creator
+  - name: Daniel Nordgård
+    role: RoleOther
+    slug: daniel-nordgard
+    url: /people/daniel-nordgard/
+  institutions:
+  - name: University of Agder
+    slug: university-of-agder
+    url: /institutions/university-of-agder/
+  citation:
+    authors:
+    - display: Clancy, Martin
+      name: Martin Clancy
+    - display: Melchior, Andrew
+      name: Andrew Melchior
+    - display: Golimo, Sveinung
+      name: Sveinung Golimo
+    - display: Egeland, Siri-Helen
+      name: Siri-Helen Egeland
+    - display: Haugen, Torill
+      name: Torill Haugen
+    title: 'Panel: Solutions and Opportunities Across the Creative Value Chain'
+    container: MishMash Opening Conference.
+    details: Kristiansand.
+    abstract: AI presents not only challenges but also opportunities for the creative
+      industries. This panel explores how we can move beyond identifying problems
+      to developing workable solutions across the creative value chain—from artistic
+      creation and performances to ownership, rights, and value distribution. Bringing
+      together perspectives from music, film, and visual art, the discussion invites
+      panellists and audiences alike to explore constructive ways forward.
+    full_text_url: https://hdl.handle.net/11250/5605123
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a187ad5366-106532c4-c779-4716-8f70-8fc3a2ca2482
+  nva_url: https://nva.sikt.no/registration/01a187ad5366-106532c4-c779-4716-8f70-8fc3a2ca2482
 - title: 'MeshUp #18: Copyright, Street Art and AI | MishMash Centre for AI and Creativity'
   lang: en
   year: '2026'
@@ -9380,27 +9430,27 @@ results:
     slug: alexander-refsum-jensenius
     url: /people/alexander-refsum-jensenius/
   institutions:
-  - name: Norwegian Academy of Music
-    slug: norwegian-academy-of-music
-    url: /institutions/norwegian-academy-of-music/
-  - name: Norwegian University of Science and Technology
-    slug: norwegian-university-of-science-and-technology
-    url: /institutions/norwegian-university-of-science-and-technology/
   - name: University of Oslo
     slug: university-of-oslo
     url: /institutions/university-of-oslo/
-  - name: BI Norwegian Business School
-    slug: bi-norwegian-business-school
-    url: /institutions/bi-norwegian-business-school/
-  - name: Simula Metropolitan Center for Digital Engineering
-    slug: simula-metropolitan-center-for-digital-engineering
-    url: /institutions/simula-metropolitan-center-for-digital-engineering/
-  - name: SINTEF
-    slug: sintef
-    url: /institutions/sintef/
+  - name: Norwegian University of Science and Technology
+    slug: norwegian-university-of-science-and-technology
+    url: /institutions/norwegian-university-of-science-and-technology/
   - name: Barratt Due Institute of Music
     slug: barratt-due-institute-of-music
     url: /institutions/barratt-due-institute-of-music/
+  - name: BI Norwegian Business School
+    slug: bi-norwegian-business-school
+    url: /institutions/bi-norwegian-business-school/
+  - name: SINTEF
+    slug: sintef
+    url: /institutions/sintef/
+  - name: Simula Metropolitan Center for Digital Engineering
+    slug: simula-metropolitan-center-for-digital-engineering
+    url: /institutions/simula-metropolitan-center-for-digital-engineering/
+  - name: Norwegian Academy of Music
+    slug: norwegian-academy-of-music
+    url: /institutions/norwegian-academy-of-music/
   citation:
     authors:
     - display: Malthe-Sørenssen, Anders
@@ -13001,6 +13051,39 @@ results:
     full_text_kind: archive
     nva_url: https://nva.sikt.no/registration/01a21c1caa16-394a5f2d-eda6-4f86-8b3e-253653d63a79
   nva_url: https://nva.sikt.no/registration/01a21c1caa16-394a5f2d-eda6-4f86-8b3e-253653d63a79
+- title: Apomixis for grand organ and generative system
+  lang: en
+  year: '2026'
+  type: PerformingArts
+  type_label: Performing arts
+  group_type: Performing arts
+  contributors:
+  - name: Luciano Azzigotti
+    role: RoleOther
+    slug: luciano-azzigotti
+    url: /people/luciano-azzigotti/
+  institutions:
+  - name: Norwegian Academy of Music
+    slug: norwegian-academy-of-music
+    url: /institutions/norwegian-academy-of-music/
+  citation:
+    authors: []
+    title: Apomixis for grand organ and generative system
+    container: ''
+    details: ''
+    abstract: Apomixis is a generative cycle of nine pieces (47 minutes) for the four-manual
+      Klais organ of the Palacio Libertad, Buenos Aires, played through MIDI by an
+      autonomous system written in a score language developed with coding agents.
+      Procedures borrowed from plant growth and reproduction organise the organ's
+      58 stops and up to fifty attacks per second into configurations beyond direct
+      human gesture — a method the composer calls biocomposition. In the first piece
+      the audience could send one gesture from their phones to the organ. First performed
+      at the closing concert of HELIX Festival, Museum Night, 14 November 2026
+    full_text_url: https://hdl.handle.net/11250/5605711
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a233a63776-a79d5c77-e970-4911-b69e-85560200e2ab
+  url: https://zztt.org/apomixis
+  nva_url: https://nva.sikt.no/registration/01a233a63776-a79d5c77-e970-4911-b69e-85560200e2ab
 - title: Hardingfele and AI
   lang: nb
   year: '2026'

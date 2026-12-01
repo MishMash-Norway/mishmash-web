@@ -18,6 +18,10 @@ affiliation_units:
 projects:
 - the-mishmash-website
 other_projects:
+- title: 'GROOVE: Mapping, Modeling, and Perceiving the Combinatorics of Groove-Based
+    Rhythms'
+  url: https://nva.sikt.no/projects/2763588
+  nva_id: '2763588'
 - title: RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion
   url: https://nva.sikt.no/projects/568602
   nva_id: '568602'

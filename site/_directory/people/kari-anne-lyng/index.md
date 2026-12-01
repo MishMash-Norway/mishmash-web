@@ -32,6 +32,33 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: Sustainable use of AI in creative & cultural work - an interdisciplinary
+    dialogue in MishMash
+  year: '2026'
+  source: Conference poster
+  group_type: Conference
+  url: https://doi.org/10.5281/zenodo.23009316
+  contributors:
+  - name: Lina Plataniti
+    role: Creator
+    slug: lina-plataniti
+    url: /people/lina-plataniti/
+  - name: Erik Johannes Husom
+    role: Creator
+    slug: erik-johannes-husom
+    url: /people/erik-johannes-husom/
+  - name: Bram van de Glind
+    role: Creator
+    slug: bram-van-de-glind
+    url: /people/bram-van-de-glind/
+  - name: Sagar Sen
+    role: Creator
+    slug: sagar-sen
+    url: /people/sagar-sen/
+  - name: Kari-Anne Kallerud Lyng
+    role: Creator
+    slug: kari-anne-lyng
+    url: /people/kari-anne-lyng/
 - title: How does the choice of food waste collection strategy affect the environmental
     performance of the food waste system?
   year: '2026'
@@ -333,24 +360,6 @@ selected_works:
     url: /people/kari-anne-lyng/
   - name: Mehrdad Ghorbani Mooselu
     role: Creator
-- title: Does utilizing fish sludge as biofertilizer reduce pressure on planetary
-    boundaries? - a case study
-  year: '2024'
-  source: Conference poster
-  group_type: Conference
-  contributors:
-  - name: Anna Woodhouse
-    role: Creator
-  - name: Kalliopi Plataniti
-    role: Creator
-    slug: lina-plataniti
-    url: /people/lina-plataniti/
-  - name: Stine Samsonstuen
-    role: Creator
-  - name: Kari-Anne Kallerud Lyng
-    role: Creator
-    slug: kari-anne-lyng
-    url: /people/kari-anne-lyng/
 source_mentions: []
 summary: null
 published: true

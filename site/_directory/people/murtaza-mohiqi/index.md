@@ -10,6 +10,10 @@ institution: university-of-agder
 institutions:
 - university-of-agder
 projects: []
+other_projects:
+- title: Human Rights and Diversities Research Group
+  url: https://nva.sikt.no/projects/2627292
+  nva_id: '2627292'
 roles:
 - Member
 urls:

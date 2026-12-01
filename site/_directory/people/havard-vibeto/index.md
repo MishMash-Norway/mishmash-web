@@ -25,6 +25,21 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: Bruk av virtual reality (VR)-simuleringer for å øve på å håndtere rasisme
+    i skolen – etiske utfordringer.
+  year: '2026'
+  source: Book chapter
+  group_type: Book chapter
+  url: https://www.scup.com/doi/book/10.18261/9788215075068-26
+  contributors:
+  - name: Siri Wieberg Klausen
+    role: Creator
+  - name: Håvard Andreas Vibeto
+    role: Creator
+    slug: havard-vibeto
+    url: /people/havard-vibeto/
+  - name: Inger Mokkelbost  Haug
+    role: Creator
 - title: 'Pitch Me One More Time: Using Virtual Reality to Overcome Stage Fright in
     Pitching'
   year: '2025'
@@ -156,22 +171,6 @@ selected_works:
     url: /people/havard-vibeto/
   - name: Seyyed meisam Taheri
     role: Creator
-- title: 'Dataspillets spillverdener: En undersøkelse av audiovisuelle virkemidler
-    som innganger til spillopplevelser'
-  year: '2022'
-  source: PhD thesis
-  group_type: PhD thesis
-  contributors:
-  - name: Håvard Andreas Vibeto
-    role: Creator
-    slug: havard-vibeto
-    url: /people/havard-vibeto/
-  - name: Sara Brinch
-    role: Supervisor
-  - name: Hans Kristian Strandstuen Rustad
-    role: Supervisor
-    slug: hans-kristian-strandstuen-rustad
-    url: /people/hans-kristian-strandstuen-rustad/
 source_mentions: []
 summary: Håvard Vibeto is both a film scholar and a game researcher who is primarily
   concerned with aesthetics and how this forms the experiential dimension of media

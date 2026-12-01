@@ -10,6 +10,11 @@ institutions:
 - norwegian-academy-of-music
 projects:
 - speculative-organology
+other_projects:
+- title: Speculative Organology - Development of an AI Framework for the Creation
+    of Musical Instruments and Fictional Objects.
+  url: https://nva.sikt.no/projects/2782437
+  nva_id: '2782437'
 roles:
 - Member
 urls:
@@ -51,25 +56,16 @@ search_keywords:
 - Systematic Musicology
 - Historically Informed Performance
 selected_works:
-- title: 'M5live: a historical online environment for electronic music'
-  year: '2022'
-  source: Journal article
-  group_type: Journal article
-  url: https://zenodo.org/record/6835832
-- title: El universo en un hilo
-  year: '2017'
-  source: Artistic Performance
-  group_type: Artistic Performance
-  url: https://vimeo.com/373124188
-- title: Philosophical matrixes of experimental music
-  year: '2016'
-  source: Conference paper
-  group_type: Conference
-  url: https://www.academia.edu/77084138/Philosophical_matrixes_of_experimental_music
-- title: 'Kimi: a dynamic music score language'
-  year: '2010'
-  source: Journal article
-  group_type: Journal article
+- title: Apomixis for grand organ and generative system
+  year: '2026'
+  source: Performing arts
+  group_type: Performing arts
+  url: https://zztt.org/apomixis
+  contributors:
+  - name: Luciano Azzigotti
+    role: RoleOther
+    slug: luciano-azzigotti
+    url: /people/luciano-azzigotti/
 source_mentions: []
 summary: Luciano Azzigotti is a composer and media artist whose work focuses on the
   invention of systems, where the relationships between instruments, beings and environments

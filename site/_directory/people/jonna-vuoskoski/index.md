@@ -51,6 +51,18 @@ search_keywords:
 - Cognitive Neuroscience
 - Music Cognition
 selected_works:
+- title: Psychological Aesthetics of Music
+  year: '2026'
+  source: Book chapter
+  group_type: Book chapter
+  url: https://doi.org/10.1093/9780198976936.003.0015
+  contributors:
+  - name: Rolf Reber
+    role: Creator
+  - name: Jonna Katariina Vuoskoski
+    role: Creator
+    slug: jonna-vuoskoski
+    url: /people/jonna-vuoskoski/
 - title: Investigating the Effects of “Feeling Moved” and “Groove” on Standstill
   year: '2026'
   source: Journal article
@@ -199,25 +211,6 @@ selected_works:
     role: Creator
     slug: jonna-vuoskoski
     url: /people/jonna-vuoskoski/
-- title: Brain Responses to Musical Emotions in Autism
-  year: '2025'
-  source: Conference poster
-  group_type: Conference
-  contributors:
-  - name: Liv Merve Akca Abrahamsson
-    role: Creator
-    slug: liv-merve-abrahamsson
-    url: /people/liv-merve-abrahamsson/
-  - name: Katharina Egger
-    role: Creator
-  - name: Jonna Katariina Vuoskoski
-    role: Creator
-    slug: jonna-vuoskoski
-    url: /people/jonna-vuoskoski/
-  - name: Sascha Frühholz
-    role: Creator
-    slug: sascha-fruhholz
-    url: /people/sascha-fruhholz/
 source_mentions:
 - about/organisation/wp-leaders/index.md
 summary: I am Professor of Music Cognition at the Department of Musicology and the

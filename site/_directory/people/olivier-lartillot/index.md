@@ -13,15 +13,10 @@ projects:
 - ai-assisted-curation-and-transcription-of-norwegian-folk-music
 - music-archive-of-the-future
 other_projects:
-- title: DjembeDance - Multimodal rhythm in music and dance from West Africa
-  url: https://nva.sikt.no/projects/2747770
-  nva_id: '2747770'
-- title: fourMs Lab Upgrade
-  url: https://nva.sikt.no/projects/2748527
-  nva_id: '2748527'
-- title: RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion
-  url: https://nva.sikt.no/projects/568602
-  nva_id: '568602'
+- title: 'GROOVE: Mapping, Modeling, and Perceiving the Combinatorics of Groove-Based
+    Rhythms'
+  url: https://nva.sikt.no/projects/2763588
+  nva_id: '2763588'
 roles:
 - Work Package Leader
 urls:

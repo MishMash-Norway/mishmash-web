@@ -32,6 +32,33 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: Sustainable use of AI in creative & cultural work - an interdisciplinary
+    dialogue in MishMash
+  year: '2026'
+  source: Conference poster
+  group_type: Conference
+  url: https://doi.org/10.5281/zenodo.23009316
+  contributors:
+  - name: Lina Plataniti
+    role: Creator
+    slug: lina-plataniti
+    url: /people/lina-plataniti/
+  - name: Erik Johannes Husom
+    role: Creator
+    slug: erik-johannes-husom
+    url: /people/erik-johannes-husom/
+  - name: Bram van de Glind
+    role: Creator
+    slug: bram-van-de-glind
+    url: /people/bram-van-de-glind/
+  - name: Sagar Sen
+    role: Creator
+    slug: sagar-sen
+    url: /people/sagar-sen/
+  - name: Kari-Anne Kallerud Lyng
+    role: Creator
+    slug: kari-anne-lyng
+    url: /people/kari-anne-lyng/
 - title: 'Handling waste in the cloud versus handling waste on the ground: a life
     cycle assessment of smart waste collection systems'
   year: '2026'

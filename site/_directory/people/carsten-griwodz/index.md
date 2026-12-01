@@ -52,6 +52,27 @@ search_keywords:
 - Operating Systems
 - Informatics
 selected_works:
+- title: 'TCP Segmentation Offload Without Microbursts: Splitting Pacing Between Host
+    and NIC'
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.1145/3856976
+  contributors:
+  - name: Kevin Nikolai Mathisen
+    role: Creator
+  - name: Sebastian Rust
+    role: Creator
+  - name: Carsten Griwodz
+    role: Creator
+    slug: carsten-griwodz
+    url: /people/carsten-griwodz/
+  - name: Michael Welzl
+    role: Creator
+  - name: Björn Scheuermann
+    role: Creator
+  - name: Håkon Kvale Stensland
+    role: Creator
 - title: Impact of Latency on Task Performance and User Experience in Teleoperated
     Object Manipulation
   year: '2026'
@@ -239,22 +260,6 @@ selected_works:
     slug: carsten-griwodz
     url: /people/carsten-griwodz/
   - name: Alessandro Filippeschi
-    role: Creator
-- title: Introduction to the Special Issue on MMSys 2023 and NOSSDAV 2023
-  year: '2025'
-  source: Professional article
-  group_type: Professional article
-  url: https://doi.org/10.1145/3722560
-  contributors:
-  - name: Carsten Griwodz
-    role: Creator
-    slug: carsten-griwodz
-    url: /people/carsten-griwodz/
-  - name: Mea Wang
-    role: Creator
-  - name: Roger Zimmermann
-    role: Creator
-  - name: Asbjørg Dyveke Johnsen
     role: Creator
 source_mentions:
 - about/organisation/wp-leaders/index.md

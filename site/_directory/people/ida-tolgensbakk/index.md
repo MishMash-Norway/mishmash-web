@@ -48,6 +48,19 @@ search_keywords:
 - Digital Humanities
 - Tradition
 selected_works:
+- title: 'Juletrefest: A Norwegian Christmas Party. Reflections on the Fixed and the
+    Flexible in Living Tradition'
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.1080/0015587X.2026.2717048
+  contributors:
+  - name: Guro Flinterud
+    role: Creator
+  - name: Ida Tolgensbakk
+    role: Creator
+    slug: ida-tolgensbakk
+    url: /people/ida-tolgensbakk/
 - title: Elves on the Shelf in a Nordic Context Homemaking and Crisis in a New Christmas
     Tradition
   year: '2026'
@@ -157,46 +170,6 @@ selected_works:
   - name: Jakob Löfgren
     role: Creator
   - name: Clíona O'Carroll
-    role: Creator
-- title: 'From Folklore Collections to Digital Research Infrastructures: Expanding
-    Access, Engagement, and Analysis'
-  year: '2025'
-  source: Conference poster
-  group_type: Conference
-  contributors:
-  - name: Sanita Reinsone
-    role: Creator
-  - name: Line Esborg
-    role: Creator
-    slug: line-esborg
-    url: /people/line-esborg/
-  - name: Terry Gunnell
-    role: Creator
-  - name: Kati Kallio
-    role: Creator
-  - name: Kyrre Kverndokk
-    role: Creator
-    slug: kyrre-kverndokk
-    url: /people/kyrre-kverndokk/
-  - name: Sandis Laime
-    role: Creator
-  - name: Will Lamb
-    role: Creator
-  - name: Angun Sønnesyn Olsen
-    role: Creator
-  - name: Asta Skujytė-Razmienė
-    role: Creator
-  - name: Fredrik Skott
-    role: Creator
-  - name: Timothy Tangherlini
-    role: Creator
-  - name: Ida Tolgensbakk
-    role: Creator
-    slug: ida-tolgensbakk
-    url: /people/ida-tolgensbakk/
-  - name: Mari Väina
-    role: Creator
-  - name: Viesturs Vēveris
     role: Creator
 source_mentions: []
 summary: null

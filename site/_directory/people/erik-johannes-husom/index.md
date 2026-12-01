@@ -41,6 +41,54 @@ search_keywords:
 - Machine Learning
 - Artificial Intelligence
 selected_works:
+- title: Sustainable use of AI in creative & cultural work - an interdisciplinary
+    dialogue in MishMash
+  year: '2026'
+  source: Conference poster
+  group_type: Conference
+  url: https://doi.org/10.5281/zenodo.23009316
+  contributors:
+  - name: Lina Plataniti
+    role: Creator
+    slug: lina-plataniti
+    url: /people/lina-plataniti/
+  - name: Erik Johannes Husom
+    role: Creator
+    slug: erik-johannes-husom
+    url: /people/erik-johannes-husom/
+  - name: Bram van de Glind
+    role: Creator
+    slug: bram-van-de-glind
+    url: /people/bram-van-de-glind/
+  - name: Sagar Sen
+    role: Creator
+    slug: sagar-sen
+    url: /people/sagar-sen/
+  - name: Kari-Anne Kallerud Lyng
+    role: Creator
+    slug: kari-anne-lyng
+    url: /people/kari-anne-lyng/
+- title: 'Beyond FedAvg: Comparing Aggregation Strategies for Federated Anomaly Detection
+    in Smart Meter Data'
+  year: '2026'
+  source: Book chapter
+  group_type: Book chapter
+  url: https://doi.org/10.1007/978-3-032-41864-7_27
+  contributors:
+  - name: Rustem Dautov
+    role: Creator
+  - name: Erik Johannes Husom
+    role: Creator
+    slug: erik-johannes-husom
+    url: /people/erik-johannes-husom/
+  - name: Gencer Erdogan
+    role: Creator
+  - name: Ashish Rauniyar
+    role: Creator
+  - name: Klemen Žbontar
+    role: Creator
+  - name: Amadej Pavšič
+    role: Creator
 - title: Overview over the first decade of LIMITS
   year: '2026'
   source: Journal article
@@ -194,41 +242,6 @@ selected_works:
     role: Creator
   - name: Roberto González-Velázquez
     role: Creator
-- title: 'ERG-AI: enhancing occupational ergonomics with uncertainty-aware ML and
-    LLM feedback'
-  year: '2024'
-  source: Journal article
-  group_type: Journal article
-  url: https://doi.org/10.1007/s10489-024-05796-1
-  contributors:
-  - name: Sagar Sen
-    role: Creator
-    slug: sagar-sen
-    url: /people/sagar-sen/
-  - name: Victor Evaristo Gonzalez Sanchez
-    role: Creator
-  - name: Erik Johannes Husom
-    role: Creator
-    slug: erik-johannes-husom
-    url: /people/erik-johannes-husom/
-  - name: Simeon Tverdal
-    role: Creator
-  - name: Shukun Tokas
-    role: Creator
-  - name: Svein Ove Tjøsvoll
-    role: Creator
-- title: Latency-Aware Node Selection in Federated Learning
-  year: '2024'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://doi.org/10.23919/IFIPNetworking62109.2024.10619860
-  contributors:
-  - name: Rustem Dautov
-    role: Creator
-  - name: Erik Johannes Husom
-    role: Creator
-    slug: erik-johannes-husom
-    url: /people/erik-johannes-husom/
 source_mentions: []
 summary: Erik Johannes Husom is a researcher with a M.Sc. in Computational Physics
   from the University of Oslo. Currently at SINTEF Digital's Trustworthy Green IoT

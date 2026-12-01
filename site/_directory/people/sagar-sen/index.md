@@ -41,6 +41,33 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: Sustainable use of AI in creative & cultural work - an interdisciplinary
+    dialogue in MishMash
+  year: '2026'
+  source: Conference poster
+  group_type: Conference
+  url: https://doi.org/10.5281/zenodo.23009316
+  contributors:
+  - name: Lina Plataniti
+    role: Creator
+    slug: lina-plataniti
+    url: /people/lina-plataniti/
+  - name: Erik Johannes Husom
+    role: Creator
+    slug: erik-johannes-husom
+    url: /people/erik-johannes-husom/
+  - name: Bram van de Glind
+    role: Creator
+    slug: bram-van-de-glind
+    url: /people/bram-van-de-glind/
+  - name: Sagar Sen
+    role: Creator
+    slug: sagar-sen
+    url: /people/sagar-sen/
+  - name: Kari-Anne Kallerud Lyng
+    role: Creator
+    slug: kari-anne-lyng
+    url: /people/kari-anne-lyng/
 - title: 'Multi-agent Generative AI on Digital Twins: A Learning Feedback Loop Framework
     for Monitoring and Explainability'
   year: '2026'
@@ -242,22 +269,6 @@ selected_works:
   - name: Shukun Tokas
     role: Creator
   - name: Svein Ove Tjøsvoll
-    role: Creator
-- title: Engineering Carbon Emission-aware Machine Learning Pipelines
-  year: '2024'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://doi.org/10.1145/3644815.3644943
-  contributors:
-  - name: Erik Johannes Husom
-    role: Creator
-    slug: erik-johannes-husom
-    url: /people/erik-johannes-husom/
-  - name: Sagar Sen
-    role: Creator
-    slug: sagar-sen
-    url: /people/sagar-sen/
-  - name: Arda Goknil
     role: Creator
 source_mentions: []
 summary: ''

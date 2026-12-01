@@ -33,6 +33,45 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: Sustainable use of AI in creative & cultural work - an interdisciplinary
+    dialogue in MishMash
+  year: '2026'
+  source: Conference poster
+  group_type: Conference
+  url: https://doi.org/10.5281/zenodo.23009316
+  contributors:
+  - name: Lina Plataniti
+    role: Creator
+    slug: lina-plataniti
+    url: /people/lina-plataniti/
+  - name: Erik Johannes Husom
+    role: Creator
+    slug: erik-johannes-husom
+    url: /people/erik-johannes-husom/
+  - name: Bram van de Glind
+    role: Creator
+    slug: bram-van-de-glind
+    url: /people/bram-van-de-glind/
+  - name: Sagar Sen
+    role: Creator
+    slug: sagar-sen
+    url: /people/sagar-sen/
+  - name: Kari-Anne Kallerud Lyng
+    role: Creator
+    slug: kari-anne-lyng
+    url: /people/kari-anne-lyng/
+- title: 'AI ethics in practice: A report on the ethical assessment of an AI assistant'
+  year: '2026'
+  source: Research report
+  group_type: Research report
+  url: https://norsus.no/publikasjon/ai-ethics-in-practice-a-report-on-theethical-assessment-of-an-ai-assistant/
+  contributors:
+  - name: Lina Plataniti
+    role: Creator
+    slug: lina-plataniti
+    url: /people/lina-plataniti/
+  - name: Ellen-Marie Forsberg
+    role: Creator
 - title: Faktaark om matsvinn i mat- og serveringsbransjen 2024
   year: '2025'
   source: Research report
@@ -298,33 +337,6 @@ selected_works:
     url: /people/lina-plataniti/
   - name: Cecilia Askham
     role: Creator
-- title: Faktaark om matsvinn i serveringsbransjen 2023
-  year: '2024'
-  source: Research report
-  group_type: Research report
-  contributors:
-  - name: Lina Plataniti
-    role: Creator
-    slug: lina-plataniti
-    url: /people/lina-plataniti/
-- title: Does utilizing fish sludge as biofertilizer reduce pressure on planetary
-    boundaries? - a case study
-  year: '2024'
-  source: Conference poster
-  group_type: Conference
-  contributors:
-  - name: Anna Woodhouse
-    role: Creator
-  - name: Kalliopi Plataniti
-    role: Creator
-    slug: lina-plataniti
-    url: /people/lina-plataniti/
-  - name: Stine Samsonstuen
-    role: Creator
-  - name: Kari-Anne Kallerud Lyng
-    role: Creator
-    slug: kari-anne-lyng
-    url: /people/kari-anne-lyng/
 source_mentions:
 - about/organisation/council/index.md
 summary: ''

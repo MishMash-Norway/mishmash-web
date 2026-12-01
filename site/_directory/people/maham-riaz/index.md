@@ -28,6 +28,21 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: 'Ambiviz: A Python Toolbox For Ambisonic Audio and 360-Degree Video Visualization'
+  year: '2026'
+  source: Conference poster
+  group_type: Conference
+  contributors:
+  - name: Jinyue Guo
+    role: Creator
+  - name: Maham Riaz
+    role: Creator
+    slug: maham-riaz
+    url: /people/maham-riaz/
+  - name: Alexander Refsum Jensenius
+    role: Creator
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
 - title: 'micromotion: A Python toolbox for analysing human micromotion in motion
     time series'
   year: '2026'
@@ -194,16 +209,6 @@ selected_works:
     role: RoleOther
   - name: Karenina Juarez
     role: RoleOther
-- title: An Investigation of Supervised Learning in Music Mood Classification for
-    Audio and MIDI
-  year: '2023'
-  source: Book chapter
-  group_type: Book chapter
-  contributors:
-  - name: Maham Riaz
-    role: Creator
-    slug: maham-riaz
-    url: /people/maham-riaz/
 source_mentions: []
 summary: ''
 wps:

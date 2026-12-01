@@ -40,6 +40,12 @@ search_keywords:
 - Trustworthy AI
 - Quantitative Epidemiology
 selected_works:
+- title: 'Data-driven computational mechanics meets nonlinear dynamics: Unlocking
+    bifurcations, limit cycle oscillations, chaos and synchronization'
+  year: '2027'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.1016/j.physrep.2026.11.005
 - title: Frequency-Resolved Connectivity Graphs for EEG-Based Classification of Alzheimer
     and Frontotemporal Dementia
   year: '2026'
@@ -89,11 +95,6 @@ selected_works:
   source: Journal article
   group_type: Journal article
   url: https://doi.org/10.1007/s00382-025-07880-9
-- title: 'EEG Data Classification: Review and Taxonomy'
-  year: '2025'
-  source: Journal article
-  group_type: Journal article
-  url: https://doi.org/10.1145/3742795
 source_mentions: []
 summary: 'Pedro Goncalves Lind works in artificial intelligence and data analysis
   applied to several of the nowadays'' challenges in society, environment, economy

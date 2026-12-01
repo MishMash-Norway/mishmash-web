@@ -128,6 +128,8 @@ selected_works:
     role: Creator
   - name: Eirik Slinning Karlsen
     role: Creator
+    slug: eirik-slinning-karlsen
+    url: /people/eirik-slinning-karlsen/
   - name: Live Håndlykken Kvale
     role: Creator
   - name: Bruno Laeng
@@ -174,6 +176,18 @@ selected_works:
     role: Creator
     slug: alexander-refsum-jensenius
     url: /people/alexander-refsum-jensenius/
+- title: Physiological recordings of Embodied Workshop 2024 dataset
+  year: '2024'
+  source: Dataset
+  group_type: Dataset
+  url: https://osf.io/rk6qs/overview
+  contributors:
+  - name: Finn Upham
+    role: DataCollector
+  - name: Kayla Burnim
+    role: DataCollector
+    slug: kayla-burnim
+    url: /people/kayla-burnim/
 - title: Comparing inertial motion sensors for capturing human micromotion
   year: '2023'
   source: Book chapter
