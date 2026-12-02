@@ -34,6 +34,7 @@ people:
 - stylianos-dimou
 - thomas-de-ridder
 - trond-lossius
+- viggo-kruger
 projects:
 - ai-as-environment
 - ai-integration-film-tv-education

@@ -14,6 +14,8 @@ people:
 - hanne-maren-meldahl
 - havard-andreassen-falch
 - karan-choudhary
+- kari-klyve-skaug
+- kristian-tverli-iversen
 - lydia-schulze-heuling
 - matthew-landers
 - natalia-maehle

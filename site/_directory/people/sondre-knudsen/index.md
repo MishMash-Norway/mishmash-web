@@ -14,10 +14,10 @@ roles:
 - Member
 urls:
   personal_website: ''
-  institutional_website: ''
+  institutional_website: https://www.bi.no/om-bi/ansatte/institutt-for-rettsvitenskap-og-styring/sondre-knudsen/
   github: ''
-  linkedin: ''
-  orcid: ''
+  linkedin: https://www.linkedin.com/in/sondre-knudsen-18281b1b9/
+  orcid: https://orcid.org/0009-0003-1580-3076
   nva: https://nva.sikt.no/research-profile/1897109
   youtube: ''
   mastodon: ''

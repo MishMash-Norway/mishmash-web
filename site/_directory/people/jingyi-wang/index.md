@@ -67,6 +67,7 @@ wps:
 - WP1
 - WP2
 - WP5
+- WP7
 feeds: []
 consent:
   date: null
