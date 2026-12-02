@@ -19,6 +19,7 @@ This page collects internal MishMash resources.
 - [Where to get computing power](/internal/compute/): look up your institution
 - [Funding opportunities](/internal/funding/)
 - [Paper acknowledgments](/internal/acknowledgment/)
+- [Registering results in NVA](/internal/nva/): how to tag a result with the MishMash project
 
 ## Policies and strategies
 
