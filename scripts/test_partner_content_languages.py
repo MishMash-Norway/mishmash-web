@@ -27,6 +27,11 @@ class PartnerContentLanguageTests(unittest.TestCase):
     def test_partner_event_records_have_language_tags(self):
         self.assertEqual(problems(ROOT / "site" / "_data" / "partner_events.yml"), [])
 
+    def test_partner_news_front_page_matches_source_language(self):
+        text = (ROOT / "site/_includes/partner_news_front_page.html").read_text(encoding="utf-8")
+        self.assertIn("{% if item_lang == current_lang %}", text)
+        self.assertNotIn("current_lang == 'nb' or current_lang == 'nn'", text)
+
 
 if __name__ == "__main__":
     unittest.main()

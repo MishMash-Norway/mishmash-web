@@ -7,8 +7,9 @@
 {% if sorted_news and sorted_news.size > 0 %}
 {% for item in sorted_news %}
 {% comment %}
-  English pages show English items; Bokmål and Nynorsk pages show all partner
-  items. Each item keeps its source language for assistive technology.
+  English pages show English items; Bokmål pages show Bokmål items; Nynorsk
+  pages show Nynorsk items. Each item keeps its source language for assistive
+  technology.
 {% endcomment %}
 {% assign item_lang = item.lang | default: 'en' %}
 {% assign item_lang_label = item_lang %}
@@ -19,9 +20,7 @@
   {% endif %}
 {% endfor %}
 {% assign show_item = false %}
-{% if current_lang == 'nb' or current_lang == 'nn' %}
-  {% assign show_item = true %}
-{% elsif item_lang == current_lang %}
+{% if item_lang == current_lang %}
   {% assign show_item = true %}
 {% endif %}
 {% if show_item %}
