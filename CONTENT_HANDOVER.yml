@@ -239,6 +239,7 @@ content_types:
       categories: existing category such as Announcement, Vacancy, Publication, or Press
       image: /assets/images/bubbles/mishmash_bubbles_notext.svg or a relevant image
     body_rules:
+      - News items remain visible on the English, Bokmaal and Nynorsk listings. An English, Bokmaal or hand-reviewed Nynorsk mirror is preferred for the matching page; where no translated copy exists, the item falls back to the available source-language record and keeps the source language label. Automatic Nynorsk generation applies to the available item, but never creates or overwrites a hand-reviewed page.
       - Start with a self-contained opening paragraph.
       - Use ## for body headings; the title is supplied by front matter.
       - Use real alt text for Markdown images.
@@ -314,6 +315,7 @@ content_types:
       og_image: optional absolute image URL
     rules:
       - Keep English and Norwegian versions as separate records when both exist.
+      - Every partner-news item stays visible on English, Bokmaal and Nynorsk listings. Matching-language records win. If there is no matching record, use Bokmaal for Nynorsk and English when Bokmaal is absent; otherwise use the available source-language record and keep it labelled.
       - Set lang to the article's language, including Nynorsk or a minority-language code where applicable.
       - Use the partner article URL, not a new local page.
       - Prefer existing partner naming and language conventions.
