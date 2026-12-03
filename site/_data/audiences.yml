@@ -19,22 +19,28 @@ groups:
     label:
       en: "Brief"
       nb: "Kort"
+      nn: "Kort"
     description:
       en: "Short and simple, no jargon"
       nb: "Kort og enkelt, uten fagspråk"
+      nn: "Kort og enkelt, utan fagspråk"
 
   - key: standard
     label:
       en: "Plain"
       nb: "Klarspråk"
+      nn: "Klårt språk"
     description:
       en: "Plain language for everyone"
       nb: "Klarspråk for alle"
+      nn: "Klårt språk for alle"
 
   - key: advanced
     label:
       en: "Full"
       nb: "Utfyllende"
+      nn: "Utfyllande"
     description:
       en: "Full detail, nothing simplified away"
       nb: "Alle detaljer, ingenting forenklet"
+      nn: "Alle detaljar, ingenting forenkla"
