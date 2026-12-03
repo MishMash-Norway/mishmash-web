@@ -7,8 +7,10 @@
 {% if sorted_news and sorted_news.size > 0 %}
 {% for item in sorted_news %}
 {% comment %}
-  English pages show English items; Bokmål pages show Bokmål items; Nynorsk
-  pages show Nynorsk items. Each item keeps its source language for assistive
+  Every news item appears on every language page. Prefer a record whose lang
+  matches the page; when no translated record exists, use a stable
+  source-language fallback. Bokmål is preferred for Nynorsk and English is
+  the final fallback. Each item keeps its source language for assistive
   technology.
 {% endcomment %}
 {% assign item_lang = item.lang | default: 'en' %}
@@ -20,8 +22,20 @@
   {% endif %}
 {% endfor %}
 {% assign show_item = false %}
-{% if item_lang == current_lang %}
-  {% assign show_item = true %}
+{% assign exact_items = partner_news | where: "url", item.url | where: "lang", current_lang %}
+{% if exact_items.size > 0 %}
+  {% if item_lang == current_lang %}{% assign show_item = true %}{% endif %}
+{% else %}
+  {% assign preferred_lang = 'nb' %}
+  {% if current_lang == 'en' %}{% assign preferred_lang = 'en' %}{% elsif current_lang == 'nn' %}{% assign preferred_lang = 'nb' %}{% endif %}
+  {% assign preferred_items = partner_news | where: "url", item.url | where: "lang", preferred_lang %}
+  {% if preferred_items.size > 0 %}
+    {% if item_lang == preferred_lang %}{% assign show_item = true %}{% endif %}
+  {% else %}
+    {% assign fallback_items = partner_news | where: "url", item.url | sort: 'date' | reverse %}
+    {% assign fallback_item = fallback_items | first %}
+    {% if fallback_item and fallback_item.lang == item_lang and fallback_item.title == item.title %}{% assign show_item = true %}{% endif %}
+  {% endif %}
 {% endif %}
 {% if show_item %}
 <div class="event-item partner-event-item">

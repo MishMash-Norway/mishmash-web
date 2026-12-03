@@ -32,6 +32,17 @@ class PartnerContentLanguageTests(unittest.TestCase):
         self.assertIn("{% if item_lang == current_lang %}", text)
         self.assertNotIn("current_lang == 'nb' or current_lang == 'nn'", text)
 
+    def test_partner_news_front_page_uses_language_fallbacks(self):
+        text = (ROOT / "site/_includes/partner_news_front_page.html").read_text(encoding="utf-8")
+        self.assertIn("Every news item appears on every language page", text)
+        self.assertIn("{% assign exact_items = partner_news | where: \"url\", item.url | where: \"lang\", current_lang %}", text)
+        self.assertIn("{% assign preferred_lang = 'nb' %}", text)
+        self.assertIn("{% assign fallback_items = partner_news | where: \"url\", item.url", text)
+
+    def test_authored_news_stays_visible_across_language_listings(self):
+        text = (ROOT / "site/_includes/news_front_page.html").read_text(encoding="utf-8")
+        self.assertIn("MishMash-authored news stays visible on all language listings", text)
+
 
 if __name__ == "__main__":
     unittest.main()

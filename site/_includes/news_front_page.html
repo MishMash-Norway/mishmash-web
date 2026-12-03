@@ -1,3 +1,10 @@
+{% comment %}
+  MishMash-authored news stays visible on all language listings. The automatic
+  Nynorsk and Bokmål mirror pipeline supplies translated copies where available;
+  without a mirror, the source-language item remains visible and keeps its
+  source language in the card.
+{% endcomment %}
+
 {% assign news_limit = include.limit | default: 100 %}
 {% assign news_items = site.news | sort: 'date' | reverse %}
 {% for item in news_items limit:news_limit %}
