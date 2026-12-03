@@ -26,6 +26,24 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: AI Integration in Film and TV Education
+  year: '2026'
+  source: Conference poster
+  group_type: Conference
+  contributors:
+  - name: Sigmund Trageton
+    role: Creator
+    slug: sigmund-trageton
+    url: /people/sigmund-trageton/
+- title: Prosjektrapport AI Integration in Film and TV Education (WP 4, Mishmash)
+  year: '2026'
+  source: Report
+  group_type: Report
+  contributors:
+  - name: Sigmund Trageton
+    role: Creator
+    slug: sigmund-trageton
+    url: /people/sigmund-trageton/
 - title: "Konseptforslag Skåreparken\r\nTHE GLOBAL VILLAGE"
   year: '2024'
   source: Visual arts
@@ -105,26 +123,6 @@ selected_works:
   year: '2018'
   source: Journal article
   group_type: Journal article
-  contributors:
-  - name: Sigmund Trageton
-    role: Creator
-    slug: sigmund-trageton
-    url: /people/sigmund-trageton/
-- title: Oljeliv/Offshore ID
-  year: '2018'
-  source: Exhibition
-  group_type: Exhibition
-  contributors:
-  - name: Sigmund Trageton
-    role: AcademicCoordinator
-    slug: sigmund-trageton
-    url: /people/sigmund-trageton/
-  - name: Nadine Zoghbi
-    role: AcademicCoordinator
-- title: Virtual reality, poetic possibilities and narrative challenges
-  year: '2017'
-  source: Professional article
-  group_type: Professional article
   contributors:
   - name: Sigmund Trageton
     role: Creator

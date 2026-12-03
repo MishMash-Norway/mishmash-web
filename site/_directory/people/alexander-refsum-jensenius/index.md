@@ -77,6 +77,22 @@ search_keywords:
 - Music Technology
 - Sound Analysis /Synthesis
 selected_works:
+- title: 'fourMs Lab technology comparisons: Umbrella record'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21964863
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Kayla Burnim
+    role: DataCurator
+    slug: kayla-burnim
+    url: /people/kayla-burnim/
+  - name: Laura Bishop
+    role: DataCollector
 - title: 'Ambiviz: A Python Toolbox For Ambisonic Audio and 360-Degree Video Visualization'
   year: '2026'
   source: Conference poster
@@ -165,6 +181,7 @@ selected_works:
   year: '2026'
   source: Book chapter
   group_type: Book chapter
+  url: https://doi.org/10.5281/zenodo.24025487
   contributors:
   - name: Hugh Alexander von Arnim
     role: Creator
@@ -246,22 +263,6 @@ selected_works:
     role: Researcher
   - name: Rolf Inge Godøy
     role: Supervisor
-- title: 'Sverm: Motion capture of human micromotion during standstill'
-  year: '2026'
-  source: Dataset
-  group_type: Dataset
-  url: https://zenodo.org/records/22045791
-  contributors:
-  - name: Alexander Refsum Jensenius
-    role: DataCollector
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-  - name: Kari Anne Vadstensvik Bjerkestrand
-    role: Researcher
-  - name: Victoria Johnson
-    role: Researcher
-    slug: victoria-johnson
-    url: /people/victoria-johnson/
 source_mentions:
 - about/organisation/board/index.md
 summary: Alexander Refsum Jensenius (BA, MA, MSc, PhD) is Professor of music technology

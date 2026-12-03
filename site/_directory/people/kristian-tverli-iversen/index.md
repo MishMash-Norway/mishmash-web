@@ -24,19 +24,19 @@ urls:
   wikidata: ''
 aliases: []
 tags:
-- Music technology
-- music pedagogy
-- sociocultural theory
-- technology-mediated learning
-- digital audio workstations (DAWs)
-- mixed-methods
+- Music Technology
+- Music Pedagogy
+- Sociocultural Theory
+- Technology-Mediated Learning
+- Digital Audio Workstations (DAWs)
+- Mixed-Methods
 search_keywords:
-- Music technology
-- music pedagogy
-- sociocultural theory
-- technology-mediated learning
-- digital audio workstations (DAWs)
-- mixed-methods
+- Music Technology
+- Music Pedagogy
+- Sociocultural Theory
+- Technology-Mediated Learning
+- Digital Audio Workstations (DAWs)
+- Mixed-Methods
 selected_works:
 - title: 'Impacts of Artificial Intelligence in Music Education: A Scoping Review
     of Instructional Strategies and Student Learning Outcomes'
@@ -47,6 +47,8 @@ selected_works:
   contributors:
   - name: Kristian Tverli Iversen
     role: Creator
+    slug: kristian-tverli-iversen
+    url: /people/kristian-tverli-iversen/
 - title: 'Laptop computer as instrument in music performance lessons: issues and opportunities'
   year: '2025'
   source: Journal article
@@ -55,6 +57,8 @@ selected_works:
   contributors:
   - name: Kristian Tverli Iversen
     role: Creator
+    slug: kristian-tverli-iversen
+    url: /people/kristian-tverli-iversen/
   - name: David Gabriel Hebert
     role: Creator
 source_mentions: []

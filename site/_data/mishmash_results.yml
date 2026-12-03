@@ -1,4 +1,4 @@
-synced_at: '2026-12-01T23:40:49Z'
+synced_at: '2026-12-03T04:55:02Z'
 project:
   nva_id: '2744839'
   nva_url: https://nva.sikt.no/projects/2744839
@@ -69,7 +69,7 @@ results:
     title: 'Curve2Melody: Sketch-Guided Melody Generation'
     container: In Bukvic, Ivica Ico (Eds.), Proceedings of the Sound and Music Computing
       Conference 2026.
-    details: 'SMC Network. ISSN 2518-3672. doi: 10.5281/zenodo.24022229.'
+    details: 'SMC Network. ISSN 2518-3672. p. 158–165. doi: 10.5281/zenodo.24022229.'
     abstract: In this paper, we present Curve2Melody, a multimodal AI generative system
       that enables the creation of new melodies based on a melodic context and a hand-drawn
       sketch. Our work builds upon sketch-based melodic generative models, specifically
@@ -1070,6 +1070,76 @@ results:
     nva_url: https://nva.sikt.no/registration/01a0d9219842-b6acd7f4-c592-4092-9e9d-d7ce4a68a10f
   url: https://doi.org/10.5281/ZENODO.22643770
   nva_url: https://nva.sikt.no/registration/01a0d9219842-b6acd7f4-c592-4092-9e9d-d7ce4a68a10f
+- title: Curating Memory in the Age of AI
+  lang: en
+  year: '2026'
+  type: ConferenceLecture
+  type_label: Conference lecture
+  group_type: Conference
+  contributors:
+  - name: Lucia Pietroiusti
+    role: Creator
+  - name: Maria Rusinovskaya
+    role: Creator
+  - name: Budhaditya Chattopadhyay
+    role: Creator
+    slug: budhaditya-chattopadhyay
+    url: /people/budhaditya-chattopadhyay/
+  - name: Arnulf Christian Mattes
+    role: Creator
+    slug: arnulf-mattes
+    url: /people/arnulf-mattes/
+  - name: Claire Ghetti
+    role: Creator
+    slug: claire-ghetti
+    url: /people/claire-ghetti/
+  institutions:
+  - name: University of Bergen
+    slug: university-of-bergen
+    url: /institutions/university-of-bergen/
+  citation:
+    authors:
+    - display: Pietroiusti, Lucia
+      name: Lucia Pietroiusti
+    - display: Rusinovskaya, Maria
+      name: Maria Rusinovskaya
+    - display: Chattopadhyay, Budhaditya
+      name: Budhaditya Chattopadhyay
+      slug: budhaditya-chattopadhyay
+      url: /people/budhaditya-chattopadhyay/
+    - display: Mattes, Arnulf Christian
+      name: Arnulf Christian Mattes
+      slug: arnulf-mattes
+      url: /people/arnulf-mattes/
+    - display: Ghetti, Claire
+      name: Claire Ghetti
+      slug: claire-ghetti
+      url: /people/claire-ghetti/
+    title: Curating Memory in the Age of AI
+    container: KMD Forskningsuke.
+    details: Bergen.
+    abstract: "Today, museums, libraries, and archives are increasingly adopting artificial\
+      \ intelligence for cataloguing, searching, metadata generation, and public engagement.\
+      \ AI is becoming not just a mere tool for managing cultural memory and heritage\
+      \ but rapidly evolving into a powerful actor in the production and circulation\
+      \ of knowledge. Archival Intelligence challenges us to rethink archives not\
+      \ merely as repositories of objects and records, but as spaces where power,\
+      \ memory, and knowledge are negotiated, and as an embodied practice of listening.\
+      \ \n\nFor museums, libraries, and archives, institutions have traditionally\
+      \ been trusted custodians of knowledge and memory. Yet AI technologies are increasingly\
+      \ involved in selecting, classifying, interpreting, and presenting cultural\
+      \ materials. \n\nThis panel’s conversation therefore explores not only technology\
+      \ itself but questions the function of archives as structures of power, shaped\
+      \ increasingly by AI driven systems for selection, interpretation, and representation:\
+      \ AI systems learn from existing collections and datasets. If historical archives\
+      \ are incomplete or biased, can AI help us recover missing voices, or will it\
+      \ mainly reproduce existing inequalities? What kinds of people, communities,\
+      \ or forms of knowledge are most at risk of remaining invisible in AI-driven\
+      \ heritage systems?"
+    full_text_url: https://hdl.handle.net/11250/5605890
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a23647a909-6aa70fcc-389e-4274-b41b-9818051d488c
+  nva_url: https://nva.sikt.no/registration/01a23647a909-6aa70fcc-389e-4274-b41b-9818051d488c
 - title: Evaluation of Cultural Bias & Workflow in AI Music Generation with SCOPE
   lang: en
   year: '2026'
@@ -12644,6 +12714,39 @@ results:
     nva_url: https://nva.sikt.no/registration/019ab7103bb4-41431bd8-1b02-46dd-b238-3ac844512b33
   url: https://play.tv2.no/nyheter/god-morgen-norge-y05mec7j?play=true
   nva_url: https://nva.sikt.no/registration/019ab7103bb4-41431bd8-1b02-46dd-b238-3ac844512b33
+- title: Apomixis for grand organ and generative system
+  lang: en
+  year: '2026'
+  type: MusicPerformance
+  type_label: Music performance
+  group_type: Music performance
+  contributors:
+  - name: Luciano Azzigotti
+    role: RoleOther
+    slug: luciano-azzigotti
+    url: /people/luciano-azzigotti/
+  institutions:
+  - name: Norwegian Academy of Music
+    slug: norwegian-academy-of-music
+    url: /institutions/norwegian-academy-of-music/
+  citation:
+    authors: []
+    title: Apomixis for grand organ and generative system
+    container: ''
+    details: ''
+    abstract: Apomixis is a generative cycle of nine pieces (47 minutes) for the four-manual
+      Klais organ of the Palacio Libertad, Buenos Aires, played through MIDI by an
+      autonomous system written in a score language developed with coding agents.
+      Procedures borrowed from plant growth and reproduction organise the organ's
+      58 stops and up to fifty attacks per second into configurations beyond direct
+      human gesture — a method the composer calls biocomposition. In the first piece
+      the audience could send one gesture from their phones to the organ. First performed
+      at the closing concert of HELIX Festival, Museum Night, 14 November 2026
+    full_text_url: https://hdl.handle.net/11250/5605711
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a233a63776-a79d5c77-e970-4911-b69e-85560200e2ab
+  url: https://zztt.org/apomixis
+  nva_url: https://nva.sikt.no/registration/01a233a63776-a79d5c77-e970-4911-b69e-85560200e2ab
 - title: Concert at First supper symposium at Kunstnernes hus, Oslo
   lang: nb
   year: '2026'
@@ -13051,39 +13154,6 @@ results:
     full_text_kind: archive
     nva_url: https://nva.sikt.no/registration/01a21c1caa16-394a5f2d-eda6-4f86-8b3e-253653d63a79
   nva_url: https://nva.sikt.no/registration/01a21c1caa16-394a5f2d-eda6-4f86-8b3e-253653d63a79
-- title: Apomixis for grand organ and generative system
-  lang: en
-  year: '2026'
-  type: PerformingArts
-  type_label: Performing arts
-  group_type: Performing arts
-  contributors:
-  - name: Luciano Azzigotti
-    role: RoleOther
-    slug: luciano-azzigotti
-    url: /people/luciano-azzigotti/
-  institutions:
-  - name: Norwegian Academy of Music
-    slug: norwegian-academy-of-music
-    url: /institutions/norwegian-academy-of-music/
-  citation:
-    authors: []
-    title: Apomixis for grand organ and generative system
-    container: ''
-    details: ''
-    abstract: Apomixis is a generative cycle of nine pieces (47 minutes) for the four-manual
-      Klais organ of the Palacio Libertad, Buenos Aires, played through MIDI by an
-      autonomous system written in a score language developed with coding agents.
-      Procedures borrowed from plant growth and reproduction organise the organ's
-      58 stops and up to fifty attacks per second into configurations beyond direct
-      human gesture — a method the composer calls biocomposition. In the first piece
-      the audience could send one gesture from their phones to the organ. First performed
-      at the closing concert of HELIX Festival, Museum Night, 14 November 2026
-    full_text_url: https://hdl.handle.net/11250/5605711
-    full_text_kind: archive
-    nva_url: https://nva.sikt.no/registration/01a233a63776-a79d5c77-e970-4911-b69e-85560200e2ab
-  url: https://zztt.org/apomixis
-  nva_url: https://nva.sikt.no/registration/01a233a63776-a79d5c77-e970-4911-b69e-85560200e2ab
 - title: Hardingfele and AI
   lang: nb
   year: '2026'

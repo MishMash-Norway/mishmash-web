@@ -56,6 +56,22 @@ search_keywords:
 - Laboratories
 - Method
 selected_works:
+- title: 'fourMs Lab technology comparisons: Umbrella record'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21964863
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Kayla Burnim
+    role: DataCurator
+    slug: kayla-burnim
+    url: /people/kayla-burnim/
+  - name: Laura Bishop
+    role: DataCollector
 - title: LightHearted—A Framework for Mapping ECG Signals to Light Parameters in Performing
     Arts
   year: '2026'

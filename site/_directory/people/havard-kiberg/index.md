@@ -3,8 +3,8 @@ type: person
 slug: havard-kiberg
 name: Håvard Kiberg
 title: Håvard Kiberg
-position: Academic assistant
-department: Department of Media and Communication
+position: Post-doctoral research fellow
+department: Department of Musicology
 institution: university-of-oslo
 institutions:
 - university-of-oslo

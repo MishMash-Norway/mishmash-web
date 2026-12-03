@@ -107,6 +107,22 @@ selected_works:
     role: Creator
     slug: alexander-refsum-jensenius
     url: /people/alexander-refsum-jensenius/
+- title: 'fourMs/ambient: CMMR25_ambisonics'
+  year: '2025'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/17141963
+  contributors:
+  - name: Maham Riaz
+    role: Researcher
+    slug: maham-riaz
+    url: /people/maham-riaz/
+  - name: Jinyue Guo
+    role: Researcher
+  - name: Alexander Refsum Jensenius
+    role: Supervisor
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
 - title: Where to Put That Microphone? A Study of Sound Localization in Ambisonics
     Recordings
   year: '2025'
@@ -191,24 +207,6 @@ selected_works:
     role: Creator
     slug: alexander-refsum-jensenius
     url: /people/alexander-refsum-jensenius/
-- title: RITMO-studenter presenterer nye installasjoner
-  year: '2024'
-  source: Exhibition
-  group_type: Exhibition
-  url: https://www.popsenteret.no/nyheter/nye-installasjoner-i-resonans
-  contributors:
-  - name: Alexander Refsum Jensenius
-    role: AcademicCoordinator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-  - name: Maham Riaz
-    role: RoleOther
-    slug: maham-riaz
-    url: /people/maham-riaz/
-  - name: Thomas L Oldfield
-    role: RoleOther
-  - name: Karenina Juarez
-    role: RoleOther
 source_mentions: []
 summary: ''
 wps:

@@ -58,8 +58,8 @@ search_keywords:
 selected_works:
 - title: Apomixis for grand organ and generative system
   year: '2026'
-  source: Performing arts
-  group_type: Performing arts
+  source: Music performance
+  group_type: Music performance
   url: https://zztt.org/apomixis
   contributors:
   - name: Luciano Azzigotti

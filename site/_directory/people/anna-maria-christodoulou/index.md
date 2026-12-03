@@ -86,6 +86,28 @@ selected_works:
     role: Creator
     slug: alexander-refsum-jensenius
     url: /people/alexander-refsum-jensenius/
+- title: 'MusiQAl: Music Question-Answering through Audio-Video Fusion'
+  year: '2025'
+  source: Dataset
+  group_type: Dataset
+  url: https://doi.org/10.5281/zenodo.13623448
+  contributors:
+  - name: Christodoulou, Anna-Maria
+    role: DataCurator
+    slug: anna-maria-christodoulou
+    url: /people/anna-maria-christodoulou/
+  - name: Glette, Kyrre
+    role: Supervisor
+    slug: kyrre-glette
+    url: /people/kyrre-glette/
+  - name: Lartillot, Olivier
+    role: Supervisor
+    slug: olivier-lartillot
+    url: /people/olivier-lartillot/
+  - name: Alexander Refsum Jensenius
+    role: Supervisor
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
 - title: Editorial Note
   year: '2025'
   source: Introduction
@@ -209,33 +231,6 @@ selected_works:
     role: Creator
     slug: kyrre-glette
     url: /people/kyrre-glette/
-- title: Exploring Convolutional Neural Network Models for Multimodal Classification
-    of Expressive Piano Performance
-  year: '2024'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://zenodo.org/records/13918961
-  contributors:
-  - name: Anna-Maria Christodoulou
-    role: Creator
-    slug: anna-maria-christodoulou
-    url: /people/anna-maria-christodoulou/
-  - name: Sagar Dutta
-    role: Creator
-    slug: sagar-dutta
-    url: /people/sagar-dutta/
-  - name: Olivier Serge Gabriel Lartillot
-    role: Creator
-    slug: olivier-lartillot
-    url: /people/olivier-lartillot/
-  - name: Kyrre Glette
-    role: Creator
-    slug: kyrre-glette
-    url: /people/kyrre-glette/
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
 source_mentions: []
 summary: ''
 wps:

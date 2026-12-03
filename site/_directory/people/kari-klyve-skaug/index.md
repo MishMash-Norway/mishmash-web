@@ -24,17 +24,17 @@ urls:
   wikidata: ''
 aliases: []
 tags:
-- Film production
-- Film education
+- Film Production
+- Film Education
 - Documentary
-- Artistic research
+- Artistic Research
 - Artificial Intelligence
 - Pedagogy
 search_keywords:
-- Film production
-- Film education
+- Film Production
+- Film Education
 - Documentary
-- Artistic research
+- Artistic Research
 - Artificial Intelligence
 - Pedagogy
 selected_works:
@@ -45,6 +45,8 @@ selected_works:
   contributors:
   - name: Kari Klyve-Skaug
     role: Director
+    slug: kari-klyve-skaug
+    url: /people/kari-klyve-skaug/
 source_mentions: []
 summary: null
 published: true

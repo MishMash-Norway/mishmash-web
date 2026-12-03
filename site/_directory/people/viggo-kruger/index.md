@@ -21,17 +21,17 @@ urls:
   youtube: ''
   mastodon: ''
   instagram: ''
-  wikidata: ''
+  wikidata: https://www.wikidata.org/wiki/Q12009721
 aliases: []
 tags:
-- Human rights
+- Human Rights
 - Music Therapy
 - Children and Adolescents
 - Child Protection
 - UNCRC
 - Education
 search_keywords:
-- Human rights
+- Human Rights
 - Music Therapy
 - Children and Adolescents
 - Child Protection

@@ -134,3 +134,9 @@ stefano-nichele:
   same_as:
   - https://viaf.org/viaf/342149066549165601317
   - https://isni.org/isni/0000000486214332
+viggo-kruger:
+  same_as:
+  - https://d-nb.info/gnd/1074373588
+  - https://authority.bibsys.no/authority/rest/authorities/html/1025260
+  - https://viaf.org/viaf/226238361
+  - https://isni.org/isni/0000000364917806

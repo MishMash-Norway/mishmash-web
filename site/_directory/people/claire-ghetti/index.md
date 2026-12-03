@@ -39,6 +39,23 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: 'Growing Pains and Unsure Gains: Voices Reckons with the Era of Artificial
+    Intelligence'
+  year: '2026'
+  source: Editorial
+  group_type: Editorial
+  url: https://voices.no/index.php/voices/article/view/5249/4258
+  contributors:
+  - name: Claire Ghetti
+    role: Creator
+    slug: claire-ghetti
+    url: /people/claire-ghetti/
+  - name: Hanne Fosheim
+    role: Creator
+  - name: Paschalis Melissas-Baltzis
+    role: Creator
+  - name: Susan Hadley
+    role: Creator
 - title: Parental perception of receiving resource-oriented music therapy principles
     during NICU admission is positively associated with infant social emotional measures
     at six months corrected age
@@ -266,23 +283,6 @@ selected_works:
     role: Creator
   - name: Jeremy Bennett
     role: Creator
-- title: 'Music therapy spanning from NICU to home: An interpretative phenomenological
-    analysis of Israeli parents’ experiences in the LongSTEP Trial'
-  year: '2023'
-  source: Journal article
-  group_type: Journal article
-  url: https://doi.org/10.1080/08098131.2023.2180773
-  contributors:
-  - name: Shulamit Epstein
-    role: Creator
-  - name: Cochavit Elefant
-    role: Creator
-  - name: Shmuel Arnon
-    role: Creator
-  - name: Claire Ghetti
-    role: Creator
-    slug: claire-ghetti
-    url: /people/claire-ghetti/
 source_mentions:
 - about/organisation/wp-leaders/index.md
 summary: ''
