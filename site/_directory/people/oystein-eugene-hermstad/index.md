@@ -21,7 +21,7 @@ urls:
   institutional_website: ''
   github: ''
   linkedin: ''
-  orcid: ''
+  orcid: https://orcid.org/0009-0002-7923-3837
   nva: ''
   youtube: ''
   mastodon: ''
