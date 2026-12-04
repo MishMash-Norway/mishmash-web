@@ -48,6 +48,16 @@ search_keywords:
 - Modern Dance
 - Ethnochoreology
 selected_works:
+- title: 'Embodying the Artificial: Dance and Human-AI Co-creativity'
+  year: '2026'
+  source: Monograph
+  group_type: Monograph
+  url: https://doi.org/10.1386/9781835953594
+  contributors:
+  - name: Diego Marin-Bucio
+    role: Creator
+    slug: diego-marin-bucio
+    url: /people/diego-marin-bucio/
 - title: 'A Framework for Human–AI Dance Creation: The Machinic Movement Matrix'
   year: '2026'
   source: Book chapter
@@ -160,15 +170,6 @@ selected_works:
   contributors:
   - name: Diego Antonio Marín Bucio
     role: Creator
-    slug: diego-marin-bucio
-    url: /people/diego-marin-bucio/
-- title: Dancing Embryo
-  year: '2022'
-  source: Performing arts
-  group_type: Performing arts
-  contributors:
-  - name: Diego Antonio Marín Bucio
-    role: AcademicCoordinator
     slug: diego-marin-bucio
     url: /people/diego-marin-bucio/
 source_mentions: []

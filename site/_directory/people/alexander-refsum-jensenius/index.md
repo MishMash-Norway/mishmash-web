@@ -181,7 +181,7 @@ selected_works:
   year: '2026'
   source: Book chapter
   group_type: Book chapter
-  url: https://doi.org/10.5281/zenodo.24025487
+  url: https://doi.org/10.5281/zenodo.24025486
   contributors:
   - name: Hugh Alexander von Arnim
     role: Creator
