@@ -429,6 +429,7 @@ university-of-cambridge:
   - https://authority.bibsys.no/authority/rest/authorities/html/90089895
   - https://viaf.org/viaf/153568718
   - https://isni.org/isni/0000000121885934
+  short_name: Univ. of Cambridge
   website: https://www.cam.ac.uk/
 university-of-edinburgh:
   coordinates:
@@ -494,6 +495,7 @@ university-of-manchester:
   - https://authority.bibsys.no/authority/rest/authorities/html/90171696
   - https://viaf.org/viaf/157695433
   - https://isni.org/isni/0000000121662407
+  short_name: Univ. Manchester
   website: https://manchester.ac.uk
 university-of-melbourne:
   coordinates:

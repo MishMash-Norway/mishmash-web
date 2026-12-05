@@ -33,6 +33,33 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: 'Beyond Individual Prompting Efficiency: A Socio-Technical Perspective on
+    Computational Efficiency in AI-Assisted Software Engineering'
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.4230/LIPIcs.ESEM.2026.69
+  contributors:
+  - name: Darja Smite
+    role: Creator
+  - name: Viggo Tellefsen Wivestad
+    role: Creator
+    slug: viggo-tellefsen-wivestad
+    url: /people/viggo-tellefsen-wivestad/
+  - name: Gabrielle O'Brien
+    role: Creator
+  - name: Italo Santos
+    role: Creator
+  - name: Giuseppe Destefanis
+    role: Creator
+  - name: Maria Teresa Baldassarre
+    role: Creator
+  - name: Mircea Lungu
+    role: Creator
+  - name: Elda Paja
+    role: Creator
+  - name: Ronnie de Souza Santos
+    role: Creator
 - title: Styring av vedlikehold innen ISO-fagene – isolering, stillas og overflatebehandling
   year: '2026'
   source: Research report

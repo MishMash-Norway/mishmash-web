@@ -45,23 +45,40 @@ selected_works:
   source: Journal article
   group_type: Journal article
   url: https://doi.org/10.1017/S1355771826101228
+- title: 'Rescuing Performance from the Demo: Co-Designing Drum Gesture Mappings with
+    a Percussionist'
+  year: '2026'
+  source: Other
+  group_type: Other
+  url: https://www.scopus.com/inward/record.url?eid=2-s2.0-105051734522&partnerID=MN8TOARS
 - title: 'pybela: a Python library to interface scientific and physical computing'
   year: '2025'
   source: Conference paper
   group_type: Conference
-  url: https://zenodo.org/doi/10.5281/zenodo.15698790
+  url: https://www.scopus.com/inward/record.url?eid=2-s2.0-105010918752&partnerID=MN8TOARS
 - title: 'Ways of knowing, ways of writing: technical practice research in new musical
     instrument design'
-  year: '2025'
+  year: '2024'
   source: Journal article
   group_type: Journal article
-  url: http://dx.doi.org/10.1080/09298215.2024.2442348
+  url: https://www.scopus.com/inward/record.url?eid=2-s2.0-85214396496&partnerID=MN8TOARS
+- title: AI (r)evolution - where are we heading? Thoughts about the future of music
+    and sound technologies in the era of deep learning
+  year: '2023'
+  source: Other
+  group_type: Other
+  url: https://www.scopus.com/inward/record.url?eid=2-s2.0-85175603268&partnerID=MN8TOARS
+- title: Completing Audio Drum Loops with Symbolic Drum Suggestions
+  year: '2023'
+  source: Conference paper
+  group_type: Conference
+  url: https://www.scopus.com/inward/record.url?eid=2-s2.0-85217652878&partnerID=MN8TOARS
 - title: Pipeline for recording datasets and running neural networks on the Bela embedded
     hardware platform
   year: '2023'
   source: Conference paper
   group_type: Conference
-  url: https://zenodo.org/doi/10.5281/zenodo.11189141
+  url: https://www.scopus.com/inward/record.url?eid=2-s2.0-85181403707&partnerID=MN8TOARS
 source_mentions: []
 summary: null
 published: true
