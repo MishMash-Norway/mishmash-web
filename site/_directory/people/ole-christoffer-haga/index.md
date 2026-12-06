@@ -36,6 +36,26 @@ selected_works:
     role: RoleOther
     slug: ole-christoffer-haga
     url: /people/ole-christoffer-haga/
+- title: Radical Children's Film and Television
+  year: '2025'
+  source: Book anthology
+  group_type: Book anthology
+  url: https://www.jstor.org/stable/10.3366/jj.25700616
+  contributors:
+  - name: Ole Christoffer Haga
+    role: Creator
+    slug: ole-christoffer-haga
+    url: /people/ole-christoffer-haga/
+- title: 'Animated Traumas: The Films of Anita Killi'
+  year: '2025'
+  source: Book chapter
+  group_type: Book chapter
+  url: https://www.jstor.org/stable/10.3366/jj.25700616.21
+  contributors:
+  - name: Ole Christoffer Haga
+    role: Creator
+    slug: ole-christoffer-haga
+    url: /people/ole-christoffer-haga/
 - title: Det går en båt (Departing)
   year: '2025'
   source: Film or video
@@ -103,24 +123,6 @@ selected_works:
   source: Journal article
   group_type: Journal article
   url: https://journal.animationstudies.org/ole-christoffer-haga-film-style-in-cinematic-vr/
-  contributors:
-  - name: Ole Christoffer Haga
-    role: Creator
-    slug: ole-christoffer-haga
-    url: /people/ole-christoffer-haga/
-- title: Animated storytelling in 360 degrees
-  year: '2019'
-  source: Master's thesis
-  group_type: Master's thesis
-  contributors:
-  - name: Ole Christoffer Haga
-    role: Creator
-    slug: ole-christoffer-haga
-    url: /people/ole-christoffer-haga/
-- title: Bransjetreff - Fabelaktiv
-  year: '2017'
-  source: Conference poster
-  group_type: Conference
   contributors:
   - name: Ole Christoffer Haga
     role: Creator

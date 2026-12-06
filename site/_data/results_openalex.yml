@@ -1,4 +1,4 @@
-synced_at: '2026-12-05T14:21:13Z'
+synced_at: '2026-12-06T14:34:34Z'
 source: OpenAlex (CC0) for the open-access status and the free copy, Crossref for
   the licence
 count: 25
@@ -26,7 +26,7 @@ works:
     status: hybrid
     label: open access
     free: true
-    url: https://doi.org/10.1080/14794713.2026.2657654
+    url: https://www.tandfonline.com/doi/pdf/10.1080/14794713.2026.2657654
     licence: cc-by
     licence_label: CC BY
     licence_url: http://creativecommons.org/licenses/by/4.0/
