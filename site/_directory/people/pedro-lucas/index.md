@@ -44,17 +44,17 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
-- title: A Cross-Cultural Video-Based Study between Norway and Japan on Informed Consent
+- title: A Cross-Cultural Video-Based Study Between Norway and Japan on Informed Consent
     and Disclosure Mechanisms on the Use of Social Robots in Public and Private Spaces
     - Users' Perspectives
   year: '2026'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://ieeexplore.ieee.org/document/11714840/
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.1109/RO-MAN72286.2026.11714840
   contributors:
-  - name: Diana Saplacan Lindblom
+  - name: Diana Saplacan
     role: Creator
-  - name: Yueh-Hsuan Weng
+  - name: Yueh Hsuan Weng
     role: Creator
   - name: Pedro Pablo Lucas Bravo
     role: Creator
@@ -62,10 +62,8 @@ selected_works:
     url: /people/pedro-lucas/
   - name: Adel Baselizadeh
     role: Creator
-  - name: Jim Tørresen
+  - name: Jim Torrresen
     role: Creator
-    slug: jim-torresen
-    url: /people/jim-torresen/
 - title: 'Human-Swarm Interactive Music Systems: Exploring Collaborative Sonic Creation
     Between Humans and Autonomous Agents'
   year: '2026'

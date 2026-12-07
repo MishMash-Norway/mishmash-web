@@ -77,6 +77,49 @@ search_keywords:
 - Music Technology
 - Sound Analysis /Synthesis
 selected_works:
+- title: Lifetimes of a standing body
+  year: '2026'
+  source: Music performance
+  group_type: Music performance
+  url: https://www.globe.uio.no/aktuelt/arrangementer/2026/livene-og-tidene-lansering-av-lifetimes-boka.html
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Soloist
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+- title: 'ambiscape: A Python toolbox for analysing soundscapes from mono, stereo,
+    binaural and ambisonic recordings'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/22287101
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Researcher
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Jinyue Guo
+    role: Researcher
+  - name: Maham Riaz
+    role: Researcher
+    slug: maham-riaz
+    url: /people/maham-riaz/
+- title: 'Sverm 2012: A year of standstill sessions (optical motion capture)'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/22045724
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Kari Anne Vadstensvik Bjerkestrand
+    role: Researcher
+  - name: Victoria Johnson
+    role: Researcher
+    slug: victoria-johnson
+    url: /people/victoria-johnson/
 - title: 'fourMs Lab technology comparisons: Umbrella record'
   year: '2026'
   source: Dataset
@@ -93,176 +136,86 @@ selected_works:
     url: /people/kayla-burnim/
   - name: Laura Bishop
     role: DataCollector
-- title: 'Ambiviz: A Python Toolbox For Ambisonic Audio and 360-Degree Video Visualization'
-  year: '2026'
-  source: Conference poster
-  group_type: Conference
-  contributors:
-  - name: Jinyue Guo
-    role: Creator
-  - name: Maham Riaz
-    role: Creator
-    slug: maham-riaz
-    url: /people/maham-riaz/
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-- title: Investigating the Effects of “Feeling Moved” and “Groove” on Standstill
-  year: '2026'
-  source: Journal article
-  group_type: Journal article
-  url: https://doi.org/10.1525/mp.2026.2472342
-  contributors:
-  - name: Dana Swarbrick
-    role: Creator
-    slug: dana-swarbrick
-    url: /people/dana-swarbrick/
-  - name: Anne Danielsen
-    role: Creator
-  - name: Jonna Katariina Vuoskoski
-    role: Creator
-    slug: jonna-vuoskoski
-    url: /people/jonna-vuoskoski/
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-- title: 'Rhythm and Residue: Vyping as Prompting Inside the Post-Discursive Interface'
-  year: '2026'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://doi.org/10.1145/3821402.3830167
-  contributors:
-  - name: Enrique Encinas
-    role: Creator
-    slug: enrique-encinas
-    url: /people/enrique-encinas/
-  - name: Andrew Morrison
-    role: Creator
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-  - name: Markéta Dolejšová
-    role: Creator
-  - name: John Hill
-    role: Creator
-- title: 'The Perfect Wrong Note: Vyping and the Keyboard as Musical Interface for
-    Human-LLM Interaction'
-  year: '2026'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://doi.org/10.5281/zenodo.20784433
-  contributors:
-  - name: Enrique Encinas
-    role: Creator
-    slug: enrique-encinas
-    url: /people/enrique-encinas/
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-- title: 'DAIM 2026: Symposium on Digital and AI Musicology'
-  year: '2026'
-  source: Book of abstracts
-  group_type: Book of abstracts
-  url: https://doi.org/10.5281/ZENODO.22643770
-  contributors:
-  - name: Olivier Lartillot
-    role: Editor
-    slug: olivier-lartillot
-    url: /people/olivier-lartillot/
-  - name: Alexander Refsum Jensenius
-    role: RoleOther
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-- title: Exploring Methods for Measuring Audience Body Motion in Concert Halls
-  year: '2026'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://doi.org/10.5281/zenodo.24025486
-  contributors:
-  - name: Hugh Alexander von Arnim
-    role: Creator
-    slug: hugh-alexander-von-arnim
-    url: /people/hugh-alexander-von-arnim/
-  - name: Finn Upham
-    role: Creator
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-- title: 'musicalgestures: A Python toolbox for visualising and analysing music-related
-    video recordings'
+- title: 'Sverm 2014-2021: Later standstill sessions (optical motion capture)'
   year: '2026'
   source: Dataset
   group_type: Dataset
-  url: https://zenodo.org/records/22287338
-  contributors:
-  - name: Alexander Refsum Jensenius
-    role: Researcher
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-  - name: Bálint Laczkó
-    role: Researcher
-  - name: Poutaraud, Joachim
-    role: Researcher
-  - name: Widmer, Marcus
-    role: Researcher
-  - name: Furmyr, Frida
-    role: Researcher
-  - name: Jinyue Guo
-    role: Researcher
-  - name: Maria-Alena Clim
-    role: Researcher
-  - name: Finn Upham
-    role: Researcher
-  - name: Hugh Alexander von Arnim
-    role: Researcher
-    slug: hugh-alexander-von-arnim
-    url: /people/hugh-alexander-von-arnim/
-- title: 'micromotion: A Python toolbox for analysing human micromotion in motion
-    time series'
-  year: '2026'
-  source: Dataset
-  group_type: Dataset
-  url: https://zenodo.org/records/22080495
-  contributors:
-  - name: Alexander Refsum Jensenius
-    role: Researcher
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-  - name: Finn Upham
-    role: Researcher
-  - name: Agata Zelechowska
-    role: Researcher
-  - name: Victor Evaristo Gonzalez Sanchez
-    role: Researcher
-  - name: Dana Swarbrick
-    role: Researcher
-    slug: dana-swarbrick
-    url: /people/dana-swarbrick/
-  - name: Maham Riaz
-    role: Researcher
-    slug: maham-riaz
-    url: /people/maham-riaz/
-- title: 'Cymbal percussion: multimodal motion capture, audio and video'
-  year: '2026'
-  source: Dataset
-  group_type: Dataset
-  url: https://zenodo.org/records/21710617
+  url: https://zenodo.org/records/22045752
   contributors:
   - name: Alexander Refsum Jensenius
     role: DataCollector
     slug: alexander-refsum-jensenius
     url: /people/alexander-refsum-jensenius/
-  - name: Arve Voldsund
-    role: DataCurator
-  - name: Bjørn Arne Løken
+  - name: Kari Anne Vadstensvik Bjerkestrand
     role: Researcher
-  - name: Rolf Inge Godøy
-    role: Supervisor
+  - name: Victoria Johnson
+    role: Researcher
+    slug: victoria-johnson
+    url: /people/victoria-johnson/
+- title: 'Dancing to electronic dance music: concurrent Qualisys optical and Axivity
+    AX3 inertial motion capture, August 2015 (Solberg and Jensenius)'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21964139
+  contributors:
+  - name: Ragnhild Torvanger Solberg
+    role: DataCollector
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+- title: AX3 synchronisation test and concurrent AX3-Qualisys pilot (2015)
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21964181
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Kristian Nymoen
+    role: DataCollector
+- title: 'Sverm 2011: The original standstill sessions (full-body optical motion capture,
+    100 Hz)'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/22045683
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Kari Anne Vadstensvik Bjerkestrand
+    role: Researcher
+- title: 'Simultaneous Qualisys and OptiTrack recordings of a string quartet: a reliability
+    comparison of two IR motion-capture systems (Bishop & Jensenius 2020)'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21964208
+  contributors:
+  - name: Laura Bishop
+    role: DataCollector
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+- title: Axivity AX3 accelerometer validated against Qualisys optical motion capture,
+    with a hand-moved Wii Remote (2015)
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21964221
+  contributors:
+  - name: Mari Romarheim Haugen
+    role: DataCollector
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
 source_mentions:
 - about/organisation/board/index.md
 summary: Alexander Refsum Jensenius (BA, MA, MSc, PhD) is Professor of music technology

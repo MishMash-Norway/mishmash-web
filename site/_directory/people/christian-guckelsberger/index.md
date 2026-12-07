@@ -13,7 +13,7 @@ projects: []
 roles:
 - Member
 urls:
-  personal_website: http://ccg.doc.gold.ac.uk/christianguckelsberger
+  personal_website: http://www.autotelic.science
   institutional_website: https://www.aalto.fi/en/department-of-computer-science/autotelic-interaction-research
   github: ''
   linkedin: https://www.linkedin.com/in/christianguckelsberger/
@@ -27,16 +27,14 @@ urls:
 aliases: []
 tags:
 - Computational Creativity
-- Information Theory
+- Human Computer Interaction
 - Artificial Life
-- Enactivism
-- Video Games
+- Games
 search_keywords:
 - Computational Creativity
-- Information Theory
+- Human Computer Interaction
 - Artificial Life
-- Enactivism
-- Video Games
+- Games
 selected_works:
 - title: 'Envisioning and Co-Creating Generative AI for Future Creative Workers in
     Gaming: A CHI PLAY 2026 Workshop'

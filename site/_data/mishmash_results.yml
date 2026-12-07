@@ -1,4 +1,4 @@
-synced_at: '2026-12-06T14:34:24Z'
+synced_at: '2026-12-07T16:54:08Z'
 project:
   nva_id: '2744839'
   nva_url: https://nva.sikt.no/projects/2744839
@@ -5562,6 +5562,71 @@ results:
     full_text_kind: archive
     nva_url: https://nva.sikt.no/registration/01995b9e0f08-16b2975f-97a5-4fd7-95d1-1d8068d63394
   nva_url: https://nva.sikt.no/registration/01995b9e0f08-16b2975f-97a5-4fd7-95d1-1d8068d63394
+- title: 'ambiscape: A Python toolbox for analysing soundscapes from mono, stereo,
+    binaural and ambisonic recordings'
+  lang: en
+  year: '2026'
+  type: DataSet
+  type_label: Dataset
+  group_type: Dataset
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Researcher
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Jinyue Guo
+    role: Researcher
+  - name: Maham Riaz
+    role: Researcher
+    slug: maham-riaz
+    url: /people/maham-riaz/
+  institutions:
+  - name: University of Oslo
+    slug: university-of-oslo
+    url: /institutions/university-of-oslo/
+  citation:
+    authors: []
+    title: 'ambiscape: A Python toolbox for analysing soundscapes from mono, stereo,
+      binaural and ambisonic recordings'
+    container: ''
+    details: 'doi: 10.5281/zenodo.22287101.'
+    abstract: Software. A holistic toolbox for analysing soundscapes (sonic ambiences)
+      from mono, stereo, binaural, or ambisonic recordings.
+    full_text_url: https://hdl.handle.net/11250/5607854
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a2363da5b9-979c87b2-5ecd-4fbd-9d36-87f7046cbabe
+  url: https://zenodo.org/records/22287101
+  nva_url: https://nva.sikt.no/registration/01a2363da5b9-979c87b2-5ecd-4fbd-9d36-87f7046cbabe
+- title: 'musiscape: A Python toolbox for analysing large music collections and long
+    music recordings'
+  lang: en
+  year: '2026'
+  type: DataSet
+  type_label: Dataset
+  group_type: Dataset
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Researcher
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  institutions:
+  - name: University of Oslo
+    slug: university-of-oslo
+    url: /institutions/university-of-oslo/
+  citation:
+    authors: []
+    title: 'musiscape: A Python toolbox for analysing large music collections and
+      long music recordings'
+    container: ''
+    details: 'doi: 10.5281/zenodo.22292902.'
+    abstract: Software. A Python toolbox for analysing large music collections and
+      long music recordings. Corpus fingerprints, similarity landscapes, honest categorisation,
+      and song segmentation of continuous live recordings.
+    full_text_url: https://hdl.handle.net/11250/5607860
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a2363d94e1-ab65e6a6-6f91-43c2-8102-17112e811f9c
+  url: https://zenodo.org/records/22292902
+  nva_url: https://nva.sikt.no/registration/01a2363d94e1-ab65e6a6-6f91-43c2-8102-17112e811f9c
 - title: 'micromotion: A Python toolbox for analysing human micromotion in motion
     time series'
   lang: en
@@ -6571,6 +6636,65 @@ results:
     nva_url: https://nva.sikt.no/registration/019b219ea17f-4491402b-6ffd-4439-84dd-e9b86296138b
   url: https://intellectdiscover.com/content/journals/10.1386/jmpr_00005_1
   nva_url: https://nva.sikt.no/registration/019b219ea17f-4491402b-6ffd-4439-84dd-e9b86296138b
+- title: Hva er det vi snakker om når vi snakker om tid?
+  lang: nb
+  year: '2026'
+  type: OtherPresentation
+  type_label: Presentation
+  group_type: Lecture
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Creator
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Erica Colman-Denstad
+    role: Creator
+  - name: Einar Wigen
+    role: Creator
+  - name: Emil Flatø
+    role: Creator
+  - name: Sine Halkjelsvik Bjordal
+    role: Creator
+  - name: Rana Issa
+    role: Creator
+  - name: Helge Jordheim
+    role: Creator
+  institutions:
+  - name: University of Oslo
+    slug: university-of-oslo
+    url: /institutions/university-of-oslo/
+  citation:
+    authors:
+    - display: Jensenius, Alexander Refsum
+      name: Alexander Refsum Jensenius
+      slug: alexander-refsum-jensenius
+      url: /people/alexander-refsum-jensenius/
+    - display: Colman-Denstad, Erica
+      name: Erica Colman-Denstad
+    - display: Wigen, Einar
+      name: Einar Wigen
+    - display: Flatø, Emil
+      name: Emil Flatø
+    - display: Bjordal, Sine Halkjelsvik
+      name: Sine Halkjelsvik Bjordal
+    - display: Issa, Rana
+      name: Rana Issa
+    - display: Jordheim, Helge
+      name: Helge Jordheim
+    title: Hva er det vi snakker om når vi snakker om tid?
+    container: 'Livene og tidene: Lansering av LIFETIMES-boka, Hagerup, Litteraturhuset,
+      18.00 to 20.00; panel conversation in part III, led by Helge Jordheim.'
+    details: Litteraturhuset, Oslo.
+    abstract: 'Panelsamtale ved lanseringen av boken Lifetimes: A Theory of Timescales
+      and Life Forms, om hvordan vi kan studere tidene mennesker og dyr lever i, og
+      forholdet mellom dem. Panelet besto av Alexander Refsum Jensenius, Erica Colman-Denstad,
+      Einar Wigen, Emil Flatø, Sine Halkjelsvik Bjordal og Rana Issa, og samtalen
+      ble ledet av Helge Jordheim.'
+    full_text_url: https://hdl.handle.net/11250/5607847
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a24d03fe0e-d991d486-9072-4348-9be0-9b908e9b0541
+  url: https://www.globe.uio.no/aktuelt/arrangementer/2026/livene-og-tidene-lansering-av-lifetimes-boka.html
+  nva_url: https://nva.sikt.no/registration/01a24d03fe0e-d991d486-9072-4348-9be0-9b908e9b0541
 - title: 'MeshUp #29: Curating, collaboration and working with AI | MishMash Centre
     for AI and Creativity'
   lang: en
@@ -8279,49 +8403,6 @@ results:
     nva_url: https://nva.sikt.no/registration/01a097b26b80-8f81d465-997b-41ea-aa03-de93c54bd758
   url: https://www.hf.uio.no/imv/english/research/news-and-events/events/Research-Forum/research-forum-on-artistic-research-artificial-int.html
   nva_url: https://nva.sikt.no/registration/01a097b26b80-8f81d465-997b-41ea-aa03-de93c54bd758
-- title: MusicLab Sinsenfist Panel Discussion
-  lang: en
-  year: '2026'
-  type: OtherPresentation
-  type_label: Presentation
-  group_type: Lecture
-  contributors:
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-  - name: Finn Upham
-    role: Creator
-  - name: Kjell Andreas Oddekalv
-    role: Creator
-  institutions:
-  - name: University of Oslo
-    slug: university-of-oslo
-    url: /institutions/university-of-oslo/
-  citation:
-    authors:
-    - display: Jensenius, Alexander Refsum
-      name: Alexander Refsum Jensenius
-      slug: alexander-refsum-jensenius
-      url: /people/alexander-refsum-jensenius/
-    - display: Upham, Finn
-      name: Finn Upham
-    - display: Oddekalv, Kjell Andreas
-      name: Kjell Andreas Oddekalv
-    title: MusicLab Sinsenfist Panel Discussion
-    container: MusicLab Sinsenfist.
-    details: Oslo.
-    abstract: Panel discussion during the MusicLab research concert with the hip-hop
-      group Sinsenfist, in which musicians and audience members were recorded with
-      audio, video and motion sensors. Alexander Refsum Jensenius moderated the conversation
-      with researchers Finn Upham and Kjell Andreas Oddekalv about what happens in
-      the bodies of those who play and those who listen during a live performance,
-      and what the concert measurements can tell us.
-    full_text_url: https://hdl.handle.net/11250/5568436
-    full_text_kind: archive
-    nva_url: https://nva.sikt.no/registration/01a097af1a32-6fa53307-d4e2-46cd-8857-aca191f832fe
-  url: https://www.uio.no/ritmo/english/projects/musiclab/2026/sinsenfist/index.html
-  nva_url: https://nva.sikt.no/registration/01a097af1a32-6fa53307-d4e2-46cd-8857-aca191f832fe
 - title: Who is actually doing the creating?
   lang: en
   year: '2026'
@@ -11833,6 +11914,102 @@ results:
     nva_url: https://nva.sikt.no/registration/0198cc705f83-4264b8ca-ef34-41f0-940b-928c02780af7
   url: https://www.arendalsuka.no/programsoek/details/31679
   nva_url: https://nva.sikt.no/registration/0198cc705f83-4264b8ca-ef34-41f0-940b-928c02780af7
+- title: MishMash et nytt senter for KI og kreativitet
+  lang: 'no'
+  year: '2025'
+  type: Lecture
+  type_label: Lecture
+  group_type: Lecture
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Creator
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  institutions:
+  - name: University of Oslo
+    slug: university-of-oslo
+    url: /institutions/university-of-oslo/
+  citation:
+    authors:
+    - display: Jensenius, Alexander Refsum
+      name: Alexander Refsum Jensenius
+      slug: alexander-refsum-jensenius
+      url: /people/alexander-refsum-jensenius/
+    title: MishMash et nytt senter for KI og kreativitet
+    container: Kongsberg Agenda.
+    details: Kongsberg.
+    abstract: Innlegg i sesjonen "Her er Norges rykende ferske KI forskningssentre!"
+      (https://kongsbergagenda.no/events/2025/her-er-norges-rykende-ferske-ki-forskningssentre).
+      Hele 1,3 milliarder kroner skal tildeles seks nasjonale forskningssentre på
+      kunstig intelligens. Disse er nå offentliggjort - kom og vær en av de første
+      til å bli kjent med de nye forskningssentrene og lær om hva de skal forske på!
+    full_text_url: https://hdl.handle.net/11250/3230768
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/0198cc542037-cd34c746-580f-4792-8c3f-c7f5fc31c8cc
+  url: https://kongsbergagenda.no/events/her-er-norges-rykende-ferske-ki-forskningssentre
+  nva_url: https://nva.sikt.no/registration/0198cc542037-cd34c746-580f-4792-8c3f-c7f5fc31c8cc
+- title: Forskningshåndverk
+  lang: nb
+  year: '2026'
+  type: JournalLetter
+  type_label: Letter to the editor
+  group_type: Letter to the editor
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Creator
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  institutions:
+  - name: University of Oslo
+    slug: university-of-oslo
+    url: /institutions/university-of-oslo/
+  citation:
+    authors:
+    - display: Jensenius, Alexander Refsum
+      name: Alexander Refsum Jensenius
+      slug: alexander-refsum-jensenius
+      url: /people/alexander-refsum-jensenius/
+    title: Forskningshåndverk
+    container: ''
+    details: ''
+    abstract: KI-agentene tar over transkribering, litteratursøk og språkvask. Hva
+      skal da unge forskerspirer ta seg til? Ganske mye, tenker jeg.
+    full_text_url: https://hdl.handle.net/11250/5607845
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a24d040138-3c7969bf-86fe-490e-b01b-861f46997445
+  url: https://www.forskerforum.no/forskerlivet/ki-agentene-tar-over-transkribering-litteratursok-og-sprakvask-hva-skal-de-unge-forskerspirene-ta-seg-til/
+  nva_url: https://nva.sikt.no/registration/01a24d040138-3c7969bf-86fe-490e-b01b-861f46997445
+- title: Jeg har aldri opplevd studenter som er mer KI-kritiske enn nå
+  lang: und
+  year: '2026'
+  type: JournalLetter
+  type_label: Letter to the editor
+  group_type: Letter to the editor
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Creator
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  institutions:
+  - name: University of Oslo
+    slug: university-of-oslo
+    url: /institutions/university-of-oslo/
+  citation:
+    authors:
+    - display: Jensenius, Alexander Refsum
+      name: Alexander Refsum Jensenius
+      slug: alexander-refsum-jensenius
+      url: /people/alexander-refsum-jensenius/
+    title: Jeg har aldri opplevd studenter som er mer KI-kritiske enn nå
+    container: ''
+    details: ''
+    abstract: Det er ikke dagens studenter som har et problem. Det er 50-åringene
+      midt i arbeidslivet, uten KI-ballast, som må omstille seg.
+    full_text_url: https://hdl.handle.net/11250/5579731
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a0f12af694-e68f1727-41bb-4600-aa65-dfa27d22225e
+  url: https://www.forskerforum.no/forskerlivet/jeg-har-aldri-opplevd-studenter-som-er-mer-ki-kritiske-enn-na/
+  nva_url: https://nva.sikt.no/registration/01a0f12af694-e68f1727-41bb-4600-aa65-dfa27d22225e
 - title: Mennesker og maskiner
   lang: und
   year: '2026'
@@ -12023,6 +12200,35 @@ results:
     full_text_kind: archive
     nva_url: https://nva.sikt.no/registration/019fdb852f5a-e9835b29-6453-410d-bf99-5eca52bdfcd4
   nva_url: https://nva.sikt.no/registration/019fdb852f5a-e9835b29-6453-410d-bf99-5eca52bdfcd4
+- title: 'MishMash: Vil påverka korleis KI kan og bør fungera'
+  lang: nn
+  year: '2026'
+  type: MediaInterview
+  type_label: Interview
+  group_type: Media
+  contributors:
+  - name: Marte Rommetveit
+    role: Journalist
+  - name: Alexander Refsum Jensenius
+    role: InterviewSubject
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  institutions:
+  - name: University of Oslo
+    slug: university-of-oslo
+    url: /institutions/university-of-oslo/
+  citation:
+    authors: []
+    title: 'MishMash: Vil påverka korleis KI kan og bør fungera'
+    container: Det humanistiske fakultet, UiO.
+    details: ''
+    abstract: Forskarar frå heile landet samarbeider i eitt av Noregs største KI-prosjekt.
+      Nettsida i seg sjølv er eit einaste stort eksperiment.
+    full_text_url: https://hdl.handle.net/11250/5607846
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a24d03ffae-aa22bf74-bc29-4b93-bade-8295be12d494
+  url: https://www.hf.uio.no/om/aktuelt/aktuelle-saker/2026/vil-paverka-korleis-ki-kan-og-bor-fungera-.html
+  nva_url: https://nva.sikt.no/registration/01a24d03ffae-aa22bf74-bc29-4b93-bade-8295be12d494
 - title: 'Beyond Generation: What Does Critical AI Mean in Artistic Practice'
   lang: en
   year: '2026'
@@ -12100,37 +12306,6 @@ results:
     nva_url: https://nva.sikt.no/registration/01a1f61a6141-1ddc6997-ca14-46a6-a58d-a45185cd6acd
   url: https://www.uniforum.uio.no/nyheter/2026/11/ki-ma-vera-til-for-menneska(1).html
   nva_url: https://nva.sikt.no/registration/01a1f61a6141-1ddc6997-ca14-46a6-a58d-a45185cd6acd
-- title: Jeg har aldri opplevd studenter som er mer KI-kritiske enn nå
-  lang: und
-  year: '2026'
-  type: MediaReaderOpinion
-  type_label: Reader opinion
-  group_type: Media
-  contributors:
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-  institutions:
-  - name: University of Oslo
-    slug: university-of-oslo
-    url: /institutions/university-of-oslo/
-  citation:
-    authors:
-    - display: Jensenius, Alexander Refsum
-      name: Alexander Refsum Jensenius
-      slug: alexander-refsum-jensenius
-      url: /people/alexander-refsum-jensenius/
-    title: Jeg har aldri opplevd studenter som er mer KI-kritiske enn nå
-    container: ''
-    details: ''
-    abstract: Det er ikke dagens studenter som har et problem. Det er 50-åringene
-      midt i arbeidslivet, uten KI-ballast, som må omstille seg.
-    full_text_url: https://hdl.handle.net/11250/5579731
-    full_text_kind: archive
-    nva_url: https://nva.sikt.no/registration/01a0f12af694-e68f1727-41bb-4600-aa65-dfa27d22225e
-  url: https://www.forskerforum.no/forskerlivet/jeg-har-aldri-opplevd-studenter-som-er-mer-ki-kritiske-enn-na/
-  nva_url: https://nva.sikt.no/registration/01a0f12af694-e68f1727-41bb-4600-aa65-dfa27d22225e
 - title: Brukte AI til å transkribere noter for hardingfele – det ga gründerne idéen
     til ny musikk-app de mener kan bli en «pengemaskin»
   lang: nn
@@ -12714,6 +12889,36 @@ results:
     nva_url: https://nva.sikt.no/registration/019ab7103bb4-41431bd8-1b02-46dd-b238-3ac844512b33
   url: https://play.tv2.no/nyheter/god-morgen-norge-y05mec7j?play=true
   nva_url: https://nva.sikt.no/registration/019ab7103bb4-41431bd8-1b02-46dd-b238-3ac844512b33
+- title: Lifetimes of a standing body
+  lang: nb
+  year: '2026'
+  type: MusicPerformance
+  type_label: Music performance
+  group_type: Music performance
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Soloist
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  institutions:
+  - name: University of Oslo
+    slug: university-of-oslo
+    url: /institutions/university-of-oslo/
+  citation:
+    authors: []
+    title: Lifetimes of a standing body
+    container: ''
+    details: ''
+    abstract: 'En stillstandsperformance ved lanseringen av boken Lifetimes: A Theory
+      of Timescales and Life Forms (redigert av Helge Jordheim og Sine Halkjelsvik
+      Bjordal). Utøveren står stille med et sensorarmbånd på hver underarm, og et
+      program gjør muskelspenning, mikrobevegelse og armenes høyde om til lyd, slik
+      at kroppens egne rytmer høres side om side med rommets.'
+    full_text_url: https://hdl.handle.net/11250/5607848
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a24d03fcd9-7c5bcf30-264e-45e5-867a-22a7c2c628a9
+  url: https://www.globe.uio.no/aktuelt/arrangementer/2026/livene-og-tidene-lansering-av-lifetimes-boka.html
+  nva_url: https://nva.sikt.no/registration/01a24d03fcd9-7c5bcf30-264e-45e5-867a-22a7c2c628a9
 - title: Apomixis for grand organ and generative system
   lang: en
   year: '2026'

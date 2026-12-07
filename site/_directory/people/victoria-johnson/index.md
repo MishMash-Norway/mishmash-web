@@ -60,6 +60,38 @@ search_keywords:
 - Artificial Intelligence
 - Music Technology
 selected_works:
+- title: 'Sverm 2012: A year of standstill sessions (optical motion capture)'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/22045724
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Kari Anne Vadstensvik Bjerkestrand
+    role: Researcher
+  - name: Victoria Johnson
+    role: Researcher
+    slug: victoria-johnson
+    url: /people/victoria-johnson/
+- title: 'Sverm 2014-2021: Later standstill sessions (optical motion capture)'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/22045752
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Kari Anne Vadstensvik Bjerkestrand
+    role: Researcher
+  - name: Victoria Johnson
+    role: Researcher
+    slug: victoria-johnson
+    url: /people/victoria-johnson/
 - title: Concert at First supper symposium at Kunstnernes hus, Oslo
   year: '2026'
   source: Music performance
@@ -181,38 +213,6 @@ selected_works:
     role: Composer
     slug: anders-tveit
     url: /people/anders-tveit/
-- title: 'Concert: Quantum Loops, Broken Symmetries'
-  year: '2025'
-  source: Music performance
-  group_type: Music performance
-  url: https://www.uio.no/ritmo/english/news-and-events/events/artistic-performances/2025/quantum-music/index.html
-  contributors:
-  - name: Victoria Christine Årang Johnson
-    role: Soloist
-    slug: victoria-johnson
-    url: /people/victoria-johnson/
-  - name: Anders Tveit
-    role: Composer
-    slug: anders-tveit
-    url: /people/anders-tveit/
-- title: Stillstanding at Deichman Bjørvika
-  year: '2025'
-  source: Performing arts
-  group_type: Performing arts
-  url: https://www.uio.no/ritmo/english/news-and-events/events/artistic-performances/2025/deichman/index.html
-  contributors:
-  - name: Shabari Rao
-    role: Dancer
-  - name: Kari Anne Vadstensvik Bjerkestrand
-    role: Dancer
-  - name: Victoria Christine Årang Johnson
-    role: Dancer
-    slug: victoria-johnson
-    url: /people/victoria-johnson/
-  - name: Alexander Refsum Jensenius
-    role: Dancer
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
 source_mentions: []
 summary: ''
 description: Research fellow, Fagseksjon for strykere, Norwegian Academy of Music

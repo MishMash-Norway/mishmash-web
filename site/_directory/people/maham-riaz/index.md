@@ -28,6 +28,23 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: 'ambiscape: A Python toolbox for analysing soundscapes from mono, stereo,
+    binaural and ambisonic recordings'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/22287101
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Researcher
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Jinyue Guo
+    role: Researcher
+  - name: Maham Riaz
+    role: Researcher
+    slug: maham-riaz
+    url: /people/maham-riaz/
 - title: 'Ambiviz: A Python Toolbox For Ambisonic Audio and 360-Degree Video Visualization'
   year: '2026'
   source: Conference poster
@@ -123,6 +140,26 @@ selected_works:
     role: Supervisor
     slug: alexander-refsum-jensenius
     url: /people/alexander-refsum-jensenius/
+- title: CMMR2025_RoomAmbisonics
+  year: '2025'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/17178139
+  contributors:
+  - name: Maham Riaz
+    role: DataCollector
+    slug: maham-riaz
+    url: /people/maham-riaz/
+  - name: Jinyue Guo
+    role: Researcher
+  - name: Cagri Erdem
+    role: Supervisor
+    slug: cagri-erdem
+    url: /people/cagri-erdem/
+  - name: Alexander Refsum Jensenius
+    role: Supervisor
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
 - title: Where to Put That Microphone? A Study of Sound Localization in Ambisonics
     Recordings
   year: '2025'
@@ -170,39 +207,6 @@ selected_works:
     role: Creator
     slug: cagri-erdem
     url: /people/cagri-erdem/
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-- title: Comparing Spatial Audio Recordings from Commercially Available 360-degree
-    Video Cameras
-  year: '2025'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://link.springer.com/chapter/10.1007/978-3-031-97254-6_12
-  contributors:
-  - name: Maham Riaz
-    role: Creator
-    slug: maham-riaz
-    url: /people/maham-riaz/
-  - name: Jinyue Guo
-    role: Creator
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-- title: Comparing Four 360-Degree Cameras for Spatial Video Recording and Analysis
-  year: '2024'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://doi.org/10.5281/zenodo.14339095
-  contributors:
-  - name: Jinyue Guo
-    role: Creator
-  - name: Maham Riaz
-    role: Creator
-    slug: maham-riaz
-    url: /people/maham-riaz/
   - name: Alexander Refsum Jensenius
     role: Creator
     slug: alexander-refsum-jensenius
