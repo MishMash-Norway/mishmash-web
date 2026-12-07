@@ -37,9 +37,9 @@ These short meetings are intended as an informal space for updates and for stayi
 #### Morning coffee
 
 #### Webinar / Labinar:
-- 22.01
+- 22.01 Enrique Encinas and Cagri Erdem
 - 19.02
-- 19.03
+- 19.03 Nicola Hein
 - 23.04 
 - 21.05
 - 18.06
