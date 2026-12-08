@@ -1,4 +1,4 @@
-synced_at: '2026-12-07T16:54:08Z'
+synced_at: '2026-12-08T16:35:31Z'
 project:
   nva_id: '2744839'
   nva_url: https://nva.sikt.no/projects/2744839
@@ -6636,6 +6636,43 @@ results:
     nva_url: https://nva.sikt.no/registration/019b219ea17f-4491402b-6ffd-4439-84dd-e9b86296138b
   url: https://intellectdiscover.com/content/journals/10.1386/jmpr_00005_1
   nva_url: https://nva.sikt.no/registration/019b219ea17f-4491402b-6ffd-4439-84dd-e9b86296138b
+- title: Assessing across art and science
+  lang: en
+  year: '2026'
+  type: Lecture
+  type_label: Lecture
+  group_type: Lecture
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Creator
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  institutions:
+  - name: University of Oslo
+    slug: university-of-oslo
+    url: /institutions/university-of-oslo/
+  citation:
+    authors:
+    - display: Jensenius, Alexander Refsum
+      name: Alexander Refsum Jensenius
+      slug: alexander-refsum-jensenius
+      url: /people/alexander-refsum-jensenius/
+    title: Assessing across art and science
+    container: 'Reforming research assessment in the European Research Area: EUA webinar
+      in the series "A new ERA for universities".'
+    details: 'Online. doi: 10.5281/zenodo.24945917.'
+    abstract: 'Being a professor involves many roles, of which research and publishing
+      are only a small part, and a career across art and science produces code, data
+      and performances as well as papers. This talk gives the institutional and researcher
+      perspective on research assessment reform: the Norwegian Career Assessment Matrix
+      (NOR-CAM) and its combination of documentary evidence and reflection, a NOR-CAM-inspired
+      CV, how RITMO documents the many roles of its recruits in a career development
+      programme, and the scaling up in MishMash, the Norwegian Centre for AI and Creativity.'
+    full_text_url: https://hdl.handle.net/11250/5608630
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a25197fea9-f3b8a986-942e-459a-8ed5-5434752d9199
+  url: https://doi.org/10.5281/zenodo.24945917
+  nva_url: https://nva.sikt.no/registration/01a25197fea9-f3b8a986-942e-459a-8ed5-5434752d9199
 - title: Hva er det vi snakker om når vi snakker om tid?
   lang: nb
   year: '2026'
@@ -6695,6 +6732,30 @@ results:
     nva_url: https://nva.sikt.no/registration/01a24d03fe0e-d991d486-9072-4348-9be0-9b908e9b0541
   url: https://www.globe.uio.no/aktuelt/arrangementer/2026/livene-og-tidene-lansering-av-lifetimes-boka.html
   nva_url: https://nva.sikt.no/registration/01a24d03fe0e-d991d486-9072-4348-9be0-9b908e9b0541
+- title: Generative AI
+  lang: en
+  year: '2026'
+  type: OtherPresentation
+  type_label: Presentation
+  group_type: Lecture
+  contributors:
+  - name: Ivar Kjellmo
+    role: RoleOther
+  institutions:
+  - name: Kristiania University College
+    slug: kristiania-university-college
+    url: /institutions/kristiania-university-college/
+  citation:
+    authors: []
+    title: Generative AI
+    container: KI Workshop.
+    details: KHIO - Oslo National Academy of Arts.
+    abstract: Talk and presentation for students and faculty at KHiO on generative
+      AI in film and media production.
+    full_text_url: https://hdl.handle.net/11250/5608729
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a23ca76b44-bda3a363-b90f-401d-9325-f76c8a740f7c
+  nva_url: https://nva.sikt.no/registration/01a23ca76b44-bda3a363-b90f-401d-9325-f76c8a740f7c
 - title: 'MeshUp #29: Curating, collaboration and working with AI | MishMash Centre
     for AI and Creativity'
   lang: en

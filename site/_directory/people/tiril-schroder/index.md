@@ -33,6 +33,23 @@ search_keywords:
 - Art
 - Drawing
 selected_works:
+- title: '"The Intimacy and Distance of the Line: Dialogues between the Hand and Digital
+    Space",(Chapter 6. ), by Tiril Schrøder: In the anyhology :"Drawing in Museums
+    Theories and Practice-Based Research", Anna Carin Hedberg (Anthology Editor) ,
+    Rikke Lundgreen (Anthology Editor)'
+  year: '2026'
+  source: Book anthology
+  group_type: Book anthology
+  url: https://www.bloomsbury.com/uk/drawing-in-museums-9781350554009/
+  contributors:
+  - name: Tiril Schrøder
+    role: Creator
+    slug: tiril-schroder
+    url: /people/tiril-schroder/
+  - name: Anna Carin Hedberg
+    role: Editor
+  - name: Rikke Lundgreen
+    role: Editor
 - title: KI i kunstnerisk utdanning og praksis Haptic Hacking Lab // Critical AI 4-day
     workshop
   year: '2026'
@@ -134,15 +151,6 @@ selected_works:
     slug: tiril-schroder
     url: /people/tiril-schroder/
 - title: Enkelttegninger
-  year: '2023'
-  source: Visual arts
-  group_type: Visual arts
-  contributors:
-  - name: Tiril Schrøder
-    role: Artist
-    slug: tiril-schroder
-    url: /people/tiril-schroder/
-- title: Dorè GIF
   year: '2023'
   source: Visual arts
   group_type: Visual arts

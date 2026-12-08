@@ -152,6 +152,23 @@ selected_works:
     role: Researcher
     slug: victoria-johnson
     url: /people/victoria-johnson/
+- title: 'Optical motion-capture noise floor: Static-marker recordings supporting
+    Jensenius et al. (2012)'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21964235
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Kristian Nymoen
+    role: DataCollector
+  - name: Ståle Andreas van Dorp Skogstad
+    role: DataCollector
+  - name: Arve Voldsund
+    role: DataCollector
 - title: 'Dancing to electronic dance music: concurrent Qualisys optical and Axivity
     AX3 inertial motion capture, August 2015 (Solberg and Jensenius)'
   year: '2026'
@@ -177,6 +194,19 @@ selected_works:
     url: /people/alexander-refsum-jensenius/
   - name: Kristian Nymoen
     role: DataCollector
+- title: 'Dancing to electronic dance music: sixteen dancers recorded with optical
+    motion capture, June 2014 (Solberg and Jensenius)'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21964128
+  contributors:
+  - name: Ragnhild Torvanger Solberg
+    role: DataCollector
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
 - title: 'Sverm 2011: The original standstill sessions (full-body optical motion capture,
     100 Hz)'
   year: '2026'
@@ -190,32 +220,6 @@ selected_works:
     url: /people/alexander-refsum-jensenius/
   - name: Kari Anne Vadstensvik Bjerkestrand
     role: Researcher
-- title: 'Simultaneous Qualisys and OptiTrack recordings of a string quartet: a reliability
-    comparison of two IR motion-capture systems (Bishop & Jensenius 2020)'
-  year: '2026'
-  source: Dataset
-  group_type: Dataset
-  url: https://zenodo.org/records/21964208
-  contributors:
-  - name: Laura Bishop
-    role: DataCollector
-  - name: Alexander Refsum Jensenius
-    role: DataCollector
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-- title: Axivity AX3 accelerometer validated against Qualisys optical motion capture,
-    with a hand-moved Wii Remote (2015)
-  year: '2026'
-  source: Dataset
-  group_type: Dataset
-  url: https://zenodo.org/records/21964221
-  contributors:
-  - name: Mari Romarheim Haugen
-    role: DataCollector
-  - name: Alexander Refsum Jensenius
-    role: DataCollector
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
 source_mentions:
 - about/organisation/board/index.md
 summary: Alexander Refsum Jensenius (BA, MA, MSc, PhD) is Professor of music technology

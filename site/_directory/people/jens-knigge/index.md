@@ -58,6 +58,22 @@ search_keywords:
 - Music Education
 - Music Didaktik
 selected_works:
+- title: Hva påvirker sangrepertoaret i barnehagen? Resultater fra en nasjonal spørreundersøkelse
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.23865/nbf.v23.754
+  contributors:
+  - name: Liv Anna Hagen
+    role: Creator
+  - name: Ingrid Danbolt
+    role: Creator
+  - name: Siri Haukenes
+    role: Creator
+  - name: Jens Knigge
+    role: Creator
+    slug: jens-knigge
+    url: /people/jens-knigge/
 - title: 'AI in the teaching and learning of the arts: Protocol for a scoping review
     (MishMash WP4)'
   year: '2026'
@@ -197,17 +213,6 @@ selected_works:
   group_type: Book chapter
   contributors:
   - name: Johannes Hasselhorn
-    role: Creator
-  - name: Jens Knigge
-    role: Creator
-    slug: jens-knigge
-    url: /people/jens-knigge/
-- title: Quantitativ-explanative Zugänge
-  year: '2026'
-  source: Book chapter
-  group_type: Book chapter
-  contributors:
-  - name: Friedrich Platz
     role: Creator
   - name: Jens Knigge
     role: Creator
