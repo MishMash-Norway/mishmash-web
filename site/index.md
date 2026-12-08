@@ -31,7 +31,7 @@ MishMash is a Norwegian research consortium that works on creating, exploring, a
 
 ## Vacancies
 
-Master's students at affiliated institutions can [apply to become a MishMash Master Fellow](https://nettskjema.no/a/mishmash-master-fellows). There are currently no [open (post)doctoral positions](https://mishmash.no/news/positions/). Get in [touch](https://mishmash.no/about/organisation/wp-leaders/) if you are interested in applying for external funding through one of our partners (for example, Marie Skłodowska-Curie Actions or Fulbright fellowships). Partners are also open for hosting self-funded internships (for example through the ERASMUS programme).
+Master's students at Norwegian MishMash partner or affiliated institutions can [apply to become a MishMash Master Fellow](https://nettskjema.no/a/mishmash-master-fellows). There are currently no [open (post)doctoral positions](https://mishmash.no/news/positions/). Get in [touch](https://mishmash.no/about/organisation/wp-leaders/) if you are interested in applying for external funding through one of our partners (for example, Marie Skłodowska-Curie Actions or Fulbright fellowships). Partners are also open for hosting self-funded internships (for example through the ERASMUS programme).
 
 ## Partners
 

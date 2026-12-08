@@ -154,7 +154,7 @@ You will not receive any funding by joining as a member, but you will be able to
 <details class="faq-item" id="master-students" markdown="1">
 <summary><span class="faq-summary-text">I am a master's student. Can I take part?</span><span class="faq-expand-icon" aria-hidden="true">▸</span></summary>
 
-Yes, as a [MishMash master fellow](/vacancies/#master-fellowships). The fellowships are unpaid, and are open to master's students at affiliated institutions from the first semester of the degree. They require a topic relevant to MishMash and a supervisor who is active in the centre. Master fellows take part in work package activities, can get funding to attend MishMash events and can apply for seed funding. Apply through the [master fellow form](https://nettskjema.no/a/mishmash-master-fellows).
+Yes, as a [MishMash master fellow](/vacancies/#master-fellowships). The fellowships are unpaid, and are open only to master's students at Norwegian MishMash partner or affiliated institutions from the first semester of the degree. They require a topic relevant to MishMash and a supervisor who is active in the centre. Master fellows take part in work package activities, can get funding to attend MishMash events and can apply for seed funding. Apply through the [master fellow form](https://nettskjema.no/a/mishmash-master-fellows).
 
 </details>
 

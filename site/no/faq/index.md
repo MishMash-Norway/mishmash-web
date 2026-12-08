@@ -159,7 +159,7 @@ Man får ingen midler ved å bli medlem, men man kan søke [såkornsmidler](#wha
 <details class="faq-item" id="master-students" markdown="1">
 <summary><span class="faq-summary-text">Jeg er masterstudent. Kan jeg delta?</span><span class="faq-expand-icon" aria-hidden="true">▸</span></summary>
 
-Ja, som [MishMash master fellow](/no/vacancies/). Ordningen er ubetalt og åpen for masterstudenter ved tilknyttede institusjoner, allerede fra første semester av mastergraden. Ordningen krever et tema som er relevant for MishMash og en veileder som er aktiv i senteret. Master fellows deltar i aktivitetene i arbeidspakkene, kan få støtte til å delta på MishMash-arrangementer og kan søke såkornsmidler. Søk gjennom [skjemaet for master fellows](https://nettskjema.no/a/mishmash-master-fellows).
+Ja, som [MishMash master fellow](/no/vacancies/). Ordningen er ubetalt og kun åpen for masterstudenter ved norske MishMash-partnerinstitusjoner eller tilknyttede institusjoner, allerede fra første semester av mastergraden. Ordningen krever et tema som er relevant for MishMash og en veileder som er aktiv i senteret. Master fellows deltar i aktivitetene i arbeidspakkene, kan få støtte til å delta på MishMash-arrangementer og kan søke såkornsmidler. Søk gjennom [skjemaet for master fellows](https://nettskjema.no/a/mishmash-master-fellows).
 
 </details>
 

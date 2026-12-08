@@ -35,7 +35,7 @@ MishMash skaper, utforsker og reflekterer over KI for, gjennom og i kreative pra
 
 ## Ledige stillinger
 
-Masterstudenter ved tilknyttede institusjoner kan [søke om å bli MishMash Master Fellow](https://nettskjema.no/a/mishmash-master-fellows). Det er for tiden ingen [ledige stipendiat- eller postdoktorstillinger](https://mishmash.no/news/positions/). Ta [kontakt](https://mishmash.no/no/about/organisation/wp-leaders/) hvis du er interessert i å søke ekstern finansiering gjennom en av våre partnere (for eksempel Marie Skłodowska-Curie Actions- eller Fulbright-stipend). Partnere er også åpne for å ta imot egenfinansierte praktikanter (for eksempel gjennom ERASMUS-programmet).
+Masterstudenter ved norske MishMash-partnerinstitusjoner eller tilknyttede institusjoner kan [søke om å bli MishMash Master Fellow](https://nettskjema.no/a/mishmash-master-fellows). Det er for tiden ingen [ledige stipendiat- eller postdoktorstillinger](https://mishmash.no/news/positions/). Ta [kontakt](https://mishmash.no/no/about/organisation/wp-leaders/) hvis du er interessert i å søke ekstern finansiering gjennom en av våre partnere (for eksempel Marie Skłodowska-Curie Actions- eller Fulbright-stipend). Partnere er også åpne for å ta imot egenfinansierte praktikanter (for eksempel gjennom ERASMUS-programmet).
 
 ## Partnere
 

@@ -16,7 +16,7 @@ Den samlede listen, med lenke til hver utlysning og fristene, står på [siden o
 
 - **Doktorgradsstillinger.** Vitenskapelige og kunstneriske stipendiatstillinger ved universitetene og høyskolene i senteret. De krever normalt fullført mastergrad.
 - **Postdoktorstillinger.** Åremålsstillinger for forskere med doktorgrad.
-- **Masterstipend.** Masterstudenter ved tilknyttede institusjoner kan [søke om å bli MishMash Master Fellow](https://nettskjema.no/a/mishmash-master-fellows). Stipendet er ubetalt, men gir tilgang til nettverket, til arbeidspakkenes aktiviteter, til reisestøtte for MishMash-arrangementer og til å søke såkornmidler.
+- **Masterstipend.** Masterstudenter ved norske MishMash-partnerinstitusjoner eller tilknyttede institusjoner kan [søke om å bli MishMash Master Fellow](https://nettskjema.no/a/mishmash-master-fellows). Stipendet er ubetalt, men gir tilgang til nettverket, til arbeidspakkenes aktiviteter, til reisestøtte for MishMash-arrangementer og til å søke såkornmidler.
 - **Praksisplasser.** Mange partnere tar imot studenter i praksis. Disse lyses sjelden ut, men avtales fra sak til sak. Ta kontakt med en arbeidspakkeleder eller noen andre i nettverket.
 
 Spørsmål om en enkelt utlysning går til kontaktpersonen som står i den. Generelle spørsmål kan sendes til [ledelsen](mailto:contact@mishmash.no).

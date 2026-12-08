@@ -21,7 +21,7 @@ Many MishMash partners offer internships. They are usually not announced but agr
 
 ## Master Fellowships
 
-Master's students at affiliated institutions can [apply to become a MishMash Master Fellow](https://nettskjema.no/a/mishmash-master-fellows). The fellowships are unpaid. Selected fellows join the MishMash community, take full part in work package activities, and can receive funding to attend MishMash events and apply for seed funding.
+Master's students at Norwegian MishMash partner or affiliated institutions can [apply to become a MishMash Master Fellow](https://nettskjema.no/a/mishmash-master-fellows). The fellowships are unpaid. Selected fellows join the MishMash community, take full part in work package activities, and can receive funding to attend MishMash events and apply for seed funding.
 
 ## Doctoral Fellowships
 
