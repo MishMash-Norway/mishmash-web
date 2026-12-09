@@ -1,8 +1,8 @@
-synced_at: '2026-12-08T16:35:40Z'
+synced_at: '2026-12-09T19:08:06Z'
 source: OpenAlex (CC0) for the open-access status and the free copy, Crossref for
   the licence
-count: 25
-free: 18
+count: 26
+free: 19
 works:
   10.1007/978-3-032-26999-7_18:
     status: closed
@@ -91,6 +91,13 @@ works:
     label: open access (author copy)
     free: true
     url: https://doi.org/10.17605/osf.io/c5b3q
+    licence: cc-by
+    licence_label: CC BY
+  10.18261/9788294167234-26-09:
+    status: hybrid
+    label: open access
+    free: true
+    url: https://www.scup.com/doi/pdf/10.18261/9788294167234-26-09
     licence: cc-by
     licence_label: CC BY
   10.18261/njdl.21.1.3:

@@ -29,6 +29,27 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: Does GCC Compiler Development Pay for Itself? GCC Versions' Impact on Energy
+    Consumption
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.4230/LIPIcs.ESEM.2026.38
+  contributors:
+  - name: Brage Isak Keiserås
+    role: Creator
+  - name: Bo Markussen
+    role: Creator
+  - name: Ingrid Chieh Yu
+    role: Creator
+    slug: ingrid-chieh-yu
+    url: /people/ingrid-chieh-yu/
+  - name: Ken Friis Larsen
+    role: Creator
+  - name: Maja H. Kirkeby
+    role: Creator
+  - name: Michael Kirkedal Thomsen
+    role: Creator
 - title: Towards Change-Instructed Action and Explanation Generation for Visual Language
     Action in Autonomous Driving
   year: '2025'
@@ -176,20 +197,6 @@ selected_works:
     role: Creator
     slug: ingrid-chieh-yu
     url: /people/ingrid-chieh-yu/
-- title: Interpreting Categorical Data Classifiers using Explanation-based Locality
-  year: '2022'
-  source: Journal article
-  group_type: Journal article
-  url: https://doi.org/10.1109/ICDMW58026.2022.00030
-  contributors:
-  - name: Peyman Rasouli
-    role: Creator
-  - name: Ingrid Chieh Yu
-    role: Creator
-    slug: ingrid-chieh-yu
-    url: /people/ingrid-chieh-yu/
-  - name: Ernesto Jimenez-Ruiz
-    role: Creator
 source_mentions:
 - about/organisation/council/index.md
 summary: ''

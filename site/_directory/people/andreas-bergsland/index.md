@@ -41,6 +41,20 @@ search_keywords:
 - Interactive Systems
 - Music Technology
 selected_works:
+- title: You say you love your children
+  year: '2026'
+  source: Music performance
+  group_type: Music performance
+  url: https://andbe.folk.ntnu.no/2026/11/19/you-say-you-love-your-children_v3/
+  contributors:
+  - name: Robert Wechsler
+    role: RoleOther
+  - name: Camille Jackson
+    role: Soloist
+  - name: Andreas Bergsland
+    role: Composer
+    slug: andreas-bergsland
+    url: /people/andreas-bergsland/
 - title: Evaluation of Cultural Bias & Workflow in AI Music Generation with SCOPE
   year: '2026'
   source: Conference poster
@@ -58,6 +72,16 @@ selected_works:
     role: Creator
     slug: jon-marius-aareskjold-drecker
     url: /people/jon-marius-aareskjold-drecker/
+- title: AI and Music Generation
+  year: '2026'
+  source: Book chapter
+  group_type: Book chapter
+  url: https://www.scup.com/doi/10.18261/9788294167234-26-09
+  contributors:
+  - name: Andreas Bergsland
+    role: Creator
+    slug: andreas-bergsland
+    url: /people/andreas-bergsland/
 - title: Kunstig Intelligens i Katedralen
   year: '2026'
   source: Music performance
@@ -89,6 +113,20 @@ selected_works:
   contributors:
   - name: Andreas Bergsland
     role: Creator
+    slug: andreas-bergsland
+    url: /people/andreas-bergsland/
+- title: KaraOK!
+  year: '2025'
+  source: Music performance
+  group_type: Music performance
+  url: https://andbe.folk.ntnu.no/2025/10/15/miu-conference/
+  contributors:
+  - name: Andreas Bergsland
+    role: Soloist
+    slug: andreas-bergsland
+    url: /people/andreas-bergsland/
+  - name: Andreas Bergsland
+    role: Composer
     slug: andreas-bergsland
     url: /people/andreas-bergsland/
 - title: Yellowstone/winter
@@ -142,44 +180,6 @@ selected_works:
     url: /people/andreas-bergsland/
   - name: Sanket Rajeev Sabharwal
     role: Creator
-- title: 'Der MotionComposer: ein Gerät, das Bewegung in Musik umwandelt - Mögliche
-    Anwendungen in der pädiatrischen Medizin (re-print)'
-  year: '2023'
-  source: Journal article
-  group_type: Journal article
-  contributors:
-  - name: Andreas Bergsland
-    role: Creator
-    slug: andreas-bergsland
-    url: /people/andreas-bergsland/
-  - name: Robert Wechsler
-    role: Creator
-  - name: Alicia Peñalba
-    role: Creator
-  - name: Stefan Geiger
-    role: Creator
-- title: Constellation Stories
-  year: '2022'
-  source: Music performance
-  group_type: Music performance
-  url: https://folk.ntnu.no/andbe/#ConstellationStories
-  contributors:
-  - name: Andreas Bergsland
-    role: Composer
-    slug: andreas-bergsland
-    url: /people/andreas-bergsland/
-  - name: Madeleine Shapiro
-    role: Composer
-- title: Designing Interactive Sonifications for the Exploration Of Dance Phrase Edges
-  year: '2022'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://zenodo.org/record/6572982
-  contributors:
-  - name: Andreas Bergsland
-    role: Creator
-    slug: andreas-bergsland
-    url: /people/andreas-bergsland/
 source_mentions:
 - about/organisation/wp-leaders/index.md
 summary: Andreas Bergsland completed a PhD in music technology/systematic musicology

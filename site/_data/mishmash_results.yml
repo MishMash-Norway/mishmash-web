@@ -1,4 +1,4 @@
-synced_at: '2026-12-08T16:35:31Z'
+synced_at: '2026-12-09T19:07:55Z'
 project:
   nva_id: '2744839'
   nva_url: https://nva.sikt.no/projects/2744839
@@ -330,6 +330,60 @@ results:
     nva_url: https://nva.sikt.no/registration/01a0e1b3cd6d-1fcc5eaa-72d2-4906-90c7-fc4f943f39d6
   url: https://doi.org/10.5281/zenodo.20784433
   nva_url: https://nva.sikt.no/registration/01a0e1b3cd6d-1fcc5eaa-72d2-4906-90c7-fc4f943f39d6
+- title: AI and Music Generation
+  lang: en
+  year: '2026'
+  type: AcademicChapter
+  type_label: Book chapter
+  group_type: Book chapter
+  contributors:
+  - name: Andreas Bergsland
+    role: Creator
+    slug: andreas-bergsland
+    url: /people/andreas-bergsland/
+  institutions:
+  - name: Norwegian University of Science and Technology
+    slug: norwegian-university-of-science-and-technology
+    url: /institutions/norwegian-university-of-science-and-technology/
+  citation:
+    authors:
+    - display: Bergsland, Andreas
+      name: Andreas Bergsland
+      slug: andreas-bergsland
+      url: /people/andreas-bergsland/
+    title: AI and Music Generation
+    container: 'In Søraa, Roger Andre, Wilde, Lukas R.A., Brandt, Thomas, Kyselo,
+      Miriam, Hanem, Guri Ellen (Eds.), Humanities Perspectives on AI: An Interdisciplinary
+      Introduction.'
+    details: Scandinavian University Press (SCUP). ISBN 9788294167234. p. 203–220.
+    abstract: 'This chapter focuses on generation of music using AI technologies.
+      It
+
+      begins by presenting some milestones in algorithmic music preceding current
+      tech-
+
+      nologies, including dice music from the 18th century and early computer compo-
+
+      sition from the 1950s. As a case study, it then looks at two AI music generation
+
+      services, Udio and Suno, and how their prompt-based interfaces and model capabil-
+
+      ities invite certain types of user interaction. Furthermore, the chapter examines
+      typ-
+
+      ical humanities issues related to these services, including representativeness,
+      bias,
+
+      evaluation, ethics and copyright, as well as showing how AI creators can experience
+
+      a form of “creator bias” and a sense of achievement towards their AI-generated
+
+      outputs—despite the apparent effortlessness of the creation process.'
+    full_text_url: https://hdl.handle.net/11250/5609599
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a0c7f0b55e-7ea0e8e8-3d05-4b86-8be4-a295032cec86
+  url: https://www.scup.com/doi/10.18261/9788294167234-26-09
+  nva_url: https://nva.sikt.no/registration/01a0c7f0b55e-7ea0e8e8-3d05-4b86-8be4-a295032cec86
 - title: '"There’s something human about it!” - Exploring users’ perception of nonverbal
     communication of robotic furniture'
   lang: en
@@ -1070,6 +1124,46 @@ results:
     nva_url: https://nva.sikt.no/registration/01a0d9219842-b6acd7f4-c592-4092-9e9d-d7ce4a68a10f
   url: https://doi.org/10.5281/ZENODO.22643770
   nva_url: https://nva.sikt.no/registration/01a0d9219842-b6acd7f4-c592-4092-9e9d-d7ce4a68a10f
+- title: Movement, Sound, and Well-being - Interactive Sonification for Creative Inclusion
+  lang: en
+  year: '2026'
+  type: ConferenceLecture
+  type_label: Conference lecture
+  group_type: Conference
+  contributors:
+  - name: Andreas Bergsland
+    role: Creator
+    slug: andreas-bergsland
+    url: /people/andreas-bergsland/
+  institutions:
+  - name: Norwegian University of Science and Technology
+    slug: norwegian-university-of-science-and-technology
+    url: /institutions/norwegian-university-of-science-and-technology/
+  citation:
+    authors:
+    - display: Bergsland, Andreas
+      name: Andreas Bergsland
+      slug: andreas-bergsland
+      url: /people/andreas-bergsland/
+    title: Movement, Sound, and Well-being - Interactive Sonification for Creative
+      Inclusion
+    container: MishMash Opening Conference.
+    details: Kristiansand.
+    abstract: The presentation took as it point of departure the two major health
+      challenges identified by the WHO, namely mental health and mortality risk due
+      to sedentary lifestyle. This was paired with a holistic view of health, also
+      including positive perspectives that regards health as “a state of complete
+      physical, mental and social well-being and not merely the absence of disease
+      or infirmity” (WHO, 1946), to promote inclusive and interactive sonification
+      of body movement as a means of improving health and well-being. I linked this
+      to several of my earlier projects, such as MotionComposer, VIBRA, SonoWheelchair
+      and the Music-to-movement hackathon to demonstrate how interactive sonification
+      can act as a positive reinforcement in therapeutic and leisure contexts, that
+      can invite movement, joyful exploration and fun.
+    full_text_url: https://hdl.handle.net/11250/5609598
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a25a45c4e3-e7d55843-8fd4-4fff-b88f-84e02d48e730
+  nva_url: https://nva.sikt.no/registration/01a25a45c4e3-e7d55843-8fd4-4fff-b88f-84e02d48e730
 - title: Curating Memory in the Age of AI
   lang: en
   year: '2026'
@@ -6636,6 +6730,117 @@ results:
     nva_url: https://nva.sikt.no/registration/019b219ea17f-4491402b-6ffd-4439-84dd-e9b86296138b
   url: https://intellectdiscover.com/content/journals/10.1386/jmpr_00005_1
   nva_url: https://nva.sikt.no/registration/019b219ea17f-4491402b-6ffd-4439-84dd-e9b86296138b
+- title: 'MishMash WP4 Webinar #04: Generative Artificial Intelligence: Benefits and
+    Dangers for the Creative Process and Product'
+  lang: en
+  year: '2026'
+  type: OtherPresentation
+  type_label: Presentation
+  group_type: Lecture
+  contributors:
+  - name: James C. Kaufman
+    role: Creator
+  - name: Zacharias Andreadakis
+    role: RoleOther
+  institutions:
+  - name: Western Norway University of Applied Sciences
+    slug: western-norway-university-of-applied-sciences
+    url: /institutions/western-norway-university-of-applied-sciences/
+  citation:
+    authors:
+    - display: Kaufman, James C.
+      name: James C. Kaufman
+    title: 'MishMash WP4 Webinar #04: Generative Artificial Intelligence: Benefits
+      and Dangers for the Creative Process and Product'
+    container: MishMash WP4 Webinar.
+    details: Online (Zoom).
+    abstract: Webinar in the MishMash WP4 series. James C. Kaufman (University of
+      Connecticut) discussed how generative AI interacts with the personal and societal
+      benefits of creativity, in the short and the long term. 39 participants. Hosted
+      by Zacharias Andreadakis.
+    full_text_url: https://hdl.handle.net/11250/5609917
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a25c2a5ac5-e96aaef8-6167-4e8f-95b5-b8bebacc4521
+  nva_url: https://nva.sikt.no/registration/01a25c2a5ac5-e96aaef8-6167-4e8f-95b5-b8bebacc4521
+- title: 'MishMash WP4 Webinar #03: Experiencing text'
+  lang: en
+  year: '2026'
+  type: OtherPresentation
+  type_label: Presentation
+  group_type: Lecture
+  contributors:
+  - name: Jessica Pedersen Belisle Hansen
+    role: Creator
+  - name: Ida Jahr
+    role: RoleOther
+    slug: ida-jahr
+    url: /people/ida-jahr/
+  - name: Eirik Sørbø
+    role: RoleOther
+    slug: eirik-sorbo
+    url: /people/eirik-sorbo/
+  institutions:
+  - name: Østfold University College
+    slug: ostfold-university-college
+    url: /institutions/ostfold-university-college/
+  - name: University of Agder
+    slug: university-of-agder
+    url: /institutions/university-of-agder/
+  - name: University of Inland Norway
+    slug: university-of-inland-norway
+    url: /institutions/university-of-inland-norway/
+  - name: University of Oslo
+    slug: university-of-oslo
+    url: /institutions/university-of-oslo/
+  citation:
+    authors:
+    - display: Hansen, Jessica Pedersen Belisle
+      name: Jessica Pedersen Belisle Hansen
+    title: 'MishMash WP4 Webinar #03: Experiencing text'
+    container: MishMash WP4 Webinar.
+    details: Online (Zoom).
+    abstract: Webinar in the MishMash WP4 series. Jessica Pedersen Belisle Hansen
+      (Østfold University College) talked about aesthetic reading in a world that
+      invites efferent reading, and about what happens when reading and writing are
+      automated with AI. 22 participants. Organised by Eirik Sørbø and hosted by Ida
+      Jahr.
+    full_text_url: https://hdl.handle.net/11250/5609918
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a25c2a549a-bee6f748-03e9-4bfc-a839-d8da89222357
+  nva_url: https://nva.sikt.no/registration/01a25c2a549a-bee6f748-03e9-4bfc-a839-d8da89222357
+- title: 'MishMash WP4 Webinar #01: Critical AI and Creative Practice'
+  lang: en
+  year: '2026'
+  type: OtherPresentation
+  type_label: Presentation
+  group_type: Lecture
+  contributors:
+  - name: Eryk Salvaggio
+    role: Creator
+  - name: Eirik Sørbø
+    role: RoleOther
+    slug: eirik-sorbo
+    url: /people/eirik-sorbo/
+  institutions:
+  - name: University of Agder
+    slug: university-of-agder
+    url: /institutions/university-of-agder/
+  citation:
+    authors:
+    - display: Salvaggio, Eryk
+      name: Eryk Salvaggio
+    title: 'MishMash WP4 Webinar #01: Critical AI and Creative Practice'
+    container: MishMash WP4 Webinar.
+    details: Online (Zoom).
+    abstract: The first webinar in the MishMash WP4 series. Eryk Salvaggio (University
+      of Cambridge) discussed what a critical relationship with AI can mean in creative
+      work, drawing on his own artistic practice, and closed with perspectives for
+      educators who want to bring this into their teaching. Organised and hosted by
+      Eirik Sørbø.
+    full_text_url: https://hdl.handle.net/11250/5609914
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a25c2454c8-14d40b83-540e-42c0-82c4-bb8ec2d0c3fe
+  nva_url: https://nva.sikt.no/registration/01a25c2454c8-14d40b83-540e-42c0-82c4-bb8ec2d0c3fe
 - title: Assessing across art and science
   lang: en
   year: '2026'
@@ -13268,6 +13473,51 @@ results:
     nva_url: https://nva.sikt.no/registration/019dcbf4d15b-642a468a-8e7f-4fb1-8e21-c0c8b5598702
   url: https://dornsife.usc.edu/cema/events/
   nva_url: https://nva.sikt.no/registration/019dcbf4d15b-642a468a-8e7f-4fb1-8e21-c0c8b5598702
+- title: KaraOK!
+  lang: nb
+  year: '2025'
+  type: MusicPerformance
+  type_label: Music performance
+  group_type: Music performance
+  contributors:
+  - name: Andreas Bergsland
+    role: Soloist
+    slug: andreas-bergsland
+    url: /people/andreas-bergsland/
+  - name: Andreas Bergsland
+    role: Composer
+    slug: andreas-bergsland
+    url: /people/andreas-bergsland/
+  institutions:
+  - name: Norwegian University of Science and Technology
+    slug: norwegian-university-of-science-and-technology
+    url: /institutions/norwegian-university-of-science-and-technology/
+  citation:
+    authors: []
+    title: KaraOK!
+    container: ''
+    details: ''
+    abstract: 'KaraOK! is an artistic research project that explores the artistic
+      potential of DAMP Intonation, a dataset collected and organised by CCRMA consisting
+      of over 4000 recordings of karaoke performances minus the accompaniment, gathered
+      from all over the world. The dataset is both a snapshot of songs that were popular
+      in the 2000s and a glimpse into the lives of the people who wanted to share
+      their singing, with various personalities, vocal abilities, sincerity, and vulnerability.
+
+
+      In the project, I want to preserve some of the emotional qualities of the performances
+      without being exploitative or ridiculing through creating digital instruments
+      that utilize the performances as sound material, primarily to create sound-based
+      music, where the combination of short sound clips from a large number of performances
+      makes the original songs only occasionally discernible. Several of the instruments
+      are also based on Rave models that I have trained on the dataset together with
+      UiT researcher Shayan Dadman, and these can also be played in real-time, either
+      from MIDI controllers or using motion sensors attached to the body.'
+    full_text_url: https://hdl.handle.net/11250/5609615
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a25a523e43-16c66bd7-9cbe-46a6-90f9-f4bb49ac6e67
+  url: https://andbe.folk.ntnu.no/2025/10/15/miu-conference/
+  nva_url: https://nva.sikt.no/registration/01a25a523e43-16c66bd7-9cbe-46a6-90f9-f4bb49ac6e67
 - title: Computer Music Concert
   lang: en
   year: '2025'

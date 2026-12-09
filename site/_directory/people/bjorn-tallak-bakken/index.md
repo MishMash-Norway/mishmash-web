@@ -48,12 +48,12 @@ selected_works:
   contributors:
   - name: Kjell Brataas
     role: Creator
-  - name: Kristian Fuglseth
-    role: Creator
   - name: Bjørn Tallak Bakken
     role: Creator
     slug: bjorn-tallak-bakken
     url: /people/bjorn-tallak-bakken/
+  - name: Kristian Fuglseth
+    role: Creator
 - title: Navigating Obstacles to Cross-Border Crisis Preparedness– Preliminary Findings
     from an Interview Study
   year: '2026'
