@@ -1,5 +1,5 @@
 ---
-title: "Generative Artificial Intelligence: Benefits and Dangers for the Creative Process and Product"
+title: "WP4 Webinar #04: Generative Artificial Intelligence: Benefits and Dangers for the Creative Process and Product"
 date: 2026-11-24 12:00:00 +01:00
 end_date: 2026-11-24 13:30:00 +01:00
 location: Zoom

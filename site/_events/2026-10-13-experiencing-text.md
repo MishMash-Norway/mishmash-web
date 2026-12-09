@@ -1,5 +1,5 @@
 ---
-title: "Experiencing text"
+title: "WP4 Webinar #03: Experiencing text"
 date: 2026-10-13 12:00:00 +02:00
 end_date: 2026-10-13 13:30:00 +02:00
 location: Zoom
