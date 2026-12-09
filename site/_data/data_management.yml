@@ -1,0 +1,283 @@
+# Where MishMash members find data management support at their institution.
+#
+# Read by /internal/data-management/. The kind of institution is not repeated
+# here: the page takes each institution's category from compute_access.yml
+# and maps it to a kind with `category_kind` below, so a new partner placed in
+# compute_access.yml gets guidance here without another edit.
+#
+# Rule for editing: add a link under `institutions` only after opening it and
+# checking that it is the institution's own page on the topic, and put the date
+# in `last_checked`. Leave an institution out rather than guess.
+# scripts/test_data_management.py checks the structure.
+
+last_checked: 2026-12-09
+
+# compute_access.yml category -> kind of guidance on this page.
+# Partners outside Norway (compute_access.yml `excluded`) get `outside-norway`.
+category_kind:
+  no-university-full: higher-education
+  no-university-no-cluster: higher-education
+  no-arts-education: higher-education
+  no-research-institute: research-institute
+  no-cultural-institution: other-partner
+  no-company: other-partner
+
+kinds:
+
+  higher-education:
+    label: Norwegian university, university college or academy
+    start_here: >-
+      Your institution has its own policy for research data, a research data
+      service (usually at the library) and a data protection officer. Read the
+      policy before you collect anything, and write the data management plan in
+      the tool your institution recommends.
+    personal_data: >-
+      Notify Sikt through the notification form before you collect personal
+      data, if your institution uses Sikt's data protection services. Your
+      research support office knows whether it does.
+    storage: >-
+      Use the storage your IT service approves for the classification of your
+      data. Sensitive personal data belongs in a secure environment; the links
+      below name your institution's.
+    archive: >-
+      Deposit open data and code in Zenodo, in the MishMash community. If your
+      institution requires deposit in its own DataverseNO collection, deposit
+      there and link the two records.
+    ask: Your library's research data service and your data protection officer.
+
+  research-institute:
+    label: Norwegian research institute
+    start_here: >-
+      Follow your institute's own routines for research data and information
+      security. When a MishMash project is run with a university partner,
+      agree in writing before data collection which institution is the data
+      controller and where the data are stored.
+    personal_data: >-
+      If your institute uses Sikt's data protection services, notify the
+      project there. Otherwise ask your data protection officer how the project
+      is assessed.
+    storage: >-
+      Use the storage your institute approves for the classification of the
+      data, or the partner's secure environment if the partner is the data
+      controller.
+    archive: >-
+      Deposit open data and code in Zenodo, in the MishMash community, unless a
+      contract with a client says otherwise.
+    ask: Your institute's research director or data protection officer.
+
+  other-partner:
+    label: Cultural institution, company or other partner
+    start_here: >-
+      In most MishMash projects the research partner that leads the project is
+      the data controller, and its rules apply. Agree in writing with that
+      partner what data you hand over or receive, under which terms, and who
+      may publish it.
+    personal_data: >-
+      The research partner notifies the project and handles consent. If you
+      record audiences, visitors or staff yourself, agree first with the
+      research partner how they are informed.
+    storage: >-
+      Keep research data in the research partner's approved storage rather
+      than on your own systems, unless the agreement says otherwise.
+    archive: >-
+      Material you hold the rights to can be deposited openly in Zenodo, in the
+      MishMash community, with a licence you choose.
+    ask: The research partner's project leader, then contact@mishmash.no.
+
+  outside-norway:
+    label: Partner outside Norway
+    start_here: >-
+      Your own institution's rules and your country's data protection
+      authority apply to data you collect. When you collect data together with
+      a Norwegian partner, agree in writing who is the data controller, and the
+      Norwegian partner's rules then apply to that data.
+    personal_data: >-
+      Follow your own institution's procedure. Sikt's notification form serves
+      the Norwegian institutions that have an agreement with Sikt.
+    storage: Use the storage your own institution approves for the data.
+    archive: >-
+      Zenodo works the same from anywhere. Deposit open data and code there,
+      in the MishMash community.
+    ask: Your own institution's research data service.
+
+# Institution pages checked by hand. Keys are directory slugs.
+institutions:
+
+  university-of-oslo:
+    services:
+      - name: Research data at UiO
+        note: Policy, guides for each phase of a project, and support.
+        url: https://www.uio.no/english/for-employees/work/research/research-data-management/
+      - name: Data management plan
+        note: UiO's guidance on writing one.
+        url: https://www.uio.no/english/for-employees/work/research/research-data-management/topics/data-management-plan.html
+      - name: Personal data in research
+        note: UiO's routines, including notification to Sikt.
+        url: https://www.uio.no/english/for-employees/work/privacy-dataprotection/personal-data-in-research.html
+      - name: Classification and storage guide
+        note: UiO's four classes (green, yellow, red, black) and where each may be stored.
+        url: https://www.uio.no/english/services/it/security/lsis/storage-guide.html
+      - name: TSD
+        note: Secure environment for sensitive data.
+        url: https://www.uio.no/english/services/it/research/sensitive-data/
+      - name: Nettskjema
+        note: UiO's form and questionnaire service for collecting data.
+        url: https://www.uio.no/english/services/it/adm-services/nettskjema/
+      - name: Archiving research data
+        note: The last phase of a project at UiO.
+        url: https://www.uio.no/english/for-employees/work/research/research-data-management/project/archiving.html
+      - name: UiO in DataverseNO
+        note: UiO's collection, curated by the University Library.
+        url: https://dataverse.no/dataverse/uio
+      - name: fourMs Lab handbook
+        note: >-
+          Data management as practised in one UiO lab, with templates for file
+          naming and metadata.
+        url: https://www.uio.no/ritmo/english/research/labs/fourms/Handbook/data-management/
+
+  norwegian-university-of-science-and-technology:
+    services:
+      - name: Research Data @NTNU
+        note: Support for planning, storing, publishing and archiving.
+        url: https://i.ntnu.no/en/researchdata
+      - name: DMP guidance
+        note: NTNU's guide to data management plans.
+        url: https://i.ntnu.no/wiki/-/wiki/English/DMP+guidance
+      - name: Data storage guide
+        note: Where each kind of data may be stored, including TSD.
+        url: https://i.ntnu.no/wiki/-/wiki/English/Data+storage+guide
+      - name: HUNT Cloud
+        note: Secure environment for sensitive data.
+        url: https://www.ntnu.edu/mh/huntcloud
+      - name: Research data repository
+        note: NTNU's guidance on archiving.
+        url: https://i.ntnu.no/wiki/-/wiki/English/Research+data+repository
+      - name: NTNU in DataverseNO
+        note: NTNU's collection.
+        url: https://dataverse.no/dataverse/ntnu
+
+  university-of-bergen:
+    services:
+      - name: Research data management and archiving
+        note: The University Library's support for plans, sharing and archiving.
+        url: https://www4.uib.no/en/university-library/research-and-publishing/research-data-management-and-archiving
+      - name: Personal data in research
+        note: UiB's general principles.
+        url: https://www.uib.no/en/research/research-ethics/general-principles-for-processing-personal-data-in-research
+      - name: SAFE
+        note: Secure environment for sensitive personal data (in Norwegian).
+        url: https://hjelpekort.app.uib.no/KI-0308.html
+      - name: UiB in DataverseNO
+        note: UiB's collection.
+        url: https://dataverse.no/dataverse/uib
+
+  arctic-university-of-norway:
+    services:
+      - name: Research data portal
+        note: UiT's entry page for research data.
+        url: https://en.uit.no/research/research-dataportal
+      - name: How to write a data management plan
+        note: Guidance from the University Library.
+        url: https://en.uit.no/tavla/artikkel/799996/how_to_write_a_data_management_plan
+      - name: UiT in DataverseNO
+        note: UiT's collection. UiT also runs DataverseNO for the country.
+        url: https://dataverse.no/dataverse/uit
+
+  oslo-metropolitan-university:
+    services:
+      - name: Data management plan
+        note: OsloMet's requirements and support.
+        url: https://ansatt.oslomet.no/en/data-management-plan
+      - name: Storing research data
+        note: Where each kind of data may be stored.
+        url: https://ansatt.oslomet.no/en/lagring-av-forskningsdata
+      - name: Archiving and publishing research data
+        note: OsloMet's guide.
+        url: https://ansatt.oslomet.no/en/arkivering
+      - name: OsloMet in DataverseNO
+        note: OsloMet's collection.
+        url: https://dataverse.no/dataverse/oslomet
+
+  university-of-agder:
+    services:
+      - name: UiA in DataverseNO
+        note: UiA's collection.
+        url: https://dataverse.no/dataverse/uia
+
+  university-of-stavanger:
+    services:
+      - name: Research data and data management plans
+        note: The University Library's page, with contacts.
+        url: https://www.uis.no/en/library/researchdata
+      - name: UiS in DataverseNO
+        note: UiS's collection.
+        url: https://dataverse.no/dataverse/uis
+
+  university-of-inland-norway:
+    services:
+      - name: INN in DataverseNO
+        note: INN's collection.
+        url: https://dataverse.no/dataverse/inn
+
+  nord-university:
+    services:
+      - name: Research data
+        note: Nord's policy and support.
+        url: https://www.nord.no/en/research/researchers/research-data
+      - name: Managing research data at the start of a project
+        note: Planning, including the data management plan.
+        url: https://www.nord.no/en/research/for-researchers/research-data/managing-research-data-at-the-start-of-a-project
+      - name: Nord in DataverseNO
+        note: Nord's collection.
+        url: https://dataverse.no/dataverse/nord
+
+  western-norway-university-of-applied-sciences:
+    services:
+      - name: Research data
+        note: The library's page on open data and archiving.
+        url: https://www.hvl.no/en/library/research-and-publish/publishing/research-data/
+      - name: Protection of personal data in research
+        note: HVL's guidance.
+        url: https://www.hvl.no/en/research/Protection-of-personal-data-in-research/
+      - name: Storage of active research data
+        note: HVL's guidelines for personal and health data.
+        url: https://www.hvl.no/en/about/documents/regulations-and-forms/guidelines-for-processing-personal-identifiable-and-health-data-in-research/storage-of-active-research-data/
+      - name: HVL in DataverseNO
+        note: HVL's collection.
+        url: https://dataverse.no/dataverse/hvl
+
+  ostfold-university-college:
+    services:
+      - name: HiØ in DataverseNO
+        note: HiØ's collection.
+        url: https://dataverse.no/dataverse/hiof
+
+  kristiania-university-college:
+    services:
+      - name: Research data
+        note: The library's guide, phase by phase.
+        url: https://www.kristiania.no/en/about-kristiania/library/Research-support-library/research-data/
+      - name: Planning
+        note: The data management plan and Kristiania's guidelines.
+        url: https://www.kristiania.no/en/about-kristiania/library/Research-support-library/research-data/1.-planning
+      - name: Privacy and data protection
+        note: Kristiania's procedure, with Sikt as adviser.
+        url: https://www.kristiania.no/en/research/researchsupport/privacy-and-data-protection/
+      - name: Research infrastructure and data storage
+        note: Where data may be stored.
+        url: https://www.kristiania.no/en/research/researchsupport/research-infrastructure-and-data-storage/
+      - name: Archiving and sharing
+        note: Open data and repositories.
+        url: https://www.kristiania.no/en/about-kristiania/library/Research-support-library/research-data/5.-archiving-and-sharing
+
+  nla-university-college:
+    services:
+      - name: Storage of personal data
+        note: NLA's rules for storing personal data in research, including TSD.
+        url: https://www.nla.no/en/for-students/it-services-and-tools/privacy-and-information-security/privacy-in-research/storage-of-personal-data
+
+  bi-norwegian-business-school:
+    services:
+      - name: Research data management
+        note: Support from BI's research administration office, including personal data.
+        url: https://www.bi.no/en/research/research-administration-office/research-data-management/

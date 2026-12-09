@@ -1,0 +1,226 @@
+---
+layout: default
+title: Data management
+description: "How MishMash members plan, store, share and archive research data, and where to find support at each partner institution."
+custom_css: /assets/css/compute.css
+---
+
+{% assign dm = site.data.data_management %}
+{% assign access = site.data.compute_access %}
+{% assign institutions = site.directory | where: "type", "institution" | sort: "name" %}
+
+<h1>Data management</h1>
+
+<p>This page shows how MishMash members handle research data, from the plan to the archive. MishMash is a consortium, so the rules that apply are those of the institution where you work: each partner has its own research data policy, storage services and support. The page sets out what the centre asks of everyone, links to the national services, and lets you look up your institution's own pages.</p>
+
+<!-- [ARJ: Recommendation: keep contact@mishmash.no as the address on this page, so questions reach the administration also when the data adviser is away; add a direct address if you prefer.] -->
+
+<h2>What MishMash asks of everyone</h2>
+
+<ul>
+  <li>Write a data management plan before you collect data, and keep it up to date as the project changes.</li>
+  <li>Follow the <a href="https://www.gofair.foundation/fair-principles">FAIR principles</a>: data that are findable, accessible, interoperable and reusable. Data can be FAIR without being open.</li>
+  <li>Share data as openly as possible and as closed as necessary. Personal data, other people's copyright and agreements with partners are the usual reasons for keeping data closed.</li>
+  <li>Deposit open data and code in <a href="https://zenodo.org/">Zenodo</a> and add them to the <a href="https://zenodo.org/communities/mishmash/">MishMash community</a>. Use <a href="https://dataverse.no/">DataverseNO</a> where your institution requires it. We do not recommend <a href="https://osf.io/">OSF</a> for new deposits.</li>
+  <li>License data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and code under an open source licence from the <a href="https://opensource.org/licenses">Open Source Initiative's list</a>. <a href="https://choosealicense.com/">Choose a License</a> explains the differences.</li>
+  <li>Register each deposited dataset in NVA as a result, as described on the <a href="/internal/nva/">NVA page</a>.</li>
+</ul>
+
+<h2>The data lifecycle</h2>
+
+<h3>Plan</h3>
+
+<p>A data management plan describes what data the project collects or reuses, how they are documented, where they are stored during the project, how legal and ethical questions are handled, what is archived and shared at the end, and who is responsible. It is a working document, not a form to file and forget.</p>
+
+<p>The Research Council of Norway requires a plan for every project it funds that manages data, MishMash included: a first version when the grant application is revised, and an updated version with the final report. See the <a href="https://www.forskningsradet.no/en/research-policy-strategy/open-science/research-data/">Research Council's page on sharing research data</a>. Norwegian university libraries maintain a joint guide at <a href="https://plan.research-data.no/pages/">plan.research-data.no</a>, and <a href="https://norway.fair-wizard.com/">FAIR Wizard Norway</a> is one tool for writing the plan; your institution's pages below say which tool it recommends.</p>
+
+<h3>Collect</h3>
+
+<p>Decide before collection what you record, in which formats, and how you inform participants (see consent below). Collect no more personal data than the research question needs.</p>
+
+<h3>Organise and document</h3>
+
+<p>Agree on a folder structure and a file naming scheme at the start, and write them down in the plan. Names that begin with an ISO date (YYYY-MM-DD) sort correctly, and names should carry no personal information. Keep a README in each dataset that says who made it, what it contains, when, where, how and why; a simple standard such as <a href="https://www.dublincore.org/specifications/dublin-core/dcmi-terms/">Dublin Core</a> is enough for most projects. The <a href="https://www.uio.no/ritmo/english/research/labs/fourms/Handbook/data-management/file-naming-and-folder-structure/index.html">fourMs Lab's file naming guide</a> is a worked example.</p>
+
+<h3>Store</h3>
+
+<p>Storage is decided by how the data are classified, and each institution has its own scheme. UiO, for example, uses four classes (green, yellow, red and black), each with approved places of storage; other institutions use other names and limits. Use your own institution's scheme, linked below, and classify the data before you store them. When in doubt, choose the stricter class.</p>
+
+<p>For large datasets, the national <a href="https://www.sigma2.no/service/nird-data-peak">NIRD storage at Sigma2</a> is an option; the <a href="/internal/compute/">computing page</a> describes MishMash's own projects at Sigma2 and how to join them.</p>
+
+<h3>Archive and share</h3>
+
+<p>Storage during the project is not archiving. At the end of the project, or when a paper is published, deposit the data that support the results, with documentation, a licence and a persistent identifier. Plan for this from the start: it takes time, and consent forms must say what will be archived.</p>
+
+<p>Zenodo is the default for MishMash. It gives a DOI, accepts data and code, and the MishMash community collects the centre's deposits in one place. Several partners have their own collection in DataverseNO, where the institution's library checks each dataset before publication; use it where your institution requires it, and link the two records if you deposit in both. Data that cannot be open can still be FAIR: describe them openly and give access on request.</p>
+
+<h2>Personal data and consent</h2>
+
+<p>Most MishMash research involves people: performers, audiences, students, participants in studies. Photographs and video recordings of people are personal data, and so, in many cases, are audio recordings and motion and physiological data.</p>
+
+<p>Norwegian institutions that use Sikt's data protection services ask researchers to notify projects that process personal data to Sikt, which assesses the processing against data protection law and advises the institution. Use the <a href="https://meldeskjema.sikt.no/">Sikt notification form</a> well before data collection, since the assessment can take more than a month.</p>
+
+<p>Participants must always be informed about the data capture: what is recorded, why, by whom, and what happens to the data. Consent is one legal basis, not the only one. In research in the public interest, such as recording a concert audience, it can be acceptable that people who have been informed beforehand and do not object take part (sometimes called silent consent). Sikt's assessment advises on which basis fits your project.</p>
+
+<p>If you keep participants' contact information, you can ask for further consent later, for example before publishing a recording. Media releases in small-scale humanities research are often handled this way. Say in the information to participants that you may contact them again.</p>
+
+<p>Ethical questions beyond data protection go to the national research ethics committees. Most MishMash research follows the <a href="https://www.forskningsetikk.no/en/guidelines/social-sciences-and-humanities/guidelines-for-research-ethics-in-the-social-sciences-and-the-humanities/">NESH guidelines for research ethics in the social sciences and the humanities</a>; see also NESH's <a href="https://www.forskningsetikk.no/en/guidelines/social-sciences-and-humanities/a-guide-to-internet-research-ethics/">guide to internet research ethics</a>. For artistic research, Universities Norway has published a <a href="https://www.uhr.no/_f/p1/i3312c6b1-e5e4-4196-aa80-fa554db0a512/etikk-i-kunstnerisk-utviklingsarbeid-en-veileder.pdf">guide to ethics in artistic research</a> (in Norwegian).</p>
+
+<h2>Data in AI and creativity research</h2>
+
+<p>Training data. Note the source and the licence of every dataset or recording used for training or fine-tuning. Whether you may use copyright-protected material in research and whether you may share it are separate questions; ask your institution's legal adviser, and do not deposit material you do not hold the rights to. Deposit a list of the sources with their licences instead.</p>
+
+<p>Models and outputs. Trained weights and generated outputs are research data. Describe them in the plan, give them a licence, and deposit those that support a publication. Weights trained on personal data may reveal that data, so classify them as you classify the training data.</p>
+
+<p>Prompts and versions. For every generated output that enters an analysis, a performance or a publication, record the model name, its version or commit, the settings, the prompt or other conditioning input, and the date. A hosted model can change without notice, so keep the outputs themselves as well.</p>
+
+<h2>National services and guidelines</h2>
+
+<dl class="ca-services">
+  <dt><a href="https://meldeskjema.sikt.no/">Sikt notification form</a></dt>
+  <dd>Notification of research projects that process personal data, for institutions that use Sikt's data protection services.</dd>
+  <dt><a href="https://www.forskningsradet.no/en/research-policy-strategy/open-science/research-data/">Research Council of Norway: sharing research data</a></dt>
+  <dd>The Research Council's policy for open research data and its requirements for data management plans.</dd>
+  <dt><a href="https://www.regjeringen.no/en/documents/national-strategy-on-access-to-and-sharing-of-research-data/id2582412/">National strategy on access to and sharing of research data</a></dt>
+  <dd>The government's principles for open research data, which the institutional policies follow.</dd>
+  <dt><a href="https://www.forskningsetikk.no/en/guidelines/social-sciences-and-humanities/guidelines-for-research-ethics-in-the-social-sciences-and-the-humanities/">NESH guidelines</a></dt>
+  <dd>Research ethics in the social sciences and the humanities.</dd>
+  <dt><a href="https://plan.research-data.no/pages/">plan.research-data.no</a></dt>
+  <dd>Guide to data management plans from the Norwegian university libraries.</dd>
+  <dt><a href="https://dataverse.no/">DataverseNO</a></dt>
+  <dd>National repository for open research data, with a collection for each partner institution.</dd>
+  <dt><a href="https://www.sigma2.no/service/nird-data-peak">NIRD at Sigma2</a></dt>
+  <dd>National storage for large research data. Access is described on the <a href="/internal/compute/">computing page</a>.</dd>
+  <dt><a href="https://zenodo.org/communities/mishmash/">MishMash on Zenodo</a></dt>
+  <dd>The centre's community for open data, code and other outputs.</dd>
+</dl>
+
+<h2>What your institution offers</h2>
+
+<p class="mm-help">Checked {{ dm.last_checked }}. If something is wrong or out of date, write to <a href="mailto:contact@mishmash.no">contact@mishmash.no</a>.</p>
+
+<div class="mm-field">
+  <label class="mm-label" for="ca-institution">Your institution</label>
+  <select class="mm-text-input ca-select" id="ca-institution">
+    <option value="">Choose an institution…</option>
+    {% for inst in institutions %}
+      {% assign kind = nil %}
+      {% assign entry = access.institutions[inst.slug] %}
+      {% if entry %}{% assign kind = dm.category_kind[entry.category] %}{% endif %}
+      {% if access.excluded[inst.slug] %}{% assign kind = "outside-norway" %}{% endif %}
+      {% if kind %}
+        <option value="{{ inst.slug }}" data-category="{{ kind }}">{{ inst.name }}{% if inst.short_name %} ({{ inst.short_name }}){% endif %}</option>
+      {% endif %}
+    {% endfor %}
+  </select>
+  <p class="mm-help">Not listed? Write to <a href="mailto:contact@mishmash.no">contact@mishmash.no</a> and we add your institution.</p>
+</div>
+
+<p class="ca-empty" id="ca-empty">Nothing selected yet.</p>
+
+<div class="ca-result" id="ca-result" hidden>
+
+  <h2 class="ca-heading" id="ca-heading"></h2>
+  <p class="ca-kind" id="ca-kind"></p>
+
+  {% for inst in institutions %}
+    {% assign entry = dm.institutions[inst.slug] %}
+    {% if entry.services %}
+      <section class="ca-local" id="ca-local-{{ inst.slug }}" data-local="{{ inst.slug }}" hidden>
+        <h3>At {{ inst.short_name | default: inst.name }}</h3>
+        <dl class="ca-services">
+          {% for service in entry.services %}
+            <dt><a href="{{ service.url }}">{{ service.name }}</a></dt>
+            <dd>{{ service.note }}</dd>
+          {% endfor %}
+        </dl>
+      </section>
+    {% endif %}
+  {% endfor %}
+
+  <p class="ca-nolocal" id="ca-nolocal" hidden>We have not found this institution's own pages on research data, so the guidance below is for institutions of this kind. If you know where they are, tell us.</p>
+
+  {% for pair in dm.kinds %}
+    {% assign key = pair[0] %}
+    {% assign kind = pair[1] %}
+    <section class="ca-panel" id="ca-panel-{{ key }}" data-category="{{ key }}" data-label="{{ kind.label }}" hidden>
+
+      <p class="ca-start"><strong>Start here.</strong> {{ kind.start_here }}</p>
+
+      <dl class="ca-rows">
+        <dt>Personal data</dt>
+        <dd>{{ kind.personal_data }}</dd>
+
+        <dt>Storage</dt>
+        <dd>{{ kind.storage }}</dd>
+
+        <dt>Archiving and sharing</dt>
+        <dd>{{ kind.archive }}</dd>
+
+        <dt>Who to ask</dt>
+        <dd>{{ kind.ask }}</dd>
+      </dl>
+
+    </section>
+  {% endfor %}
+
+</div>
+
+<h2>Who to ask</h2>
+
+<p>Start with the research data service at your own institution, usually at the library, and its data protection officer; the lookup above links to them where we have found the pages. For questions about data in MishMash projects, write to <a href="mailto:contact@mishmash.no">contact@mishmash.no</a>. The centre's data adviser is <a href="/people/kayla-burnim/">Kayla Burnim</a> (University of Oslo), from January 2027.</p>
+
+<script>
+(function () {
+  'use strict';
+
+  var select = document.getElementById('ca-institution');
+  var result = document.getElementById('ca-result');
+  var empty = document.getElementById('ca-empty');
+  var heading = document.getElementById('ca-heading');
+  var kind = document.getElementById('ca-kind');
+  var nolocal = document.getElementById('ca-nolocal');
+  if (!select || !result) return;
+
+  var panels = document.querySelectorAll('.ca-panel');
+  var locals = document.querySelectorAll('.ca-local');
+
+  function show(slug, updateHistory) {
+    var option = slug ? select.querySelector('option[value="' + slug + '"]') : null;
+
+    if (!option) {
+      result.hidden = true;
+      empty.hidden = false;
+      return;
+    }
+
+    var category = option.dataset.category;
+    heading.textContent = option.textContent;
+
+    var panel = document.getElementById('ca-panel-' + category);
+    panels.forEach(function (p) { p.hidden = p !== panel; });
+    kind.textContent = panel ? panel.dataset.label || '' : '';
+
+    var local = document.getElementById('ca-local-' + slug);
+    locals.forEach(function (l) { l.hidden = l !== local; });
+    nolocal.hidden = !!local;
+
+    empty.hidden = true;
+    result.hidden = false;
+
+    if (updateHistory) {
+      history.replaceState(null, '', '?institution=' + encodeURIComponent(slug));
+    }
+  }
+
+  select.addEventListener('change', function () {
+    show(select.value, true);
+  });
+
+  var fromUrl = new URLSearchParams(window.location.search).get('institution');
+  if (fromUrl) {
+    select.value = fromUrl;
+    show(select.value, false);
+  }
+})();
+</script>

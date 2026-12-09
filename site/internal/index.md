@@ -17,6 +17,7 @@ This page collects internal MishMash resources.
 - [QR code generator](/internal/qr-code/)
 - [MeshUp run-of-show](/internal/meshups/)
 - [Where to get computing power](/internal/compute/): look up your institution
+- [Data management](/internal/data-management/): plans, consent, storage, archiving and support at your institution
 - [Funding opportunities](/internal/funding/)
 - [Paper acknowledgments](/internal/acknowledgment/)
 - [Registering results in NVA](/internal/nva/): how to tag a result with the MishMash project
