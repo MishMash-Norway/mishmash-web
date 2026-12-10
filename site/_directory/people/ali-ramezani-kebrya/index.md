@@ -11,7 +11,7 @@ institutions:
 projects:
 - agency-and-control-in-musical-ensemble
 other_projects:
-- title: Norwegian Centre for Knowledge-driven Machine Learning
+- title: Norwegian Centre for Knowledge-driven Machine Learning Integreat
   url: https://nva.sikt.no/projects/2637937
   nva_id: '2637937'
 roles:

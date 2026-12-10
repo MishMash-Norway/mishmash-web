@@ -26,7 +26,6 @@ urls:
   instagram: https://www.instagram.com/henningbirkeland
 aliases: []
 tags:
-- Astrophysics
 - 3D Modelling
 - Animation
 - Visual Effects
@@ -35,7 +34,6 @@ tags:
 - Visualization
 - Design
 search_keywords:
-- Astrophysics
 - 3D Modelling
 - Animation
 - Visual Effects

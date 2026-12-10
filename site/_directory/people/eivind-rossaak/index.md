@@ -56,6 +56,17 @@ search_keywords:
 - Digital Media
 - New Media
 selected_works:
+- title: 'Becoming-Infrastructural: When Art and Archives Engage the Conditions of
+    Collective Life'
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.59547/26911566.7.2.02
+  contributors:
+  - name: Eivind Røssaak
+    role: Creator
+    slug: eivind-rossaak
+    url: /people/eivind-rossaak/
 - title: AI as Environment poster at MishMash
   year: '2026'
   source: Conference poster
@@ -173,16 +184,6 @@ selected_works:
   source: Journal article
   group_type: Journal article
   url: https://doi.org/10.18261/agora.41.4.5
-  contributors:
-  - name: Eivind Røssaak
-    role: Creator
-    slug: eivind-rossaak
-    url: /people/eivind-rossaak/
-- title: Memory in the digital age
-  year: '2023'
-  source: Book review
-  group_type: Book review
-  url: https://doi.org/10.21956/openreseurope.17518.r34274
   contributors:
   - name: Eivind Røssaak
     role: Creator

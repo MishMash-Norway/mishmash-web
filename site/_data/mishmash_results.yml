@@ -1,4 +1,4 @@
-synced_at: '2026-12-09T19:07:55Z'
+synced_at: '2026-12-10T20:49:10Z'
 project:
   nva_id: '2744839'
   nva_url: https://nva.sikt.no/projects/2744839
@@ -6730,6 +6730,41 @@ results:
     nva_url: https://nva.sikt.no/registration/019b219ea17f-4491402b-6ffd-4439-84dd-e9b86296138b
   url: https://intellectdiscover.com/content/journals/10.1386/jmpr_00005_1
   nva_url: https://nva.sikt.no/registration/019b219ea17f-4491402b-6ffd-4439-84dd-e9b86296138b
+- title: MishMash og kulturskolen
+  lang: nb
+  year: '2026'
+  type: Lecture
+  type_label: Lecture
+  group_type: Lecture
+  contributors:
+  - name: Eirik Sørbø
+    role: Creator
+    slug: eirik-sorbo
+    url: /people/eirik-sorbo/
+  institutions:
+  - name: University of Agder
+    slug: university-of-agder
+    url: /institutions/university-of-agder/
+  citation:
+    authors:
+    - display: Sørbø, Eirik
+      name: Eirik Sørbø
+      slug: eirik-sorbo
+      url: /people/eirik-sorbo/
+    title: MishMash og kulturskolen
+    container: Møte med Kulturskolerådet om KI.
+    details: Digitalt.
+    abstract: 'Presentasjon av og diskusjon rundt MishMash, nasjonalt senter for KI
+      og kreativitet, og arbeidspakke 4 (kreativ bruk av KI i utdanning) for Kulturskolerådet.
+      Foredraget viser hva WP4 skal levere (kunnskapsgrunnlag, nye praksiser, åpne
+      læringsressurser og policyanbefalinger), de fem såkornprosjektene som er i gang,
+      og det WP4 hører fra utdanningsfeltet. Til slutt forklares hvorfor kulturskolen
+      er særlig relevant for MishMash: som et rom for utprøving, et sted der unge
+      skaper, og et miljø der mange lærere er både kunstnere og pedagoger.'
+    full_text_url: https://hdl.handle.net/11250/5609925
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a25ca0ac6e-d9367858-d9dd-47cf-8205-7cb57a3e7ada
+  nva_url: https://nva.sikt.no/registration/01a25ca0ac6e-d9367858-d9dd-47cf-8205-7cb57a3e7ada
 - title: 'MishMash WP4 Webinar #04: Generative Artificial Intelligence: Benefits and
     Dangers for the Creative Process and Product'
   lang: en
@@ -6775,17 +6810,10 @@ results:
     role: RoleOther
     slug: ida-jahr
     url: /people/ida-jahr/
-  - name: Eirik Sørbø
-    role: RoleOther
-    slug: eirik-sorbo
-    url: /people/eirik-sorbo/
   institutions:
   - name: Østfold University College
     slug: ostfold-university-college
     url: /institutions/ostfold-university-college/
-  - name: University of Agder
-    slug: university-of-agder
-    url: /institutions/university-of-agder/
   - name: University of Inland Norway
     slug: university-of-inland-norway
     url: /institutions/university-of-inland-norway/
@@ -6817,14 +6845,7 @@ results:
   contributors:
   - name: Eryk Salvaggio
     role: Creator
-  - name: Eirik Sørbø
-    role: RoleOther
-    slug: eirik-sorbo
-    url: /people/eirik-sorbo/
-  institutions:
-  - name: University of Agder
-    slug: university-of-agder
-    url: /institutions/university-of-agder/
+  institutions: []
   citation:
     authors:
     - display: Salvaggio, Eryk
@@ -6937,7 +6958,7 @@ results:
     nva_url: https://nva.sikt.no/registration/01a24d03fe0e-d991d486-9072-4348-9be0-9b908e9b0541
   url: https://www.globe.uio.no/aktuelt/arrangementer/2026/livene-og-tidene-lansering-av-lifetimes-boka.html
   nva_url: https://nva.sikt.no/registration/01a24d03fe0e-d991d486-9072-4348-9be0-9b908e9b0541
-- title: Generative AI
+- title: Foredrag Haptic Hacking Lab
   lang: en
   year: '2026'
   type: OtherPresentation
@@ -6952,8 +6973,8 @@ results:
     url: /institutions/kristiania-university-college/
   citation:
     authors: []
-    title: Generative AI
-    container: KI Workshop.
+    title: Foredrag Haptic Hacking Lab
+    container: Haptic Hacking Lab.
     details: KHIO - Oslo National Academy of Arts.
     abstract: Talk and presentation for students and faculty at KHiO on generative
       AI in film and media production.
@@ -10055,6 +10076,46 @@ results:
     full_text_kind: archive
     nva_url: https://nva.sikt.no/registration/019eda892a16-08df6975-9b84-45f0-88f8-e7d69a0e0569
   nva_url: https://nva.sikt.no/registration/019eda892a16-08df6975-9b84-45f0-88f8-e7d69a0e0569
+- title: 'MishMash WP4 Webinar #02 - Young people''s practices with Generative AI:
+    Emerging relationships of (dis)trust'
+  lang: en
+  year: '2026'
+  type: Lecture
+  type_label: Lecture
+  group_type: Lecture
+  contributors:
+  - name: Fride Haram Klykken
+    role: Creator
+  institutions:
+  - name: University of Bergen
+    slug: university-of-bergen
+    url: /institutions/university-of-bergen/
+  citation:
+    authors:
+    - display: Klykken, Fride Haram
+      name: Fride Haram Klykken
+    title: 'MishMash WP4 Webinar #02 - Young people''s practices with Generative AI:
+      Emerging relationships of (dis)trust'
+    container: 'MishMash WP4 Webinar #02.'
+    details: Online.
+    abstract: GenAI has become widely accessible and embedded in many young people’s
+      everyday (educational) practices, requiring them to navigate uncertainties of
+      how to engage responsibly with rapidly evolving technologies. Understanding
+      young people’s experiences is key, and this presentation draws on existing research
+      to discuss how they engage with and make sense of GenAI in education. The talk
+      will also incorporate empirical examples from an ongoing study on how upper
+      secondary students articulate emerging (and sometimes contradictory) relationships
+      of (dis)trust involving, for instance, tools, teachers, tech companies, and
+      selves. Following a relational and situational approach to trust and technology
+      (Pink & Quilty, 2025), allows discussions of how relationships of trust can
+      be understood as continually attuned and adjusted in everyday practices, and
+      the presentation invites reflections on educational responsibilities in supporting
+      students as active and critical stakeholders in uncertain, AI-entangled futures.
+    full_text_url: https://hdl.handle.net/11250/5529472
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/019ed576021f-f7ae26d0-f125-440e-b4b3-2f81c742aaec
+  url: https://mishmash.no/events/wp4-webinar-klykken/
+  nva_url: https://nva.sikt.no/registration/019ed576021f-f7ae26d0-f125-440e-b4b3-2f81c742aaec
 - title: Creativity and biology research
   lang: und
   year: '2026'
