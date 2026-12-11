@@ -16,10 +16,12 @@ people:
 - audun-kvitland-rostad
 - ayodele-arigbabu
 - david-rych
+- eivind-arnstein-johansen
 - govert-valkenburg
 - hilda-deborah
 - jacqueline-rowley
 - katherine-butcher
+- kristian-byskov-rasmussen
 - njal-olnes
 - oyvind-brandtsegg
 - xiangming-zhang

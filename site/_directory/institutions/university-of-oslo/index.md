@@ -25,6 +25,7 @@ people:
 - cagri-erdem
 - carsten-griwodz
 - changkyu-choi
+- cristina-jorda-i-custal
 - diego-marin-bucio
 - eirik-slinning-karlsen
 - eskil-muan-saether
