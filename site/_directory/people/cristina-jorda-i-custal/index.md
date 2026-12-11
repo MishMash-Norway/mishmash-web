@@ -52,7 +52,7 @@ selected_works:
     slug: stefano-fasciani
     url: /people/stefano-fasciani/
 source_mentions: []
-summary: null
+summary: Her research is supervised by Associate Professor Tejaswinee Kelkar.
 published: true
 permalink: /people/cristina-jorda-i-custal/
 wps:
@@ -64,4 +64,4 @@ consent:
 wikidata_writeback: null
 ---
 
-Bio.
+Her research is supervised by Associate Professor [Tejaswinee Kelkar](/people/tejaswinee-kelkar/).

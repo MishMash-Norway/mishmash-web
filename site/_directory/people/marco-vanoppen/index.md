@@ -11,7 +11,7 @@ projects: []
 roles:
 - Member
 urls:
-  personal_website: https://www.xing.com/profile/Marco_Vanoppen015750
+  personal_website: https://marcovanoppen.be
   institutional_website: ''
   github: ''
   linkedin: https://linkedin.com/in/marcovanoppen
