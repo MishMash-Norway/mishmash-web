@@ -420,6 +420,13 @@ Many MishMash activities are open, including the conferences and the weekly Mesh
 
 </details>
 
+<details class="faq-item" id="can-i-exhibit-artwork" markdown="1">
+<summary><span class="faq-summary-text">Can I exhibit my work at MishMash or one of its events?</span><span class="faq-expand-icon" aria-hidden="true">▸</span></summary>
+
+MishMash is a research centre, not a general exhibition venue. It presents artistic or scientific material as part of its ongoing research projects, rather than through an open programme for exhibiting external work. You are welcome to attend public events; see the [events page](/events/) for what is coming up.
+
+</details>
+
 <details class="faq-item" id="how-often-are-there-conferences" markdown="1">
 <summary><span class="faq-summary-text">How often does MishMash organise conferences?</span><span class="faq-expand-icon" aria-hidden="true">▸</span></summary>
 

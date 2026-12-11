@@ -425,6 +425,13 @@ Mange av aktivitetene er åpne, blant annet konferansene og de ukentlige MeshUpe
 
 </details>
 
+<details class="faq-item" id="can-i-exhibit-artwork" markdown="1">
+<summary><span class="faq-summary-text">Kan jeg stille ut arbeidene mine hos MishMash eller på et av arrangementene?</span><span class="faq-expand-icon" aria-hidden="true">▸</span></summary>
+
+MishMash er et forskningssenter, ikke en generell utstillingsarena. Kunstnerisk eller vitenskapelig materiale presenteres som del av pågående forskningsprosjekter, ikke gjennom et åpent program for utstilling av eksterne arbeider. Du er velkommen til å delta på åpne arrangementer. Se [arrangementssiden](/events/) for kommende aktiviteter.
+
+</details>
+
 <details class="faq-item" id="how-often-are-there-conferences" markdown="1">
 <summary><span class="faq-summary-text">Hvor ofte arrangerer MishMash konferanser?</span><span class="faq-expand-icon" aria-hidden="true">▸</span></summary>
 
