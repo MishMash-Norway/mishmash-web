@@ -1,33 +1,27 @@
 ---
-published: true
 type: person
 slug: mattias-lundqvist
-permalink: /people/mattias-lundqvist/
 name: Mattias Lundqvist
 title: Mattias Lundqvist
-position: Development Coordinator
-department: null
+position: University college lecturer
+department: Barratt Due Institute of Music
 institution: barratt-due-institute-of-music
 institutions:
 - barratt-due-institute-of-music
-affiliation_units: []
-nva_affiliations: []
 projects: []
-wps:
-- WP4
 roles:
 - Member
 urls:
   personal_website: ''
   institutional_website: https://barrattdue.no/
-  github: null
-  linkedin: null
-  orcid: null
-  nva: null
-  wikidata: null
-  youtube: null
-  mastodon: null
-  instagram: null
+  github: ''
+  linkedin: ''
+  orcid: ''
+  nva: https://nva.sikt.no/research-profile/1901619
+  youtube: ''
+  mastodon: ''
+  instagram: ''
+  wikidata: ''
 aliases: []
 tags:
 - Digital Transformation
@@ -46,6 +40,10 @@ search_keywords:
 selected_works: []
 source_mentions: []
 summary: null
+published: true
+permalink: /people/mattias-lundqvist/
+wps:
+- WP4
 ---
 
 Bio.

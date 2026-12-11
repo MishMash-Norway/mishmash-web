@@ -25,12 +25,12 @@ urls:
   wikidata: ''
 aliases: []
 tags:
-- Computer science
-- Machine learning
+- Computer Science
+- Machine Learning
 - Music Technology
 search_keywords:
-- Computer science
-- Machine learning
+- Computer Science
+- Machine Learning
 - Music Technology
 selected_works:
 - title: 'Curve2Melody: Sketch-Guided Melody Generation'

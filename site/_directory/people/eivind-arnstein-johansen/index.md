@@ -25,19 +25,19 @@ urls:
   bluesky: https://bsky.app/profile/Arnstein.bsky.social
 aliases: []
 tags:
-- interaksjonsdesign
-- farge
-- ki
-- ai
-- claude
-- vibbekoding
+- Interaksjonsdesign
+- Farge
+- Ki
+- Ai
+- Claude
+- Vibbekoding
 search_keywords:
-- interaksjonsdesign
-- farge
-- ki
-- ai
-- claude
-- vibbekoding
+- Interaksjonsdesign
+- Farge
+- Ki
+- Ai
+- Claude
+- Vibbekoding
 selected_works: []
 source_mentions: []
 summary: null

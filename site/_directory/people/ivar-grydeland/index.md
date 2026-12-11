@@ -55,6 +55,15 @@ selected_works:
     role: Creator
     slug: ivar-grydeland
     url: /people/ivar-grydeland/
+- title: Ivar Grydeland solo concert
+  year: '2025'
+  source: Music performance
+  group_type: Music performance
+  contributors:
+  - name: Ivar Grydeland
+    role: Soloist
+    slug: ivar-grydeland
+    url: /people/ivar-grydeland/
 - title: Dans les arbres, Siena 2025
   year: '2025'
   source: Music performance
@@ -181,15 +190,6 @@ selected_works:
   contributors:
   - name: Ivar Grydeland
     role: Creator
-    slug: ivar-grydeland
-    url: /people/ivar-grydeland/
-- title: Stop Freeze Wait Eat
-  year: '2015'
-  source: Music performance
-  group_type: Music performance
-  contributors:
-  - name: Ivar Grydeland
-    role: Composer
     slug: ivar-grydeland
     url: /people/ivar-grydeland/
 source_mentions:

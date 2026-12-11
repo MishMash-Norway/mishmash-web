@@ -25,7 +25,7 @@ roles:
 - Member
 urls:
   personal_website: http://tejaswinee.com
-  institutional_website: https://www.hf.uio.no/imv/personer/vit/fast/tejaswik/
+  institutional_website: https://tejaswinee.com/
   github: https://github.com/shockmonger
   linkedin: https://www.linkedin.com/in/tejaswineekelkar/
   orcid: https://orcid.org/0000-0002-2324-6850
@@ -47,6 +47,8 @@ selected_works:
   contributors:
   - name: Cristina Jorda i Custal
     role: Creator
+    slug: cristina-jorda-i-custal
+    url: /people/cristina-jorda-i-custal/
   - name: Tejaswinee Kelkar
     role: Creator
     slug: tejaswinee-kelkar

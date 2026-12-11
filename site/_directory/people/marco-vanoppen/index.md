@@ -11,7 +11,7 @@ projects: []
 roles:
 - Member
 urls:
-  personal_website: https://marcovanoppen.be
+  personal_website: https://www.xing.com/profile/Marco_Vanoppen015750
   institutional_website: ''
   github: ''
   linkedin: https://linkedin.com/in/marcovanoppen
@@ -20,21 +20,21 @@ urls:
   youtube: ''
   mastodon: https://mastodon.social/@marcovanoppen
   instagram: ''
-  wikidata: ''
+  wikidata: https://www.wikidata.org/wiki/Q115326400
   bluesky: https://bsky.app/profile/marcovanoppen.be
 aliases: []
 tags:
-- Marco Vanoppen is a Belgium-based musician
-- sound artist
-- author
-- free improvisation
-- and critical writing
+- Marco Vanoppen Is a Belgium-Based Musician
+- Sound Artist
+- Author
+- Free Improvisation
+- And Critical Writing
 search_keywords:
-- Marco Vanoppen is a Belgium-based musician
-- sound artist
-- author
-- free improvisation
-- and critical writing
+- Marco Vanoppen Is a Belgium-Based Musician
+- Sound Artist
+- Author
+- Free Improvisation
+- And Critical Writing
 selected_works:
 - title: 'Brötzmann''s Untamed Graphics: The urgent, untamed graphic design of a free
     jazz icon.'

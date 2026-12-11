@@ -10,6 +10,11 @@ institutions:
 - nla-university-college
 projects:
 - re-fragmenting-schoyen
+other_projects:
+- title: PERSIAS - Perception and Reception of Persia among Jews in Antiquity, from
+    Achaemenid to Sassanian times
+  url: https://nva.sikt.no/projects/2726959
+  nva_id: '2726959'
 roles:
 - Member
 urls:

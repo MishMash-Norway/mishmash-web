@@ -1,4 +1,4 @@
-synced_at: '2026-12-10T20:49:10Z'
+synced_at: '2026-12-11T22:04:12Z'
 project:
   nva_id: '2744839'
   nva_url: https://nva.sikt.no/projects/2744839
@@ -42,6 +42,8 @@ results:
   contributors:
   - name: Cristina Jorda i Custal
     role: Creator
+    slug: cristina-jorda-i-custal
+    url: /people/cristina-jorda-i-custal/
   - name: Tejaswinee Kelkar
     role: Creator
     slug: tejaswinee-kelkar
@@ -58,6 +60,8 @@ results:
     authors:
     - display: Custal, Cristina Jorda i
       name: Cristina Jorda i Custal
+      slug: cristina-jorda-i-custal
+      url: /people/cristina-jorda-i-custal/
     - display: Kelkar, Tejaswinee
       name: Tejaswinee Kelkar
       slug: tejaswinee-kelkar
@@ -8565,6 +8569,34 @@ results:
     full_text_kind: archive
     nva_url: https://nva.sikt.no/registration/01a0c80bacf8-9f14ff6d-c887-486a-925c-1d2bab08e1be
   nva_url: https://nva.sikt.no/registration/01a0c80bacf8-9f14ff6d-c887-486a-925c-1d2bab08e1be
+- title: 'MishMash WP4 Webinar #2: AI LEARN - The AI Centre for the Empowerment of
+    Human Learning'
+  lang: en
+  year: '2026'
+  type: OtherPresentation
+  type_label: Presentation
+  group_type: Lecture
+  contributors:
+  - name: Fride Haram Klykken
+    role: Creator
+  institutions:
+  - name: University of Bergen
+    slug: university-of-bergen
+    url: /institutions/university-of-bergen/
+  citation:
+    authors:
+    - display: Klykken, Fride Haram
+      name: Fride Haram Klykken
+    title: 'MishMash WP4 Webinar #2: AI LEARN - The AI Centre for the Empowerment
+      of Human Learning'
+    container: 'MishMash WP4 Webinar #02.'
+    details: Online.
+    abstract: ''
+    full_text_url: https://hdl.handle.net/11250/5569102
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a0a2679ca7-8980ffe2-a7d2-4c85-a3c2-297126f06415
+  url: https://mishmash.no/events/wp4-webinar-klykken/
+  nva_url: https://nva.sikt.no/registration/01a0a2679ca7-8980ffe2-a7d2-4c85-a3c2-297126f06415
 - title: KI-dag for videregående skoler
   lang: nb
   year: '2026'

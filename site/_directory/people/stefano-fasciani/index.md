@@ -56,6 +56,8 @@ selected_works:
   contributors:
   - name: Cristina Jorda i Custal
     role: Creator
+    slug: cristina-jorda-i-custal
+    url: /people/cristina-jorda-i-custal/
   - name: Tejaswinee Kelkar
     role: Creator
     slug: tejaswinee-kelkar

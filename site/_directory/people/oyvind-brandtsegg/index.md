@@ -47,6 +47,18 @@ search_keywords:
 - Artificial Intelligence
 - Music Technology
 selected_works:
+- title: KI i Katedralen. Full length
+  year: '2026'
+  source: Film or video
+  group_type: Film or video
+  url: https://vimeo.com/1254229368?share=copy&fl=sv&fe=ci
+  contributors:
+  - name: Øyvind Brandtsegg
+    role: Producer
+    slug: oyvind-brandtsegg
+    url: /people/oyvind-brandtsegg/
+  - name: Martin Mikael Kristoffersen
+    role: Photographer
 - title: Waves Sonoscopia ShortReel
   year: '2026'
   source: Film or video
@@ -198,21 +210,6 @@ selected_works:
     url: /people/trond-lossius/
   - name: Jeremy Welsh
     role: RoleOther
-- title: ØYA Lydstrømmer
-  year: '2025'
-  source: Performing arts
-  group_type: Performing arts
-  contributors:
-  - name: Anna Thu Schmidt
-    role: Dancer
-  - name: Øyvind Brandtsegg
-    role: ArtisticDirector
-    slug: oyvind-brandtsegg
-    url: /people/oyvind-brandtsegg/
-  - name: Joel Olof Vide Hynsjö
-    role: RoleOther
-  - name: Tomas Vikeland
-    role: Dancer
 source_mentions: []
 summary: ''
 description: Professor, Department of Music, Norwegian University of Science and Technology

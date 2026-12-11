@@ -5,6 +5,7 @@ name: Vincenzo Madaghiele
 title: Vincenzo Madaghiele
 position: Research fellow
 department: Department of Musicology
+image: /assets/images/portraits/Vincenzo_Madaghiele_UiO.jpg
 institution: university-of-oslo
 institutions:
 - university-of-oslo
@@ -14,7 +15,7 @@ roles:
 - Member
 urls:
   personal_website: https://www.vmad.me
-  institutional_website: https://www.hf.uio.no/imv/english/people/aca/temporary/vincemad/index.html
+  institutional_website: ''
   github: https://github.com/vincenzomadaghiele
   linkedin: https://www.linkedin.com/in/vincenzo-madaghiele/
   orcid: https://orcid.org/0009-0007-7801-7055
@@ -23,9 +24,31 @@ urls:
   mastodon: https://sigmoid.social/@vmad
   instagram: ''
 aliases: []
-tags: []
-search_keywords: []
+tags:
+- Human Computer Interaction
+- Machine Learning
+- Music Technology
+search_keywords:
+- Human Computer Interaction
+- Machine Learning
+- Music Technology
 selected_works:
+- title: Diffrazioni/Ombre
+  year: '2026'
+  source: Music performance
+  group_type: Music performance
+  url: https://youtube.com/playlist?list=PLP0B_o_FxE2o&si=bQ6jeOnpFm7lyelt
+  contributors:
+  - name: Vincenzo Madaghiele
+    role: Composer
+    slug: vincenzo-madaghiele
+    url: /people/vincenzo-madaghiele/
+  - name: Andrea Giordano
+    role: Soloist
+  - name: Petter Asbjørnsen
+    role: Soloist
+  - name: Elena Perales Andreu
+    role: Soloist
 - title: Modeling Relations Between Musical Events in Continuous Time with Transformer
     Models for Live Co-Improvisational Interactions | Zenodo
   year: '2026'
@@ -179,18 +202,6 @@ selected_works:
     role: Composer
     slug: vincenzo-madaghiele
     url: /people/vincenzo-madaghiele/
-- title: Pain Creature
-  year: '2024'
-  source: Performing arts
-  group_type: Performing arts
-  url: https://nime.org/proc_music/nime2024_music_32/index.html
-  contributors:
-  - name: Vincenzo Madaghiele
-    role: SoundDesigner
-    slug: vincenzo-madaghiele
-    url: /people/vincenzo-madaghiele/
-  - name: Arife Dila Demir
-    role: Dancer
 source_mentions: []
 summary: Vincenzo Madaghiele is a musician and researcher working on improvisation
   with algorithmic techniques. He is a doctoral researcher in musicology at the University

@@ -39,6 +39,18 @@ search_keywords:
 - Interoception
 - VR Neurorehabilitation
 selected_works:
+- title: 'A flat flow score hides diverging absorption and fluency: a preregistered
+    study in virtual reality'
+  year: '2026'
+  source: Preprint
+  group_type: Preprint
+  url: https://doi.org/10.31234/tszx3_v1
+- title: 'How tempo and movement size enter path error: a short report on a preregistered
+    bimanual polyrhythm study in virtual reality'
+  year: '2026'
+  source: Preprint
+  group_type: Preprint
+  url: https://doi.org/10.31234/wcfmf_v1
 - title: Exploring the potential of polyrhythmic entrainment in cognitive enhancement
     and adaptive brain–body dynamics
   year: '2026'
