@@ -49,12 +49,6 @@ selected_works:
   source: Working paper
   group_type: Working paper
   url: https://vbn.aau.dk/en/publications/88f36d3a-0cc9-49b3-a853-d06188302af8
-- title: 'Methods for pitch analysis in contemporary popular music: phenomenological
-    analysis of Primaal''s commercial works'
-  year: '2026'
-  source: Journal article
-  group_type: Journal article
-  url: https://doi.org/10.1080/09298215.2026.2706790
 - title: Methods for Pitch Analysis in Contemporary Popular Music
   year: '2026'
   source: Journal article
@@ -66,6 +60,12 @@ selected_works:
   source: Book chapter
   group_type: Book chapter
   url: https://doi.org/10.1007/978-3-032-25305-7_30
+- title: 'Methods for pitch analysis in contemporary popular music: phenomenological
+    analysis of Primaal''s commercial works'
+  year: '2025'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.1080/09298215.2026.2706790
 - title: Editorial
   year: '2025'
   source: Other

@@ -11,7 +11,7 @@ projects: []
 roles:
 - Member
 urls:
-  personal_website: https://www.xing.com/profile/Marco_Vanoppen015750
+  personal_website: https://marcovanoppen.be
   institutional_website: ''
   github: ''
   linkedin: https://linkedin.com/in/marcovanoppen
@@ -42,8 +42,9 @@ selected_works:
   source: Other
   group_type: Other
 source_mentions: []
-summary: "Marco Vanoppen is Attaché for FOD Economie / SPF Economie / FPS Economy\
-  \ at Belgian Federal Government. \nBrussels."
+summary: Marco Vanoppen is a Belgium-based musician, sound artist, author, and researcher,
+  as well as a former attaché for the Belgian Federal Government. His work focuses
+  on free improvisation, experimental sound practices, and critical writing.
 published: true
 permalink: /people/marco-vanoppen/
 wps:
