@@ -117,6 +117,10 @@ replace:
   "slik at han lærer stemma": "slik at den lærer stemma"
   "kva date han kan brukast til": "kva data den kan brukast til"
   "kor liten han blir brukt": "kor lite den blir brukt"
+  # CI's local Apertium phrases three of these differently:
+  "kopiere han, endre han, omsetje han og dele han": "kopiere den, endre den, omsetje den og dele den"
+  "kva data han kan brukast til": "kva data den kan brukast til"
+  "kor lite han blir brukt": "kor lite den blir brukt"
   "kva nettstad han speler på, fordi han elles nektar": "kva nettstad den speler på, fordi den elles nektar"
   "notert kvar han kjem frå": "notert kvar den kjem frå"
   "medan kunstnaren framfører han.": "medan kunstnaren framfører den."
@@ -181,34 +185,16 @@ expected_unused:
   # Seen from the public service on the code of conduct; CI's Apertium may
   # translate the phrase correctly by itself.
   - "dei verkte handlar om"
-  # The "den" rules of issue #113 (14 December 2026), confirmed from the public
-  # service; not yet confirmed from the local Apertium in CI. Remove each from
-  # this list once a CI run shows it fires.
-  - "modellen slik han er implementert"
-  - "teiknar og speler han ved sida av"
-  - "korrekturlesen før han blir publisert"
-  - "For at han ikkje skal bli treningsmateriale"
-  - "står han under"
-  - "har lese og retta han;"
-  - "kven som har lese han og blir"
+  # The "den" rules of issue #113 (14 December 2026): what the public service
+  # produces. CI's local Apertium gives a different sentence here (the rules
+  # below them cover it), or, for the unpublished transcript, has not been seen.
   - "kopiere den, endre han, omsetje han og dele han"
-  - "oppgir at han kjem frå MishMash"
-  - "står ansvarleg for han."
-  - "slik at han lærer stemma"
   - "kva date han kan brukast til"
   - "kor liten han blir brukt"
-  - "kva nettstad han speler på, fordi han elles nektar"
-  - "notert kvar han kjem frå"
-  - "medan kunstnaren framfører han."
-  - "marginaliserer alternative perspektiv, kan han avgrense"
-  - "og kan han hjelpe forskarar"
-  - "når KI hjelpar og når han gjer skade"
-  - "kva KI er og kva han kan"
-  - "på språket han vart halde på"
   - "om vi ikkje bruker han rett"
-  - "bygge opp her, han blir delt"
-  - "arbeider inni han og"
   - "skal bruke han til å ta tida"
-  - "korleis vil han endre fenomenet"
-  - "aller dårlegaste når han"
-  - "gir oss og han berekrafta"
+  # The same rules in the form CI's local Apertium produces, seen on the
+  # published pages; they match nothing in a laptop build.
+  - "kopiere han, endre han, omsetje han og dele han"
+  - "kva data han kan brukast til"
+  - "kor lite han blir brukt"
