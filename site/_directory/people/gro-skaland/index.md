@@ -26,6 +26,27 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: Students’ perceptions of an AI Chatbot with integrated course material in
+    introductory programming
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.5324/956aaf89
+  contributors:
+  - name: Rolando Gonzalez
+    role: Creator
+  - name: Toktam Ramezanifarkhani
+    role: Creator
+  - name: Sturla Bakke
+    role: Creator
+  - name: Gro Skåland
+    role: Creator
+    slug: gro-skaland
+    url: /people/gro-skaland/
+  - name: Morten Halfstad Forsberg
+    role: Creator
+    slug: morten-h-forsberg
+    url: /people/morten-h-forsberg/
 - title: KI i kunstnerisk utdanning og praksis Haptic Hacking Lab // Critical AI 4-day
     workshop
   year: '2026'

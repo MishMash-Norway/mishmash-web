@@ -28,6 +28,25 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: 'Championship of Standstill 2024 (NM2024): Head-mounted accelerometry of
+    participants standing still to auditory stimuli'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21986439
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Supervisor
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Jinyue Guo
+    role: DataCollector
+  - name: Bilge Serdar Göksülük
+    role: DataCollector
+  - name: Maham Riaz
+    role: DataCollector
+    slug: maham-riaz
+    url: /people/maham-riaz/
 - title: 'ambiscape: A Python toolbox for analysing soundscapes from mono, stereo,
     binaural and ambisonic recordings'
   year: '2026'
@@ -191,26 +210,6 @@ selected_works:
     role: Creator
     slug: maham-riaz
     url: /people/maham-riaz/
-- title: 'VentHackz: Exploring the Musicality of Ventilation Systems'
-  year: '2025'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://osf.io/enb3m/?view_only=09ef03393ef349d197fd1771b71ad9a4
-  contributors:
-  - name: Maham Riaz
-    role: Creator
-    slug: maham-riaz
-    url: /people/maham-riaz/
-  - name: Ioannis Theodoridis
-    role: Creator
-  - name: Cagri Erdem
-    role: Creator
-    slug: cagri-erdem
-    url: /people/cagri-erdem/
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
 source_mentions: []
 summary: ''
 wps:

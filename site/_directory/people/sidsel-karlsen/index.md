@@ -45,6 +45,7 @@ selected_works:
   year: '2026'
   source: Journal article
   group_type: Journal article
+  url: https://doi.org/10.18261/uniped.49.4.5
   contributors:
   - name: Veronica Ski-Berg
     role: Creator

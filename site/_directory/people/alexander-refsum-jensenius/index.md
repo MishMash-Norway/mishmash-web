@@ -87,6 +87,36 @@ selected_works:
     role: Soloist
     slug: alexander-refsum-jensenius
     url: /people/alexander-refsum-jensenius/
+- title: 'Championship of Standstill 2015 (NM2015): motion capture of groups standing
+    still to auditory stimuli'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21986310
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Agata Zelechowska
+    role: Researcher
+  - name: Victor Evaristo Gonzalez Sanchez
+    role: Researcher
+- title: 'Championship of Standstill 2012 (NM2012): motion capture of groups standing
+    still to auditory stimuli'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21986172
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: DataCollector
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
+  - name: Agata Zelechowska
+    role: Researcher
+  - name: Victor Evaristo Gonzalez Sanchez
+    role: Researcher
 - title: 'ambiscape: A Python toolbox for analysing soundscapes from mono, stereo,
     binaural and ambisonic recordings'
   year: '2026'
@@ -194,32 +224,6 @@ selected_works:
     url: /people/alexander-refsum-jensenius/
   - name: Kristian Nymoen
     role: DataCollector
-- title: 'Dancing to electronic dance music: sixteen dancers recorded with optical
-    motion capture, June 2014 (Solberg and Jensenius)'
-  year: '2026'
-  source: Dataset
-  group_type: Dataset
-  url: https://zenodo.org/records/21964128
-  contributors:
-  - name: Ragnhild Torvanger Solberg
-    role: DataCollector
-  - name: Alexander Refsum Jensenius
-    role: DataCollector
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-- title: 'Sverm 2011: The original standstill sessions (full-body optical motion capture,
-    100 Hz)'
-  year: '2026'
-  source: Dataset
-  group_type: Dataset
-  url: https://zenodo.org/records/22045683
-  contributors:
-  - name: Alexander Refsum Jensenius
-    role: DataCollector
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-  - name: Kari Anne Vadstensvik Bjerkestrand
-    role: Researcher
 source_mentions:
 - about/organisation/board/index.md
 summary: Alexander Refsum Jensenius (BA, MA, MSc, PhD) is Professor of music technology

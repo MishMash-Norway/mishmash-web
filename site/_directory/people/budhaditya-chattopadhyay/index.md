@@ -60,6 +60,16 @@ selected_works:
     role: Creator
     slug: budhaditya-chattopadhyay
     url: /people/budhaditya-chattopadhyay/
+- title: Field recording, location sound and climate change
+  year: '2026'
+  source: Book anthology
+  group_type: Book anthology
+  url: https://doi.org/10.5040/9798765119693.ch-010
+  contributors:
+  - name: Budhaditya Chattopadhyay
+    role: Creator
+    slug: budhaditya-chattopadhyay
+    url: /people/budhaditya-chattopadhyay/
 - title: That Which Eyes Cannot See
   year: '2026'
   source: Exhibition

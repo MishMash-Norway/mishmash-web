@@ -38,6 +38,21 @@ search_keywords:
 - AI Music Studies
 - Generative AI in Music
 selected_works:
+- title: An Exploratory User Study of Tablature Software. Perspectives on Popular
+    Music Creativity with Algorithmic Tools
+  year: '2026'
+  source: Book chapter
+  group_type: Book chapter
+  url: https://doi.org/10.4324/9781003614630-9
+  contributors:
+  - name: Baptiste Bacot
+    role: Creator
+  - name: Benoît Navarret
+    role: Creator
+  - name: Louis Bigo
+    role: Creator
+    slug: baptiste-bacot
+    url: /people/baptiste-bacot/
 - title: Interacting with Annotated and Synchronized Music Corpora on the Dezrann
     Web Platform
   year: '2025'

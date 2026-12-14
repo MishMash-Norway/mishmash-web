@@ -39,6 +39,21 @@ tags:
 search_keywords:
 - Music Cognition
 selected_works:
+- title: 'Championship of Standstill 2022 (EC2022): Optical motion-capture data of
+    standstill to music, drums and silence'
+  year: '2026'
+  source: Dataset
+  group_type: Dataset
+  url: https://zenodo.org/records/21986428
+  contributors:
+  - name: Dana Swarbrick
+    role: DataCollector
+    slug: dana-swarbrick
+    url: /people/dana-swarbrick/
+  - name: Alexander Refsum Jensenius
+    role: Supervisor
+    slug: alexander-refsum-jensenius
+    url: /people/alexander-refsum-jensenius/
 - title: Investigating the Effects of “Feeling Moved” and “Groove” on Standstill
   year: '2026'
   source: Journal article
@@ -271,25 +286,6 @@ selected_works:
     role: Creator
     slug: dana-swarbrick
     url: /people/dana-swarbrick/
-- title: The Effects of “Feeling Moved” and “Groove” On Standstill
-  year: '2023'
-  source: Conference poster
-  group_type: Conference
-  contributors:
-  - name: Dana Swarbrick
-    role: Creator
-    slug: dana-swarbrick
-    url: /people/dana-swarbrick/
-  - name: Anne Danielsen
-    role: Creator
-  - name: Alexander Refsum Jensenius
-    role: Creator
-    slug: alexander-refsum-jensenius
-    url: /people/alexander-refsum-jensenius/
-  - name: Jonna Katariina Vuoskoski
-    role: Creator
-    slug: jonna-vuoskoski
-    url: /people/jonna-vuoskoski/
 source_mentions: []
 summary: "BSc McMaster University in Psychology, Neuroscience, and Behaviour with\
   \ a specialization in Music Cognition\r\nMSc University of Toronto in Rehabilitation\

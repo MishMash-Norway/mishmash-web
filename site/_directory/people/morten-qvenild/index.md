@@ -47,6 +47,16 @@ search_keywords:
 - Music
 - Music Technology
 selected_works:
+- title: Lokalt Piano Popup- konserter
+  year: '2026'
+  source: Music performance
+  group_type: Music performance
+  url: https://mortenqvenild.bandcamp.com/album/lokalt-piano
+  contributors:
+  - name: Morten Qvenild
+    role: Soloist
+    slug: morten-qvenild
+    url: /people/morten-qvenild/
 - title: Jo Berger Myhre - PENTA
   year: '2026'
   source: Music performance
@@ -177,20 +187,6 @@ selected_works:
     role: Librettist
   - name: Robin Barstow
     role: SoundDesigner
-- title: Schumann Songs Dichterliebe Recomposed
-  year: '2022'
-  source: Music performance
-  group_type: Music performance
-  url: https://vimeo.com/762544686?fl=pl&fe=sh
-  contributors:
-  - name: Jon Henrik Hellstenius
-    role: Composer
-  - name: Solveig Slettahjell
-    role: Soloist
-  - name: Morten Qvenild
-    role: Organizer
-    slug: morten-qvenild
-    url: /people/morten-qvenild/
 source_mentions:
 - about/organisation/council/index.md
 summary: ''

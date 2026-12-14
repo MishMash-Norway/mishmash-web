@@ -1,4 +1,4 @@
-synced_at: '2026-12-13T20:00:36Z'
+synced_at: '2026-12-14T22:13:53Z'
 project:
   nva_id: '2744839'
   nva_url: https://nva.sikt.no/projects/2744839
@@ -7,6 +7,57 @@ project:
     en: MishMash Centre for AI and Creativity
     nb: MishMash Senter for KI og kreativitet
 results:
+- title: Field recording, location sound and climate change
+  lang: en
+  year: '2026'
+  type: BookAnthology
+  type_label: Book anthology
+  group_type: Book anthology
+  contributors:
+  - name: Budhaditya Chattopadhyay
+    role: Creator
+    slug: budhaditya-chattopadhyay
+    url: /people/budhaditya-chattopadhyay/
+  institutions:
+  - name: University of Bergen
+    slug: university-of-bergen
+    url: /institutions/university-of-bergen/
+  citation:
+    authors:
+    - display: Chattopadhyay, Budhaditya
+      name: Budhaditya Chattopadhyay
+      slug: budhaditya-chattopadhyay
+      url: /people/budhaditya-chattopadhyay/
+    title: Field recording, location sound and climate change
+    container: ''
+    details: 'Bloomsbury Academic. doi: 10.5040/9798765119693.ch-010.'
+    abstract: 'This open access volume examines the functions, reach and effectiveness
+      of music and sound in climate-themed films, TV, commercials, and video games.
+
+
+      The humanities, and sub-disciplines within them, have clear roles and responsibilities
+      in the climate crisis, and none more so than the audiovisual arts and media.
+      It is through these receptors that most people learn truths and post-truths,
+      receive news and ''fake news'', are informed of scientific data, hear opinions
+      from across the spectrum, and find inspiration for action.
+
+
+      Through close analysis of music and sound in a range of works,Soundtracks of
+      Climate Changecovers a variety of media, ethnicities, genders, languages, genres,
+      mainstream and experimental approaches, fiction and documentary, scientific
+      and aesthetic discourses.
+
+
+      The authors discuss music and sound in film, TV, and games from a global perspective,
+      covering East Asia, Africa, the Nordic region, and Atlantic anglophone cultures.
+      As we confront the climate crisis, this collection of articles by leading thinkers
+      across film, music, and sound studies asks how audiovisual works convey the
+      gravity and complexity of the problem.'
+    full_text_url: https://hdl.handle.net/11250/5611889
+    full_text_kind: archive
+    nva_url: https://nva.sikt.no/registration/01a275485f40-06bb536f-d66f-4a60-9d5a-1c04d074c6d2
+  url: https://doi.org/10.5040/9798765119693.ch-010
+  nva_url: https://nva.sikt.no/registration/01a275485f40-06bb536f-d66f-4a60-9d5a-1c04d074c6d2
 - title: MishMash Opening Conference – Book of Abstracts
   lang: und
   year: '2026'

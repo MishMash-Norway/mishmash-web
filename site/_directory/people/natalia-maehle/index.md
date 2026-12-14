@@ -47,6 +47,23 @@ search_keywords:
 - Platformisation
 - Creative and Cultural Industries
 selected_works:
+- title: 'Tackling grand challenges: Researcher roles in sustainable business model
+    innovation'
+  year: '2027'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.1016/j.clpl.2026.100170
+  contributors:
+  - name: J.C.C.M. Huijben
+    role: Creator
+  - name: Pia Otte
+    role: Creator
+  - name: Natalia Mæhle
+    role: Creator
+    slug: natalia-maehle
+    url: /people/natalia-maehle/
+  - name: B.W.M. Ruijs
+    role: Creator
 - title: AQUABALANCE
   year: '2026'
   source: Conference poster
@@ -156,18 +173,6 @@ selected_works:
     url: /people/natalia-maehle/
 - title: Driving Corporate Engagement in Sustainability Actions Through a Domestic
     Carbon Credit Initiative
-  year: '2025'
-  source: Conference poster
-  group_type: Conference
-  contributors:
-  - name: Natalia Mæhle
-    role: Creator
-    slug: natalia-maehle
-    url: /people/natalia-maehle/
-  - name: Pia Otte
-    role: Creator
-- title: 'Building corporate brand through sustainability actions: A case of domestic
-    carbon credit scheme'
   year: '2025'
   source: Conference poster
   group_type: Conference
