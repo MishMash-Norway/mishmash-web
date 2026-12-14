@@ -8,7 +8,8 @@ department: Department of Musicology
 institution: university-of-oslo
 institutions:
 - university-of-oslo
-projects: []
+projects:
+- negotiating-humanness-music-and-ai-across-jazz-and-hip-hop-cultures
 roles:
 - Member
 urls:

@@ -50,6 +50,7 @@ people:
 - ole-andreas-rognstad
 - olivier-lartillot
 - pal-halvorsen
+- paul-didier
 - pedro-lucas
 - peter-edwards
 - ragnhild-brovig
@@ -76,6 +77,7 @@ projects:
 - madelaines
 - music-archive-of-the-future
 - musical-doppelgangers
+- negotiating-humanness-music-and-ai-across-jazz-and-hip-hop-cultures
 - rhyglyph-rhydiff-rhyseq
 - scsci-workshops-and-concert
 - tao-transductive-acoustic-organism
@@ -94,6 +96,7 @@ aliases:
 - Universitetet i Oslo
 - Universtitetet i Oslo
 - Department of Musicology, University of Oslo
+- IMV (UiO)
 - Center for Ibsen Studies, UiO
 tags: []
 search_keywords: []
