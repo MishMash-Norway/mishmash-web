@@ -48,6 +48,8 @@ RULES = re.compile(r"fusk|juks|hjelpemid|eksamen|exam|egenerklæring|plagi|sensu
                    r"studiestøtte|læringsstøtte|ureglementert|cheat|source referenc|submission|assignment|"
                    r"retningslinje|guideline|tillat|permitted|allowed|chatgpt|skjema|bruksområde|forklare et begrep|"
                    r"bruk av (generativ )?(kunstig intelligens|ki\b)|om ki:|use of (generative )?(ai|artificial)", re.I)
+# One sentence that only names AI in general is a weak sign; a specific term (machine learning, music technology) is not.
+GENERAL = {"ki", "ai", "kunstig intelligens", "artificial intelligence"}
 BOILERPLATE = 0.2    # a line on more than this share of an institution's pages is navigation
 
 
@@ -275,6 +277,8 @@ def fetch_institution(inst: str, codes: list[str], title: dict[str, str], year: 
                 r = session.get(url, timeout=30)
                 rec.update(url=r.url, status=r.status_code)
                 if r.ok:
+                    if "charset" not in r.headers.get("content-type", "").lower():
+                        r.encoding = "utf-8"  # Innlandet's catalogue sends no charset; requests would guess Latin-1
                     rec["text"] = json_bodies(r.text) if inst in JSON_BODIES else page_text(r.text)
                     if not about(rec["text"], code, title[code]):
                         rec["status"] = 204  # a page, but not this course's (a redirect to a front page, an empty shell)
@@ -299,6 +303,16 @@ def strip_boilerplate(texts: list[str]) -> list[str]:
     return ["\n".join(l for l in t.splitlines() if counts[l] <= limit) for t in texts]
 
 
+def repair(text: str) -> str:
+    """UTF-8 read as Latin-1 (mÃ¥ter for måter), from pages fetched before the charset fix."""
+    if "Ã" not in text:
+        return text
+    try:
+        return text.encode("latin-1").decode("utf-8")
+    except (UnicodeEncodeError, UnicodeDecodeError):
+        return text
+
+
 def content(text: str) -> str:
     """The page text without the sentences that only set rules for the use of AI."""
     sentences = re.split(r"(?<=[.!?])\s+|\n", text)
@@ -313,7 +327,7 @@ def propose(courses: dict[str, dict], year: int) -> Path:
                 by_inst[path.stem].append(json.loads(l))
     rows, stats = [], Counter()
     for inst, recs in by_inst.items():
-        ok = [r for r in recs if r["status"] == 200 and r["text"]]
+        ok = [{**r, "text": repair(r["text"])} for r in recs if r["status"] == 200 and r["text"]]
         cleaned = strip_boilerplate([r["text"] for r in ok])
         stats[inst, "fetched"] = len(recs)
         stats[inst, "ok"] = len(ok)
@@ -333,6 +347,9 @@ def propose(courses: dict[str, dict], year: int) -> Path:
             rows.append({**c, "semesters": " ".join(sorted(c["semesters"])), "url": r["url"],
                          "match_title": " ".join(title_hits), "match_description": " ".join(desc_hits),
                          "sentences": sentences,
+                         "strength": "title" if title_hits else (
+                             "strong" if sentences >= 2 or any(t not in GENERAL for k in terms for t in terms[k])
+                             and sentences >= 1 else "weak"),
                          "terms": "; ".join(t for k in terms for t in terms[k]), "snippet": snippet})
             stats[inst, "title"] += bool(title_hits)
             stats[inst, "description only"] += bool(desc_hits and not title_hits)
@@ -340,7 +357,7 @@ def propose(courses: dict[str, dict], year: int) -> Path:
     rows.sort(key=lambda r: (not r["match_title"], -r["sentences"], r["institution"], r["code"]))
     out = TEMP / f"course-candidates-descriptions-{year}.csv"
     fields = ["institution", "code", "title", "level", "credits", "language", "semesters", "faculty",
-              "match_title", "match_description", "sentences", "terms", "url", "snippet", "institution_code"]
+              "strength", "match_title", "match_description", "sentences", "terms", "url", "snippet", "institution_code"]
     with out.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         w.writeheader()
@@ -351,6 +368,8 @@ def propose(courses: dict[str, dict], year: int) -> Path:
         print(f"{names.get(inst, inst):55} {stats[inst, 'fetched']:7} {stats[inst, 'ok']:4} {stats[inst, 'title']:6} "
               f"{stats[inst, 'description only']:6}")
     print(f"Candidates: {len(rows)}, of which {sum(1 for r in rows if not r['match_title'])} by description only")
+    for k, v in Counter(r["strength"] for r in rows).most_common():
+        print(f"  {k}: {v}")
     print(f"Written: {out.relative_to(ROOT)}")
     return out
 
