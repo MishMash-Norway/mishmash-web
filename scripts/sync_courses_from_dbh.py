@@ -40,6 +40,7 @@ LEVELS = {"LN": "bachelor", "HN": "master", "FU": "phd"}
 DBH_NAME = {
     "Oslo Metropolitan University": "OsloMet – storbyuniversitetet",
     "Universitetet i Tromsø": "Universitetet i Tromsø - Norges arktiske universitet",
+    "Barratt Due musikkinstitutt": "Barratt Due Musikkinstitutt",
 }
 
 # Why a course is proposed. The first group is AI by name; the second is
