@@ -51,6 +51,11 @@ selected_works:
   source: Other
   group_type: Other
   url: https://www.scopus.com/inward/record.url?eid=2-s2.0-105051734522&partnerID=MN8TOARS
+- title: Travelling the borderlands of musical instrument design
+  year: '2026'
+  source: Thesis
+  group_type: Thesis
+  url: https://qmro.qmul.ac.uk/handle/123456789/132944
 - title: 'pybela: a Python library to interface scientific and physical computing'
   year: '2025'
   source: Conference paper

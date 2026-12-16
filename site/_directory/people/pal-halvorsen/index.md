@@ -132,7 +132,7 @@ selected_works:
     role: Creator
   - name: Uyen Dang
     role: Creator
-  - name: Thu Nguyen
+  - name: Thu Thi Nguyen
     role: Creator
   - name: Steven Hicks
     role: Creator

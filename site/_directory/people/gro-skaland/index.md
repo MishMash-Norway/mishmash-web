@@ -133,6 +133,15 @@ selected_works:
     role: Creator
   - name: Palmyre Pierroux
     role: Creator
+- title: Humanbotanics
+  year: '2013'
+  source: Visual arts
+  group_type: Visual arts
+  contributors:
+  - name: Gro Skåland
+    role: Artist
+    slug: gro-skaland
+    url: /people/gro-skaland/
 source_mentions: []
 summary: ''
 description: Associate professor, School of Health Sciences, Kristiania University
