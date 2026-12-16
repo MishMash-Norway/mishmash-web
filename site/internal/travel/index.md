@@ -35,4 +35,4 @@ All MishMash-related travel costs must be booked on, or transferred to, your ins
 
 ## Questions
 
-For questions about travel or reimbursement, contact [Eskil Muan Sæther](/people/eskil-muan-saether/), MishMash administrative coordinator.
+For questions about travel or reimbursement, contact [Eskil Muan Sæther](/people/eskil-muan-saether/)
