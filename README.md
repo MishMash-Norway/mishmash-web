@@ -25,7 +25,7 @@ bundle exec jekyll serve --livereload   # → http://127.0.0.1:4000
 Python automation for the NVA and ORCID sync, validation and tags is optional:
 
 ```bash
-python3 -m venv venv && source venv/bin/activate
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r scripts/requirements.txt
 ```
 

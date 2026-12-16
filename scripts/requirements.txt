@@ -6,3 +6,5 @@ openpyxl
 qrcode
 fonttools[woff]
 pillow-avif-plugin
+lingua-language-detector
+pypdf

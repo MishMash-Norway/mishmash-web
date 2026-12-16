@@ -4,7 +4,7 @@ MishMash scripts
 Python helpers for the site under `site/`. Install dependencies in a venv:
 
 ```bash
-python3 -m venv venv && source venv/bin/activate
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r scripts/requirements.txt
 ```
 
