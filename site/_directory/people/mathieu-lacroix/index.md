@@ -44,6 +44,41 @@ search_keywords:
 - Composition
 - Music Technology
 selected_works:
+- title: Electric Audio Unit - Of the Earth
+  year: '2026'
+  source: Music performance
+  group_type: Music performance
+  contributors:
+  - name: Electric Audio Unit
+    role: Organizer
+  - name: Mathieu Lacroix
+    role: Musician
+    slug: mathieu-lacroix
+    url: /people/mathieu-lacroix/
+  - name: Natasha Barrett
+    role: Musician
+  - name: Ernst van der Loo
+    role: Musician
+- title: Grammar of the Earth
+  year: '2026'
+  source: Music performance
+  group_type: Music performance
+  contributors:
+  - name: Mathieu Lacroix
+    role: Composer
+    slug: mathieu-lacroix
+    url: /people/mathieu-lacroix/
+- title: Ensamble CienFlores konsert 12.11.2026
+  year: '2026'
+  source: Music performance
+  group_type: Music performance
+  contributors:
+  - name: Ensamble CienFlores
+    role: Musician
+  - name: Mathieu Lacroix
+    role: Composer
+    slug: mathieu-lacroix
+    url: /people/mathieu-lacroix/
 - title: Musikersamtale med Kublai trio på INNKU 2026.
   year: '2026'
   source: Conference poster
@@ -133,35 +168,6 @@ selected_works:
   contributors:
   - name: Mathieu Lacroix
     role: Composer
-    slug: mathieu-lacroix
-    url: /people/mathieu-lacroix/
-- title: Listening Room - Corium II
-  year: '2026'
-  source: Music performance
-  group_type: Music performance
-  contributors:
-  - name: Mathieu Lacroix
-    role: Composer
-    slug: mathieu-lacroix
-    url: /people/mathieu-lacroix/
-- title: Corium II
-  year: '2026'
-  source: Other artistic output
-  group_type: Other artistic output
-  contributors:
-  - name: Mathieu Lacroix
-    role: RoleOther
-    slug: mathieu-lacroix
-    url: /people/mathieu-lacroix/
-  - name: Projecto DME
-    role: RoleOther
-- title: Je sens voler en moi les oiseaux du génie
-  year: '2026'
-  source: Music performance
-  group_type: Music performance
-  contributors:
-  - name: Mathieu Lacroix
-    role: Soloist
     slug: mathieu-lacroix
     url: /people/mathieu-lacroix/
 source_mentions: []
