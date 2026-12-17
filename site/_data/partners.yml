@@ -232,6 +232,8 @@
   - name: StoryPhone AS (In Norwegian)
     url: https://www.storyphone.no/
     name_nb: StoryPhone AS
+  - name: Superponni
+    url: https://www.superponni.no/
 # - name: Oslo Science Centre
   # url: https://www.tekniskmuseum.no/en/
   # name_nb: Oslo vitensenter
@@ -284,4 +286,4 @@
     url: https://www.plymouth.ac.uk/research/iccmr
   - name: University of Music Lübeck
     url: https://www.mh-luebeck.de
-  
+
