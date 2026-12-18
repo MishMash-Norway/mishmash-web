@@ -49,7 +49,7 @@ search_keywords:
 selected_works:
 - title: 'Tackling grand challenges: Researcher roles in sustainable business model
     innovation'
-  year: '2027'
+  year: '2026'
   source: Journal article
   group_type: Journal article
   url: https://doi.org/10.1016/j.clpl.2026.100170

@@ -3,8 +3,8 @@ type: person
 slug: andreas-love
 name: Andreas Løve
 title: Andreas Løve
-position: Academic assistant
-department: Department of Psychology
+position: Research fellow
+department: Department of Musicology
 institution: university-of-oslo
 institutions:
 - university-of-oslo

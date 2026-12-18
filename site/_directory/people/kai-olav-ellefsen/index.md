@@ -45,6 +45,31 @@ selected_works:
     url: /people/kai-olav-ellefsen/
   - name: Leon Moonen
     role: Creator
+- title: Memory-Efficient Policy Libraries with Low-Rank Adaptation in Reinforcement
+    Learning
+  year: '2026'
+  source: Book chapter
+  group_type: Book chapter
+  url: https://arxiv.org/abs/2606.25700
+  contributors:
+  - name: Lyngset, Samuel Valland
+    role: Creator
+  - name: Raanaas, Tor Viljen
+    role: Creator
+  - name: Sveipe, Gard
+    role: Creator
+  - name: Nilsen, Eirik Møller
+    role: Creator
+  - name: Kai Olav Ellefsen
+    role: Creator
+    slug: kai-olav-ellefsen
+    url: /people/kai-olav-ellefsen/
+  - name: Jim Tørresen
+    role: Creator
+    slug: jim-torresen
+    url: /people/jim-torresen/
+  - name: Tobias Lømo
+    role: Creator
 - title: 'Lamarckian Inheritance in Dynamic Environments: How Key Variables Affect
     Evolutionary Dynamics'
   year: '2026'
@@ -181,23 +206,6 @@ selected_works:
     role: Creator
     slug: kai-olav-ellefsen
     url: /people/kai-olav-ellefsen/
-- title: 'Fast or Slow: Adaptive Decision Making in Reinforcement Learning with Pre-Trained
-    LLMs'
-  year: '2025'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://doi.org/10.1109/ICDL63968.2025.11204357
-  contributors:
-  - name: Katrine Linnea Nergård
-    role: Creator
-  - name: Kai Olav Ellefsen
-    role: Creator
-    slug: kai-olav-ellefsen
-    url: /people/kai-olav-ellefsen/
-  - name: Jim Tørresen
-    role: Creator
-    slug: jim-torresen
-    url: /people/jim-torresen/
 source_mentions: []
 summary: ''
 wps:

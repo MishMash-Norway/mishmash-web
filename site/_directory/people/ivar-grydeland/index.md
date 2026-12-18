@@ -55,6 +55,48 @@ selected_works:
     role: Creator
     slug: ivar-grydeland
     url: /people/ivar-grydeland/
+- title: 'Poetics of Space: Love your Latency'
+  year: '2025'
+  source: Music performance
+  group_type: Music performance
+  contributors:
+  - name: Michael Francis Duch
+    role: Musician
+  - name: Egil Tobias Kalman
+    role: Musician
+  - name: Lene Grenager
+    role: Musician
+  - name: Zoe Efstathiou
+    role: Musician
+  - name: Torun Eriksen
+    role: Musician
+  - name: Torben Snekkestad
+    role: Musician
+  - name: Ivar Grydeland
+    role: Musician
+    slug: ivar-grydeland
+    url: /people/ivar-grydeland/
+  - name: Veslemøy Narvesen
+    role: Musician
+- title: 'Love your Latency: Only Connect'
+  year: '2025'
+  source: Music performance
+  group_type: Music performance
+  contributors:
+  - name: Lene Grenager
+    role: Composer
+  - name: Ivar Grydeland
+    role: Musician
+    slug: ivar-grydeland
+    url: /people/ivar-grydeland/
+  - name: Torben Snekkestad
+    role: Musician
+  - name: Michael Francis Duch
+    role: Musician
+  - name: Eirik Hegdal
+    role: Musician
+  - name: Mark Knoop
+    role: Musician
 - title: Ivar Grydeland solo concert
   year: '2025'
   source: Music performance
@@ -167,31 +209,6 @@ selected_works:
     url: /people/ivar-grydeland/
   - name: Frode Grytten
     role: Writer
-- title: Dans les arbres - Phosphoresence
-  year: '2017'
-  source: Music performance
-  group_type: Music performance
-  contributors:
-  - name: Ivar Grydeland
-    role: Composer
-    slug: ivar-grydeland
-    url: /people/ivar-grydeland/
-  - name: Xavier Charles
-    role: Composer
-  - name: Ingar Zach
-    role: Composer
-  - name: Christian Wallumrød
-    role: Composer
-- title: Ensemble and Ensemble of Me. What I think about when I think about improvisation
-  year: '2016'
-  source: Research report
-  group_type: Research report
-  url: https://doi.org/10.22501/nmh-ar.2255877
-  contributors:
-  - name: Ivar Grydeland
-    role: Creator
-    slug: ivar-grydeland
-    url: /people/ivar-grydeland/
 source_mentions:
 - about/organisation/wp-leaders/index.md
 summary: ''

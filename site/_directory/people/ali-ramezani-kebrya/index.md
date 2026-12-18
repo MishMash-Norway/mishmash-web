@@ -30,6 +30,24 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: Intrinsic Information-Theoretic Analysis of ReLU Nets
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://openreview.net/forum?id=4dnKZPefBt
+  contributors:
+  - name: Johan Mylius-Kroken
+    role: Creator
+  - name: Elisabeth Wetzer
+    role: Creator
+  - name: Ali Ramezani-Kebrya
+    role: Creator
+    slug: ali-ramezani-kebrya
+    url: /people/ali-ramezani-kebrya/
+  - name: Robert Jenssen
+    role: Creator
+  - name: Kristoffer Wickstrøm
+    role: Creator
 - title: Towards Self-Explainable Document Visual Question Answering with Chain-of-Explanation
     Predictions
   year: '2026'
@@ -357,28 +375,6 @@ selected_works:
     slug: ali-ramezani-kebrya
     url: /people/ali-ramezani-kebrya/
   - name: Robert Jenssen
-    role: Creator
-- title: Layer-wise Quantization for Quantized Optimistic Dual Averaging
-  year: '2025'
-  source: Journal article
-  group_type: Journal article
-  url: https://openreview.net/forum?id=J6LYjEOxbz&noteId=XPlechyXOj
-  contributors:
-  - name: Anh Duc Nguyen
-    role: Creator
-  - name: Ilia Markov
-    role: Creator
-  - name: Frank Zhengqing Wu
-    role: Creator
-  - name: Ali Ramezani-Kebrya
-    role: Creator
-    slug: ali-ramezani-kebrya
-    url: /people/ali-ramezani-kebrya/
-  - name: Kimon Antonakopoulos
-    role: Creator
-  - name: Dan Alistarh
-    role: Creator
-  - name: Volkan Cevher
     role: Creator
 source_mentions: []
 summary: ''

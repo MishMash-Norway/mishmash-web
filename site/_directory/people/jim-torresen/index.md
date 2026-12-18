@@ -155,6 +155,31 @@ selected_works:
     url: /people/jim-torresen/
   - name: Diana Saplacan Lindblom
     role: Creator
+- title: Memory-Efficient Policy Libraries with Low-Rank Adaptation in Reinforcement
+    Learning
+  year: '2026'
+  source: Book chapter
+  group_type: Book chapter
+  url: https://arxiv.org/abs/2606.25700
+  contributors:
+  - name: Lyngset, Samuel Valland
+    role: Creator
+  - name: Raanaas, Tor Viljen
+    role: Creator
+  - name: Sveipe, Gard
+    role: Creator
+  - name: Nilsen, Eirik Møller
+    role: Creator
+  - name: Kai Olav Ellefsen
+    role: Creator
+    slug: kai-olav-ellefsen
+    url: /people/kai-olav-ellefsen/
+  - name: Jim Tørresen
+    role: Creator
+    slug: jim-torresen
+    url: /people/jim-torresen/
+  - name: Tobias Lømo
+    role: Creator
 - title: The Privacy-Preserving Capabilities of a Service Robot in a Scenario-Based
     Healthcare Setting
   year: '2026'
@@ -207,23 +232,6 @@ selected_works:
     role: Creator
     slug: alexander-refsum-jensenius
     url: /people/alexander-refsum-jensenius/
-- title: Privacy-Preserving Machine Learning-Based In-Bed Sleep Posture Monitoring
-    Using Wi-Fi Signals
-  year: '2025'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://doi.org/10.1109/iccma67641.2025.11369717
-  contributors:
-  - name: David Pich
-    role: Creator
-  - name: Adel Baselizadeh
-    role: Creator
-  - name: Jim Tørresen
-    role: Creator
-    slug: jim-torresen
-    url: /people/jim-torresen/
-  - name: Jun Miura
-    role: Creator
 source_mentions: []
 summary: ''
 redirect_from:

@@ -40,6 +40,21 @@ tags:
 search_keywords:
 - Music Education
 selected_works:
+- title: 'How music genres matter in extra-curricular music education: A longitudinal
+    study of the development of Norwegian schools of music and performing arts'
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://www.tandfonline.com/doi/full/10.1080/14613808.2026.2779087
+  contributors:
+  - name: Siw Graabræk Nielsen
+    role: Creator
+  - name: Anne Jordhus-Lier
+    role: Creator
+  - name: Sidsel Karlsen
+    role: Creator
+    slug: sidsel-karlsen
+    url: /people/sidsel-karlsen/
 - title: ‘To change or not to change?’ Institutional politics surrounding a Centre
     for Excellence in Education (CEE) in higher music education
   year: '2026'
@@ -169,21 +184,6 @@ selected_works:
     role: Creator
     slug: sidsel-karlsen
     url: /people/sidsel-karlsen/
-- title: 'Norwegian schools of music and arts: Local significance and strategies of
-    inclusion'
-  year: '2023'
-  source: Journal article
-  group_type: Journal article
-  url: https://doi.org/10.1177/02557614231157737
-  contributors:
-  - name: Sidsel Karlsen
-    role: Creator
-    slug: sidsel-karlsen
-    url: /people/sidsel-karlsen/
-  - name: Anne Jordhus-Lier
-    role: Creator
-  - name: Siw Graabræk Nielsen
-    role: Creator
 source_mentions:
 - about/organisation/wp-leaders/index.md
 summary: ''

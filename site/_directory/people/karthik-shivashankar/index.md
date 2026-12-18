@@ -37,6 +37,31 @@ search_keywords:
 - Artificial Intelligence
 - Natural Language Generation
 selected_works:
+- title: 'Refactoring architectural smells with large language models: an exploratory
+    study on cyclic dependencies'
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.1007/s10664-026-10939-8
+  contributors:
+  - name: Gabriele Pandini
+    role: Creator
+  - name: Arda Goknil
+    role: Creator
+  - name: Karthik Shivashankar
+    role: Creator
+    slug: karthik-shivashankar
+    url: /people/karthik-shivashankar/
+  - name: Simeon Tverdal
+    role: Creator
+  - name: Phu Hong Nguyen
+    role: Creator
+  - name: Adela Nedisan Videsjorden
+    role: Creator
+  - name: Francesca Arcelli Fontana
+    role: Creator
+  - name: Antonio Martini
+    role: Creator
 - title: 'QualiTagger: automating software quality categorization in issue trackers'
   year: '2026'
   source: Journal article
@@ -161,21 +186,6 @@ selected_works:
     role: Creator
   - name: Maren Maritsdatter Kruke
     role: Creator
-  - name: Antonio Martini
-    role: Creator
-- title: Towards Enhancing Task Prioritization in Software Development Through Transformer-Based
-    Issues Classification
-  year: '2024'
-  source: Book chapter
-  group_type: Book chapter
-  url: https://doi.org/10.1007/978-3-031-78386-9_17
-  contributors:
-  - name: Kristian Haugerud
-    role: Creator
-  - name: Karthik Shivashankar
-    role: Creator
-    slug: karthik-shivashankar
-    url: /people/karthik-shivashankar/
   - name: Antonio Martini
     role: Creator
 source_mentions: []
