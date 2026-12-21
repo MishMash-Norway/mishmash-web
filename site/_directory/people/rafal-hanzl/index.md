@@ -143,6 +143,7 @@ selected_works:
   year: '2025'
   source: Film or video
   group_type: Film or video
+  url: https://www.researchcatalogue.net/shared/93eb9203a43bae14765cf12f5220c681
   contributors:
   - name: Torkell Bernsen
     role: Director

@@ -1,4 +1,4 @@
-synced_at: '2026-12-20T10:55:00Z'
+synced_at: '2026-12-21T13:00:07Z'
 source: OpenAlex (CC0) for the open-access status and the free copy, Crossref for
   the licence
 count: 27
@@ -59,7 +59,7 @@ works:
     status: hybrid
     label: open access
     free: true
-    url: https://doi.org/10.1145/3811427.3811503
+    url: https://dl.acm.org/doi/10.1145/3811427.3811503
     licence: cc-by
     licence_label: CC BY
     licence_url: https://creativecommons.org/licenses/by/4.0/legalcode

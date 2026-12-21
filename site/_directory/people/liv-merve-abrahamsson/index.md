@@ -5,9 +5,8 @@ name: Liv Merve Abrahamsson
 title: Liv Merve Abrahamsson
 position: Post-doctoral research fellow
 department: Department of Psychology
-institution: university-of-oslo
-institutions:
-- university-of-oslo
+institution: ''
+institutions: []
 projects: []
 other_projects:
 - title: Auditory Emotion Processing in Autism

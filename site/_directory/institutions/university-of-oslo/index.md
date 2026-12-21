@@ -42,7 +42,6 @@ people:
 - kayla-burnim
 - kyrre-glette
 - line-esborg
-- liv-merve-abrahamsson
 - myrthe-tilleman
 - nanette-nielsen
 - nina-marie-evensen
