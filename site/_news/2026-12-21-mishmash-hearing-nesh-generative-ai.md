@@ -64,23 +64,23 @@ Når modeller trenes på bøker, musikk, bilder, filmer m.m., berøres kunstnern
 
 Noen KI-verktøy er åpent tilgjengelige for allmenn bruk. Samtidig utvikles det stadig nye verktøy spesifikt for forskning, med tanke på å sikre <del>normer om</del> pålitelighet, ansvarlighet og åpenhet.
 
-2\. Innledning – Risiko og forsvarlighet, punkt a) «Forskningens integritet»
+2\. Innledning: Risiko og forsvarlighet, punkt a) «Forskningens integritet»
 
 *Forskningens integritet:* Generativ KI kan <del>bidra til å</del> endre grunnleggende vitenskapelige praksiser som tenkning, skriving, tolkning, analyse <del>og formidling</del><ins>, formidling og skapende praksis</ins>.
 
-3\. Innledning – Risiko og forsvarlighet, nytt punkt f)
+3\. Innledning: Risiko og forsvarlighet, nytt punkt f)
 
 f) <ins><em>Etiske og juridiske vurderinger av treningsdata:</em> For å trene modeller trengs store mengder treningsdata. Det må vurderes hvilke data man bruker ved trening av modeller, og om bruken krever klarering og/eller kompensasjon. Dersom man bruker ferdigtrente modeller, må det vurderes hvordan eierne av dataene som er brukt, er kompensert og kreditert, og eventuelt hvordan personer hvis informasjon er en del av datasettet, er beskyttet.</ins>
 
-4\. Innledning – Relevante ressurser (opphavsrett og åpne lisenser)
+4\. Innledning: Relevante ressurser (opphavsrett og åpne lisenser)
 
 Spørsmål om opphavsrett og immaterielle rettigheter<del>, som</del> kan være regulert i kontrakter med oppdragsgivere, samarbeidspartnere, finansiører eller forlag. <ins>Ved trening av modeller må forskere skille mellom materiale som er vernet uten lisens, materiale med åpen lisens (for eksempel CC BY eller GPL), der vilkårene fortsatt gjelder, og materiale der vernetiden har utløpt. Vilkårene i en åpen lisens, som kravet om kreditering, følger ikke automatisk med i en trent modell.</ins>
 
-5\. Del 1 Forskningens integritet – 1.1 Pålitelighet (fiktive kilder)
+5\. Del 1 Forskningens integritet: 1.1 Pålitelighet (fiktive kilder)
 
 Slike fiktive kilder påvirker ikke nødvendigvis forskningens resultater, slik Granskningsutvalget nylig har påpekt. Men de *kan* også påvirke selve analysen. Her er det også relevante forskjeller mellom ulike fagområder. I humanistisk og samfunnsvitenskapelig forskning er ofte tekster <del>og,</del> historiske kilder<ins>, musikk, bilder og video</ins> både forskningsmateriale og studieobjekt.
 
-6\. Del 1 Forskningens integritet – 1.1 Pålitelighet (systematiske skjevheter)
+6\. Del 1 Forskningens integritet: 1.1 Pålitelighet (systematiske skjevheter)
 
 Forskere må håndtere og korrigere systematiske skjevheter, som kan forekomme i KI-generert kunnskap. Systematiske skjevheter kan skyldes begrensninger i materialet <del>som</del> KI-modeller er trent på<ins>, samt modellens struktur</ins>, noe som kan føre til misvisende fremstillinger av virkeligheten og forsterkning av sosiale stereotypier (*training data bias*).
 
@@ -88,43 +88,43 @@ Forskere må håndtere og korrigere systematiske skjevheter, som kan forekomme i
 
 Skjevheter kan dessuten være <del>intenderte eller programmerte,</del> innebygd i selve algoritmene, <del>for å</del> <ins>enten med vilje eller på grunn av svakheter i verktøyenes utforming. Dette kan</ins> ramme bestemte sårbare eller svakstilte grupper eller fremme bestemte oppfatninger og ideologier <del>(<em>programmed bias</em>)</del><ins>. Skjevheter gjelder også språk og kultur: modeller som er trent mest på engelsk materiale, gjengir norsk, samisk og nordisk kultur dårligere, og KI kan gjøre små kulturer usynlige</ins>.
 
-7\. Del 1 Forskningens integritet – 1.2 Ansvarlighet (begrenset bruk)
+7\. Del 1 Forskningens integritet: 1.2 Ansvarlighet (begrenset bruk)
 
 Forskere må derfor sette seg inn i hvordan ulike KI-verktøy <del>virker</del> <ins>fungerer</ins>. De står selv ansvarlig for <del>den vurderingen som blir gjort</del> <ins>denne vurderingen. En forsker som bruker et verktøy institusjonen har godkjent, innenfor institusjonens retningslinjer, bør anses å ha handlet forsvarlig i valget av verktøy, selv om ansvaret for innholdet fortsatt ligger hos forskeren</ins>. Ansvarlighet innebærer uansett <del>begrenset bruk av KI-verktøy</del> <ins>at bruken er begrunnet, forstått og tilpasset formålet</ins>.
 
-8\. Del 1 Forskningens integritet – 1.2 Ansvarlighet (retningslinjer)
+8\. Del 1 Forskningens integritet: 1.2 Ansvarlighet (retningslinjer)
 
 Dette forutsetter at institusjonene har gode rutiner og retningslinjer for ansvarlig <ins>bruk av KI i forskning, og at de tilbyr relevante verktøy som forskerne kan bruke. I tillegg bør institusjonene ha en formalisert prosedyre for veiledning når forskere har behov for det i forbindelse med</ins> bruk av KI i forskning.
 
-9\. Del 1 Forskningens integritet – 1.3 Åpenhet (nytt avsnitt)
+9\. Del 1 Forskningens integritet: 1.3 Åpenhet (nytt avsnitt)
 
 <ins>Ved bruk av egne modeller bør det oppgis hvilken grunnmodell og versjon som er brukt, om vektene er åpne, hvilke data modellen er trent eller tilpasset på, og hvor den er arkivert. Ved bruk av agenter bør logger over hva agenten har gjort, være tilgjengelige på samme måte som prompt-logger.</ins>
 
-10\. Del 1 Forskningens integritet – 1.4 Institusjonenes ansvar
+10\. Del 1 Forskningens integritet: 1.4 Institusjonenes ansvar
 
 Forskningsinstitusjoner må utvikle egne retningslinjer for ansvarlig bruk av generativ KI i forskning <ins>og kunstnerisk utviklingsarbeid</ins> og sikre at forskerne har tilgang på relevant opplæring og veiledning. De må utvikle plattformer for godkjente og sikre KI-verktøy og ha oversikt over utvikling og bruk av generative KI-systemer i hele organisasjonen<ins>. Når institusjonen tilbyr relevante og oppdaterte verktøy, blir behovet for å bruke usikre verktøy mindre.</ins> Institusjonene må også sikre ansvarlig bruk av generativ KI i ledelse, administrasjon og organisering, i opplæring, utdanning og veiledning, ved vurdering av kandidater, publikasjoner og ansettelser, og med tanke på forskningens bredere samfunnsmessige konsekvenser. <ins>Generativ KI kan støtte administrative oppgaver, men bør ikke brukes til selve de kvalitative vurderingene av kandidater, søknader eller publikasjoner. Også administrativ bruk bør være åpen og dokumentert, med logger og versjonskontroll.</ins>
 
-11\. Del 2 Forskning på mennesker – 2.1 Respekt (nytt avsnitt)
+11\. Del 2 Forskning på mennesker: 2.1 Respekt (nytt avsnitt)
 
 <ins>Når deltakere selv bruker generative KI-verktøy som del av en studie, for eksempel elever, studenter eller lærere i en intervensjon eller workshop, har forskeren ansvar for hvordan verktøyet behandler det de legger inn. Forskeren bør derfor bruke verktøy som institusjonen har godkjent og informere deltakerne om hva som skjer med dataene.</ins>
 
-12\. Del 2 Forskning på mennesker – 2.2 Beskyttelse (nytt avsnitt)
+12\. Del 2 Forskning på mennesker: 2.2 Beskyttelse (nytt avsnitt)
 
 <ins>Forskere må også vurdere juridiske og etiske problemstillinger når de tar i bruk KI-modeller trent på persondata. Samtykke til å bli tatt opp er ikke det samme som samtykke til at opptaket brukes til å trene en modell som kan etterligne deltakerens stemme, ansikt eller bevegelser. Dette bør være et eget punkt i informasjonsskrivet.</ins>
 
-13\. Del 2 Forskning på mennesker – 2.3 Rettferdighet
+13\. Del 2 Forskning på mennesker: 2.3 Rettferdighet
 
 Ved bruk av generativ KI må forskere være oppmerksomme på systematiske skjevheter, identifisere feilaktige fremstillinger og korrigere analysen med forskningsbaserte data og vitenskapelige metoder. <ins>Ved bruk av treningsmateriale eller algoritmer basert på kulturelle uttrykk fra urfolk og nasjonale minoriteter, må bruken ta hensyn til CARE-prinsippene og forankres i de aktuelle gruppene.</ins>
 
-14\. Del 3 Forskning og samfunn – 3.1 Offentlighet (uavhengighet)
+14\. Del 3 Forskning og samfunn: 3.1 Offentlighet (uavhengighet)
 
 Forskere må bidra til å beskytte integriteten i forskningen og i demokratiske institusjoner og prosesser, inkludert prinsippet om maktfordeling, respekt for domstolenes uavhengighet og tilgang til rettferdighet. <ins>Uavhengighet forutsetter et reelt alternativ: forskningsinstitusjonene og den nasjonale infrastrukturen bør tilby modeller med åpne vekter som kjører på maskinvare i Norge.</ins>
 
-15\. Del 3 Forskning og samfunn – 3.4 Institusjonenes ansvar
+15\. Del 3 Forskning og samfunn: 3.4 Institusjonenes ansvar
 
 Bredere spørsmål om risiko for demokrati, offentlighet og rettsstat tilsier at institusjonene bør se arbeidet med ansvarlig bruk av KI i sammenheng med andre rammeverk knyttet til samfunnssikkerhet og ansvarlig internasjonalt samarbeid. <ins>Det er også viktig å ta hensyn til juridiske og etiske problemstillinger knyttet til bruk av opphavsrettsbeskyttet innhold ved trening av modeller.</ins> Bredere spørsmål om risiko for natur, klima og miljø tilsier at institusjonene også bør se arbeidet med ansvarlig bruk av KI i sammenheng med andre rammeverk knyttet til bærekraft.
 
-16\. Litteraturliste – Relevante lover
+16\. Litteraturliste: Relevante lover
 
 - Forskningsetikkloven
 - Personopplysningsloven<ins>, herunder GDPR</ins>
