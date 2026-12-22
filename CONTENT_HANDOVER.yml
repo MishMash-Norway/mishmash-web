@@ -223,7 +223,7 @@ routing:
   - request_type: cpd_course
     source: a row in site/_data/courses.yml and site/education/courses/{slug}/index.md
     public_area: /education/courses/{slug}/
-    special_rule: Use only what the institution has reported. Facts go in the row, prose goes on the page, and the page has a mirror under site/no/.
+    special_rule: Facts go in the row, prose goes on the page, and the page has a mirror under site/no/.
   - request_type: people_import_from_form
     source: the Nettskjema export in temp/, written by the fetcher
     public_area: /people/{slug}/ for each new person
@@ -356,7 +356,7 @@ content_types:
     source_file: site/_data/courses.yml
     page_pattern: site/education/courses/{slug}/index.md and site/no/education/courses/{slug}/index.md
     row_fields:
-      slug: made from the English name, the key that joins the row and its pages
+      slug: made from the English name, the last part of the address of the pages, which joins them to the row
       code: course code, when reported
       title: name in English, translated when the institution gives only the Norwegian one
       title_nb: name in Norwegian, as reported
@@ -376,8 +376,6 @@ content_types:
       permalink: /education/courses/{slug}/ or /no/education/courses/{slug}/
       description: one-sentence listing and link-preview summary
       translation_url: address of the page in the other language
-      custom_css: /assets/css/courses.css
-      course: slug, exactly as in the row
     rules:
       - What the institution has reported is the only source for the row and the page; translating it is fine. Do not fill gaps from the institution's website. Leave the field out and ask the institution.
       - Do not repeat facts from the row in the body; the course layout shows them above it.

@@ -5,16 +5,8 @@
 # institution link until the education work package supplies a direct URL.
 #
 # Rows with `level: cpd` (continuing professional development, EVU in Norwegian)
-# hold only what the institution has reported, and translations of it. Leave out
-# a field the institution has not answered: code, language and year are shown only
-# when they are set. Each row has a page of its own, with these extra fields, read
-# by _includes/course-list.html and course-facts.html:
-#   slug      joins the row and its page, /education/courses/{slug}/
-#   title_nb  the name in Norwegian; title is the English one
-#   year      the year the semester falls in
-#   delivery  online, on_site, sessions or hybrid (labels in translations.yml)
-#   contact   slug of a person in the directory
-#   url       the link to the course that the institution reported
+# are reported by the institutions, and each has a page of its own. Their fields
+# and rules are under content_types.cpd_course in CONTENT_HANDOVER.yml.
 - code: IN3050
   title: Introduction to Artificial Intelligence and Machine Learning
   institution: university-of-oslo

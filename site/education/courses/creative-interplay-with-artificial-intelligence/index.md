@@ -4,8 +4,6 @@ title: Creative Interplay with Artificial Intelligence
 permalink: /education/courses/creative-interplay-with-artificial-intelligence/
 description: "An online CPD course at Western Norway University of Applied Sciences on the interplay between human creativity and artificial intelligence."
 translation_url: /no/education/courses/creative-interplay-with-artificial-intelligence/
-custom_css: /assets/css/courses.css
-course: creative-interplay-with-artificial-intelligence
 ---
 
 ## About the course

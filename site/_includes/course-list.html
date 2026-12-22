@@ -1,13 +1,12 @@
 {% comment %}
   The course directory with its search and level filter, shared by the course
   pages in every language. Courses come from _data/courses.yml and labels from
-  _data/translations.yml. A course with a `slug` has a page of its own, and its
-  title links there.
+  _data/translations.yml. A course with a `slug` has a page of its own below
+  this one, and its title links there.
 {% endcomment %}
 {% assign lang = page.lang | default: 'en' %}
 {% assign tkey = 'translations_' | append: lang %}{% assign t = site.data.translations[lang] | default: site.data[tkey] %}
-{% assign site_language = site.data.languages | where: "code", lang | first %}
-{% assign levels = "bachelor,master,phd,cpd" | split: "," %}
+{% assign levels = site.data.courses | map: "level" | uniq %}
 <div class="course-directory-controls">
   <label for="course-search">{{ t.course_search_label }}</label>
   <input id="course-search" type="search" placeholder="{{ t.course_search_placeholder | escape }}">
@@ -28,13 +27,13 @@
   {% assign course_title = course.title %}
   {% assign credits = course.credits %}
   {% if lang != 'en' %}
-    {% if course.title_nb %}{% assign course_title = course.title_nb %}{% endif %}
+    {% assign course_title = course.title_nb | default: course.title %}
     {% assign credits = course.credits | replace: '.', ',' %}
   {% endif %}
-  {% assign course_search = course.code | append: ' ' | append: course.title | append: ' ' | append: course.title_nb %}
-  {% for tag in course.tags %}{% assign course_search = course_search | append: ' ' | append: tag %}{% endfor %}
+  {% assign course_tags = course.tags | join: ' ' %}
+  {% assign course_search = course.code | append: ' ' | append: course.title | append: ' ' | append: course.title_nb | append: ' ' | append: course_tags %}
   <article class="course-directory-item" data-level="{{ course.level | escape }}" data-search="{{ course_search | downcase | escape }}">
-    <h2>{% if course.slug %}<a href="{{ site_language.prefix | append: '/education/courses/' | append: course.slug | append: '/' | relative_url }}">{{ course_title }}</a>{% else %}{{ course_title }}{% endif %}</h2>
+    <h2>{% if course.slug %}<a href="{{ page.url | append: course.slug | append: '/' | relative_url }}">{{ course_title }}</a>{% else %}{{ course_title }}{% endif %}</h2>
     <p>{% if course.code %}<strong>{{ course.code }}</strong> · {% endif %}{{ t[level_key] }} · {{ credits }} {{ t.course_credits }}{% if course.language %} · {{ t[language_key] | default: course.language }}{% endif %}</p>
     <p>{% if institution %}<a href="{{ institution.url | relative_url }}">{{ institution.name }}</a>{% else %}{{ course.institution }}{% endif %}</p>
     {% if course.work_packages %}<p>{{ course.work_packages | join: ", " }}</p>{% endif %}

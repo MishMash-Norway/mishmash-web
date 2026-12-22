@@ -1,15 +1,14 @@
 {% comment %}
-  The facts of one course, at the top of its own page (layout: course). The
-  page names the course by its slug (`course: ...`) and the facts come from the
-  row in _data/courses.yml, so the course list and the page cannot differ. A
-  fact the institution has not reported is left out.
+  The facts of one course, at the top of its own page (layout: course). They
+  come from the row in _data/courses.yml whose slug is the last part of the
+  page's address. A fact the institution has not reported is left out.
 {% endcomment %}
 {% assign lang = page.lang | default: 'en' %}
 {% assign tkey = 'translations_' | append: lang %}{% assign t = site.data.translations[lang] | default: site.data[tkey] %}
-{% assign course = site.data.courses | where: "slug", page.course | first %}
+{% assign slug = page.url | split: "/" | last %}
+{% assign course = site.data.courses | where: "slug", slug | first %}
 {% if course %}
 {% assign institution = site.directory | where: "type", "institution" | where: "slug", course.institution | first %}
-{% assign contact = nil %}
 {% if course.contact %}{% assign contact = site.directory | where: "type", "person" | where: "slug", course.contact | first %}{% endif %}
 {% assign level_key = 'course_level_' | append: course.level %}
 {% assign level_full_key = level_key | append: '_full' %}
@@ -18,13 +17,13 @@
 {% capture semesters %}{% for semester in course.semesters %}{% assign semester_key = 'course_semester_' | append: semester %}{% unless forloop.first %}, {% endunless %}{{ t[semester_key] }}{% endfor %}{% endcapture %}
 {% assign credits = course.credits %}
 {% if lang != 'en' %}{% assign credits = course.credits | replace: '.', ',' %}{% endif %}
-<section class="course-facts" aria-label="{{ t.course_facts_label }}">
+<section class="meeting-meta course-facts" aria-label="{{ t.course_facts_label }}">
   <dl>
     {% if lang == 'en' and course.title_nb %}<div><dt>{{ t.course_original_title_label }}</dt><dd lang="nb">{{ course.title_nb }}</dd></div>{% endif %}
     <div><dt>{{ t.course_institution_label }}</dt><dd>{% if institution %}<a href="{{ institution.url | relative_url }}">{{ institution.name }}</a>{% else %}{{ course.institution }}{% endif %}</dd></div>
     {% if course.code %}<div><dt>{{ t.course_code_label }}</dt><dd>{{ course.code }}</dd></div>{% endif %}
     <div><dt>{{ t.course_level_label }}</dt><dd>{{ t[level_full_key] | default: t[level_key] }}</dd></div>
-    <div><dt>{{ t.course_credits_label }}</dt><dd>{{ credits }}</dd></div>
+    <div><dt>{{ t.course_credits | capitalize }}</dt><dd>{{ credits }}</dd></div>
     <div><dt>{{ t.course_semester_label }}</dt><dd>{{ semesters | capitalize }}{% if course.year %} {{ course.year }}{% endif %}</dd></div>
     {% if course.delivery %}<div><dt>{{ t.course_delivery_label }}</dt><dd>{{ t[delivery_key] | capitalize }}</dd></div>{% endif %}
     {% if course.language %}<div><dt>{{ t.course_language_label }}</dt><dd>{{ t[language_key] | default: course.language | capitalize }}</dd></div>{% endif %}

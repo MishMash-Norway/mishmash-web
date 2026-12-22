@@ -5,8 +5,6 @@ title: Skapende samspill med kunstig intelligens
 permalink: /no/education/courses/creative-interplay-with-artificial-intelligence/
 description: "Et nettbasert EVU-kurs ved Høgskulen på Vestlandet om samspillet mellom menneskelig kreativitet og kunstig intelligens."
 translation_url: /education/courses/creative-interplay-with-artificial-intelligence/
-custom_css: /assets/css/courses.css
-course: creative-interplay-with-artificial-intelligence
 ---
 
 ## Om kurset

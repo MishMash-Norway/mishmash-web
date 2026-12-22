@@ -5,8 +5,6 @@ title: "Introduksjon til generativ kunstig intelligens: Bilde, video, lyd og mus
 permalink: /no/education/courses/introduction-to-generative-artificial-intelligence/
 description: "Et nettbasert EVU-kurs ved NLA Høgskolen om generativ KI for bilde, video, lyd og musikk."
 translation_url: /education/courses/introduction-to-generative-artificial-intelligence/
-custom_css: /assets/css/courses.css
-course: introduction-to-generative-artificial-intelligence
 ---
 
 ## Om kurset

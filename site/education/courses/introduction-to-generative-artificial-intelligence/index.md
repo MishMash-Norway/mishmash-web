@@ -4,8 +4,6 @@ title: "Introduction to Generative Artificial Intelligence: Image, Video, Audio 
 permalink: /education/courses/introduction-to-generative-artificial-intelligence/
 description: "An online CPD course at NLA University College on generative AI for image, video, audio and music."
 translation_url: /no/education/courses/introduction-to-generative-artificial-intelligence/
-custom_css: /assets/css/courses.css
-course: introduction-to-generative-artificial-intelligence
 ---
 
 ## About the course
