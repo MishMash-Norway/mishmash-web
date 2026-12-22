@@ -33,7 +33,7 @@ MishMash will set up a simple way to track spending so that both the work packag
 
 Anyone who uses work package funds must submit a reimbursement claim through DFØ/Betalmeg. All claims must state clearly which fund the money comes from.
 
-Mark the claim with:
+In the comment field of the claim, please include:
 
 - The purpose of the expense
 - "Work package funds" and the relevant work package
