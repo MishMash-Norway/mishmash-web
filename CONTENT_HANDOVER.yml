@@ -220,6 +220,10 @@ routing:
     source: site/_directory/people/{slug}/index.md
     public_area: /people/{slug}/
     special_rule: Start from site/_directory/people/_template/index.md.
+  - request_type: cpd_course
+    source: a row in site/_data/courses.yml and site/education/courses/{slug}/index.md
+    public_area: /education/courses/{slug}/
+    special_rule: Use only what the institution has reported. Facts go in the row, prose goes on the page, and the page has a mirror under site/no/.
   - request_type: people_import_from_form
     source: the Nettskjema export in temp/, written by the fetcher
     public_area: /people/{slug}/ for each new person
@@ -346,6 +350,44 @@ content_types:
     automation:
       metadata_refresh: python3 scripts/fetch_partner_og_data.py
       caveat: Partner events are entered by hand; the OG refresh only fills title, description and image.
+
+  cpd_course:
+    description: A course in continuing professional development (EVU in Norwegian), reported by the institution that offers it.
+    source_file: site/_data/courses.yml
+    page_pattern: site/education/courses/{slug}/index.md and site/no/education/courses/{slug}/index.md
+    row_fields:
+      slug: made from the English name, the key that joins the row and its pages
+      code: course code, when reported
+      title: name in English, translated when the institution gives only the Norwegian one
+      title_nb: name in Norwegian, as reported
+      institution: institution slug
+      level: cpd
+      credits: number, with a full stop as decimal mark
+      language: English or Norwegian, when reported
+      semesters: list of spring and autumn
+      year: YYYY of the semester, when reported
+      delivery: online, on_site, sessions or hybrid
+      tags: search words for the course list
+      contact: person slug, when the contact person is in the directory
+      url: the link to the course, as reported
+    required_front_matter:
+      layout: course
+      title: the same as title in the row, and title_nb on the Bokmaal page
+      permalink: /education/courses/{slug}/ or /no/education/courses/{slug}/
+      description: one-sentence listing and link-preview summary
+      translation_url: address of the page in the other language
+      custom_css: /assets/css/courses.css
+      course: slug, exactly as in the row
+    rules:
+      - What the institution has reported is the only source for the row and the page; translating it is fine. Do not fill gaps from the institution's website. Leave the field out and ask the institution.
+      - Do not repeat facts from the row in the body; the course layout shows them above it.
+      - Do not publish email addresses; the contact is linked to the directory and the reader is sent to the institution's course page.
+      - Add the Norwegian name to keep in site/_data/nynorsk_glossary.yml, so the Nynorsk pages do not translate it.
+      - A new level, language or delivery needs a label in both languages in site/_data/translations.yml.
+    appears_in:
+      - /education/courses/
+      - /data/courses.json and /data/courses.csv
+      - site search
 
   directory_project:
     source_directory: site/_directory/projects/

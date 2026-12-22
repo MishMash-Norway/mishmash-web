@@ -180,7 +180,7 @@ DATASETS = {
     "events": ("MishMash events, past and upcoming", "CC0", ["the centre"]),
     "terminology": ("MishMash terminology in English, Bokmål and Nynorsk", "CC0", ["the centre"]),
     "terms": ("Everyday vocabulary of the centre in English, Bokmål and Nynorsk, from Termportalen", "Each row keeps its source's licence: UHR's termbase CC BY 4.0, the AI termbase CC0, the centre's own choices CC0", ["UHR", "Termportalen", "the centre"]),
-    "courses": ("Relevant courses at MishMash partner institutions", "The course catalogue is CC0; course facts originate in the DBH open course register", ["DBH", "the education work package"]),
+    "courses": ("Relevant courses at MishMash partner institutions", "The course catalogue is CC0; course facts originate in the DBH open course register, and for continuing professional development (level cpd) in reports from the institutions", ["DBH", "the partner institutions", "the education work package"]),
 }
 
 
@@ -294,6 +294,7 @@ def course_rows(root: Path) -> list[dict]:
         rows.append({
             "code": course.get("code", ""),
             "title": course.get("title", ""),
+            "title_nb": course.get("title_nb", ""),
             "institution": course.get("institution", ""),
             "institution_name": institution.get("name") or course.get("institution", ""),
             "institution_url": SITE_URL + "/institutions/" + course.get("institution", "") + "/",
@@ -301,8 +302,12 @@ def course_rows(root: Path) -> list[dict]:
             "credits": course.get("credits"),
             "language": course.get("language", ""),
             "semesters": course.get("semesters") or [],
+            "year": course.get("year"),
+            "delivery": course.get("delivery", ""),
             "work_packages": course.get("work_packages") or [],
             "tags": course.get("tags") or [],
+            "url": SITE_URL + "/education/courses/" + course["slug"] + "/" if course.get("slug") else "",
+            "course_url": course.get("url", ""),
         })
     return rows
 

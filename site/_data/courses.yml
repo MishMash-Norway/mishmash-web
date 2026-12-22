@@ -1,6 +1,20 @@
-# Curated course candidates from scripts/sync_courses_from_dbh.py.
-# DBH does not provide institution course-page URLs, so every row has an
+# Curated courses for the course directory (/education/courses/).
+#
+# Bachelor, master and PhD rows are candidates from scripts/sync_courses_from_dbh.py.
+# DBH does not provide institution course-page URLs, so those rows have an
 # institution link until the education work package supplies a direct URL.
+#
+# Rows with `level: cpd` (continuing professional development, EVU in Norwegian)
+# hold only what the institution has reported, and translations of it. Leave out
+# a field the institution has not answered: code, language and year are shown only
+# when they are set. Each row has a page of its own, with these extra fields, read
+# by _includes/course-list.html and course-facts.html:
+#   slug      joins the row and its page, /education/courses/{slug}/
+#   title_nb  the name in Norwegian; title is the English one
+#   year      the year the semester falls in
+#   delivery  online, on_site, sessions or hybrid (labels in translations.yml)
+#   contact   slug of a person in the directory
+#   url       the link to the course that the institution reported
 - code: IN3050
   title: Introduction to Artificial Intelligence and Machine Learning
   institution: university-of-oslo
@@ -73,3 +87,26 @@
   semesters: [autumn]
   work_packages: [WP1, WP4, WP5]
   tags: [generative artificial intelligence, creative industries]
+- slug: creative-interplay-with-artificial-intelligence
+  title: Creative Interplay with Artificial Intelligence
+  title_nb: Skapende samspill med kunstig intelligens
+  institution: western-norway-university-of-applied-sciences
+  level: cpd
+  credits: 7.5
+  semesters: [spring]
+  delivery: online
+  tags: [artificial intelligence, creativity]
+  contact: tine-grieg-viig
+  url: https://www.hvl.no/studier/studieprogram/skapende-samspill-med-ki/
+- slug: introduction-to-generative-artificial-intelligence
+  code: GKI801N
+  title: "Introduction to Generative Artificial Intelligence: Image, Video, Audio and Music"
+  title_nb: "Introduksjon til generativ kunstig intelligens: Bilde, video, lyd og musikk"
+  institution: nla-university-college
+  level: cpd
+  credits: 10
+  semesters: [spring]
+  delivery: online
+  tags: [generative artificial intelligence, creativity]
+  contact: clemens-cavallin
+  url: https://www.nla.no/studier/enkeltemne/introduksjon-til-generativ-kunstig-intelligens/emneplan/GKI801N/2025-2026

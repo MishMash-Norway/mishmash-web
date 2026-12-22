@@ -7,3 +7,10 @@
 .course-directory-item { border: 1px solid var(--mm-border, #c8c8c8); padding: 1rem; }
 .course-directory-item h2 { font-size: 1.25rem; margin-top: 0; }
 .course-directory-item[hidden] { display: none; }
+
+/* The facts at the top of a course's own page (_includes/course-facts.html) */
+.course-facts { margin: 0 0 1.5rem; padding: 1rem 1.25rem; border-left: 4px solid var(--mm-purple); background: var(--mm-purple-tint); }
+.course-facts dl { margin: 0; }
+.course-facts dl > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; margin: 0.35rem 0; }
+.course-facts dl dt { flex: 0 0 9rem; margin: 0; font-size: inherit; font-weight: 700; }
+.course-facts dl dd { flex: 1 1 14rem; margin: 0; }
