@@ -48,6 +48,18 @@ search_keywords:
 - Artificial Intelligence
 - Music Technology
 selected_works:
+- title: Resonant Countermoves in Accelerated Education – Resonance in Music Education
+  year: '2026'
+  source: Book chapter
+  group_type: Book chapter
+  url: https://cdforskning.no/cdf/catalog/book/310
+  contributors:
+  - name: Eirik Sørbø
+    role: Creator
+    slug: eirik-sorbo
+    url: /people/eirik-sorbo/
+  - name: Catharina Christophersen
+    role: Creator
 - title: 'AI in the teaching and learning of the arts: Protocol for a scoping review
     (MishMash WP4)'
   year: '2026'

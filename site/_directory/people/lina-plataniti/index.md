@@ -24,7 +24,7 @@ urls:
   institutional_website: ''
   github: ''
   linkedin: ''
-  orcid: ''
+  orcid: https://orcid.org/0009-0000-8861-9462
   nva: https://nva.sikt.no/research-profile/1513577
   youtube: ''
   mastodon: ''
