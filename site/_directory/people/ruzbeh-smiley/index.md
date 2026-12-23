@@ -59,6 +59,16 @@ search_keywords:
 - Sound
 - Music
 selected_works:
+- title: Makhoola- Nemikaham 2026
+  year: '2026'
+  source: Music performance
+  group_type: Music performance
+  url: https://open.spotify.com/album/3MDtPlr3ctRWw9DGirS8Wr?si=rn10BIMrRTyUn9xCVYdMzw
+  contributors:
+  - name: Ruzbeh Smiley
+    role: Composer
+    slug: ruzbeh-smiley
+    url: /people/ruzbeh-smiley/
 - title: Drum Recording, Mixing, and Mastering a single track "Frozen Constellations"
     by Suseternity(2024)
   year: '2024'
@@ -137,15 +147,6 @@ selected_works:
     url: /people/ruzbeh-smiley/
 - title: Live At Niavaran Palace, Tehran, Iran "3 noghte band"(2017).
   year: '2017'
-  source: Music performance
-  group_type: Music performance
-  contributors:
-  - name: Ruzbeh Smiley
-    role: Artist
-    slug: ruzbeh-smiley
-    url: /people/ruzbeh-smiley/
-- title: Live At Niavaran Palace, Tehran,Iran 3 noghte band
-  year: '2016'
   source: Music performance
   group_type: Music performance
   contributors:
