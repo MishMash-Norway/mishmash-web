@@ -68,6 +68,22 @@ search_keywords:
 - Listening
 - Contemporary Art
 selected_works:
+- title: Pool IV
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.37522/752dhh55
+  contributors:
+  - name: Elizabeth Jane Walling
+    role: Creator
+  - name: Trond Lossius
+    role: Creator
+    slug: trond-lossius
+    url: /people/trond-lossius/
+  - name: Therese Næss Diesen
+    role: Creator
+  - name: Anna Ulrikke Andersen
+    role: Creator
 - title: An Architecture of Chronic Illness
   year: '2026'
   source: Exhibition
@@ -207,20 +223,6 @@ selected_works:
     role: RoleOther
   - name: Trond Lossius
     role: RoleOther
-    slug: trond-lossius
-    url: /people/trond-lossius/
-- title: 'Whalesound 1: Humpback Whale Meditation Session'
-  year: '2025'
-  source: Music performance
-  group_type: Music performance
-  url: https://luma.com/dp73kjej
-  contributors:
-  - name: David Rothenberg
-    role: Composer
-  - name: Bjarne Kvinnsland
-    role: Composer
-  - name: Trond Lossius
-    role: Composer
     slug: trond-lossius
     url: /people/trond-lossius/
 source_mentions: []

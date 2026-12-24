@@ -10,35 +10,35 @@
     </rdf:Description>
   </rdf:RDF>
 </metadata>
-  <title>MishMash bubbles, 2026-12-23 edition</title>
-  <desc>Generated automatically on 2026-12-23 from site activity: 304 research results registered and 10 events in the next 90 days (one small bubble each). See mishmash.no/about/ai-colophon/ for how this site uses generative tools.</desc>
+  <title>MishMash bubbles, 2026-12-24 edition</title>
+  <desc>Generated automatically on 2026-12-24 from site activity: 304 research results registered and 10 events in the next 90 days (one small bubble each). See mishmash.no/about/ai-colophon/ for how this site uses generative tools.</desc>
 
-  <circle cx="31.9" cy="151.8" r="7.2" fill="#B8A1F4" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
-  <circle cx="393.5" cy="168.5" r="6.9" fill="#B8A1F4" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
-  <circle cx="46.1" cy="134.8" r="10.9" fill="#B2F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
-  <circle cx="399.7" cy="168.1" r="6.9" fill="#B2F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
-  <circle cx="131.1" cy="60.0" r="10.2" fill="#B8A1F4" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
-  <circle cx="96.0" cy="60.3" r="7.7" fill="#B2F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
-  <circle cx="39.8" cy="199.3" r="8.0" fill="#B8A1F4" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
-  <circle cx="36.5" cy="146.1" r="5.7" fill="#B2F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
-  <circle cx="127.4" cy="60.0" r="8.6" fill="#B2F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
-  <circle cx="108.8" cy="260.0" r="5.4" fill="#B8A1F4" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
+  <circle cx="115.6" cy="60.0" r="7.2" fill="#D0F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
+  <circle cx="291.6" cy="260.0" r="9.7" fill="#D0F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
+  <circle cx="26.2" cy="141.7" r="6.0" fill="#D0F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
+  <circle cx="340.9" cy="249.7" r="6.5" fill="#D0F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
+  <circle cx="40.6" cy="159.0" r="8.3" fill="#D0F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
+  <circle cx="363.8" cy="219.6" r="7.6" fill="#D0F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
+  <circle cx="76.4" cy="239.3" r="10.0" fill="#A1ACF4" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
+  <circle cx="26.4" cy="167.5" r="8.3" fill="#D0F7AE" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
+  <circle cx="34.6" cy="133.6" r="4.4" fill="#A1ACF4" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
+  <circle cx="94.0" cy="254.3" r="4.5" fill="#A1ACF4" fill-opacity="0.55" stroke="#777" stroke-width="0.5"/>
 
   <!-- Left circle: Humans -->
-  <circle cx="152.7" cy="159.5" r="107.2" fill="#B8A1F4" stroke="#777" stroke-width="1"/>
+  <circle cx="150.3" cy="153.6" r="103.6" fill="#A1ACF4" stroke="#777" stroke-width="1"/>
   <!-- Right circle: Machines -->
-  <circle cx="276.8" cy="152.4" r="113.2" fill="#B2F7AE" stroke="#777" stroke-width="1"/>
+  <circle cx="273.6" cy="164.0" r="113.7" fill="#D0F7AE" stroke="#777" stroke-width="1"/>
   <!-- Overlap -->
   <defs>
     <clipPath id="clip-left" clipPathUnits="userSpaceOnUse">
-      <circle cx="152.7" cy="159.5" r="107.2"/>
+      <circle cx="150.3" cy="153.6" r="103.6"/>
     </clipPath>
   </defs>
-  <circle cx="276.8" cy="152.4" r="113.2" fill="#373644" clip-path="url(#clip-left)"/>
+  <circle cx="273.6" cy="164.0" r="113.7" fill="#363744" clip-path="url(#clip-left)"/>
 
   <text x="210" y="35" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#333">Science</text>
   <text x="210" y="305" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#333">Art</text>
-  <text x="115" y="166" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#333">Humans</text>
-  <text x="316" y="159" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#333">Machines</text>
-  <text x="215" y="163" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#fff">MishMash</text>
+  <text x="114" y="161" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#333">Humans</text>
+  <text x="313" y="171" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#333">Machines</text>
+  <text x="212" y="166" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#fff">MishMash</text>
 </svg>

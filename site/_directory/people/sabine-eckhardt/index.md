@@ -26,6 +26,12 @@ aliases: []
 tags: []
 search_keywords: []
 selected_works:
+- title: The diverse virosphere and virus-host interactions of cloud water from the
+    Cape Verde Islands
+  year: '2026'
+  source: Other
+  group_type: Other
+  url: https://doi.org/10.1093/ismeco/ycag385
 - title: Vertically stratified long-range transport of biomass-burning aerosol over
     Reunion Island during September 2017
   year: '2026'
@@ -79,12 +85,6 @@ selected_works:
   source: Preprint
   group_type: Preprint
   url: https://doi.org/10.64898/2026.05.18.725630
-- title: Characterization and applications of multi-decadal black carbon observations
-    at a Mediterranean mountain site
-  year: '2026'
-  source: Preprint
-  group_type: Preprint
-  url: https://doi.org/10.5194/essd-2026-211
 source_mentions: []
 summary: null
 published: true
