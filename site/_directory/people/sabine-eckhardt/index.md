@@ -29,8 +29,8 @@ selected_works:
 - title: The diverse virosphere and virus-host interactions of cloud water from the
     Cape Verde Islands
   year: '2026'
-  source: Other
-  group_type: Other
+  source: Journal article
+  group_type: Journal article
   url: https://doi.org/10.1093/ismeco/ycag385
 - title: Vertically stratified long-range transport of biomass-burning aerosol over
     Reunion Island during September 2017
