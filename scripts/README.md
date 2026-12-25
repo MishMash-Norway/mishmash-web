@@ -536,4 +536,6 @@ The keywords only propose: many relevant courses do not name AI or the
 creative field in their title, and many AI courses are about finance or
 security. The education work package decides what goes in. Curated rows live
 in `site/_data/courses.yml`; `build_open_data.py` exports them as
-`/data/courses.json` and `/data/courses.csv`.
+`/data/courses.json` and `/data/courses.csv`. Courses in continuing professional
+development (`level: cpd`) do not come from DBH: the institutions report them,
+and each has a page of its own under `site/education/courses/`.

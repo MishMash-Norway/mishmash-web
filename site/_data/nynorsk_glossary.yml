@@ -25,6 +25,10 @@ keep:
   - Zoom
   - rosa
   - Rosa
+  # Course names, as the institutions write them.
+  - Skapende samspill med kunstig intelligens
+  - "Introduksjon til generativ kunstig intelligens: Bilde, video, lyd og musikk"
+  - Deep Fakes
 replace:
   # The e-infinitive variant turns a Bokmål imperative into an infinitive.
   "Søke gjennom [skjemaet": "Søk gjennom [skjemaet"

@@ -247,6 +247,30 @@ body {
   margin: 0.25rem 0;
 }
 
+/* Course pages (_layouts/course.html), in the same box as the meetings */
+.course-facts dl {
+  margin: 0;
+}
+
+.course-facts dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.75rem;
+  margin: 0.35rem 0;
+}
+
+.course-facts dl dt {
+  flex: 0 0 9rem;
+  margin: 0;
+  font-size: inherit;
+}
+
+.course-facts dl dd {
+  flex: 1 1 14rem;
+  margin: 0;
+}
+
 /* Notice on automatically translated Nynorsk pages (nynorsk-note.html) */
 .nynorsk-note {
   margin: 0 0 1.5rem;

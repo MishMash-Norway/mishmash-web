@@ -1,0 +1,67 @@
+{% comment %}
+  The course directory with its search and level filter, shared by the course
+  pages in every language. Courses come from _data/courses.yml and labels from
+  _data/translations.yml. A course with a `slug` has a page of its own below
+  this one, and its title links there.
+{% endcomment %}
+{% assign lang = page.lang | default: 'en' %}
+{% assign tkey = 'translations_' | append: lang %}{% assign t = site.data.translations[lang] | default: site.data[tkey] %}
+{% assign levels = site.data.courses | map: "level" | uniq %}
+<div class="course-directory-controls">
+  <label for="course-search">{{ t.course_search_label }}</label>
+  <input id="course-search" type="search" placeholder="{{ t.course_search_placeholder | escape }}">
+  <label for="course-level">{{ t.course_level_label }}</label>
+  <select id="course-level">
+    <option value="">{{ t.course_level_all }}</option>
+    {% for level in levels %}{% assign level_key = 'course_level_' | append: level %}
+    <option value="{{ level }}">{{ t[level_key] }}</option>
+    {% endfor %}
+  </select>
+</div>
+
+<div class="course-directory" id="course-directory">
+{% for course in site.data.courses %}
+  {% assign institution = site.directory | where: "type", "institution" | where: "slug", course.institution | first %}
+  {% assign level_key = 'course_level_' | append: course.level %}
+  {% assign language_key = course.language | downcase | prepend: 'course_language_' %}
+  {% assign course_title = course.title %}
+  {% assign credits = course.credits %}
+  {% if lang != 'en' %}
+    {% assign course_title = course.title_nb | default: course.title %}
+    {% assign credits = course.credits | replace: '.', ',' %}
+  {% endif %}
+  {% assign course_tags = course.tags | join: ' ' %}
+  {% assign course_search = course.code | append: ' ' | append: course.title | append: ' ' | append: course.title_nb | append: ' ' | append: course_tags %}
+  <article class="course-directory-item" data-level="{{ course.level | escape }}" data-search="{{ course_search | downcase | escape }}">
+    <h2>{% if course.slug %}<a href="{{ page.url | append: course.slug | append: '/' | relative_url }}">{{ course_title }}</a>{% else %}{{ course_title }}{% endif %}</h2>
+    <p>{% if course.code %}<strong>{{ course.code }}</strong> · {% endif %}{{ t[level_key] }} · {{ credits }} {{ t.course_credits }}{% if course.language %} · {{ t[language_key] | default: course.language }}{% endif %}</p>
+    <p>{% if institution %}<a href="{{ institution.url | relative_url }}">{{ institution.name }}</a>{% else %}{{ course.institution }}{% endif %}</p>
+    {% if course.work_packages %}<p>{{ course.work_packages | join: ", " }}</p>{% endif %}
+  </article>
+{% endfor %}
+</div>
+
+<p id="course-empty" hidden>{{ t.course_empty }}</p>
+
+<script>
+(function () {
+  var search = document.getElementById('course-search');
+  var level = document.getElementById('course-level');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.course-directory-item'));
+  var empty = document.getElementById('course-empty');
+  function filterCourses() {
+    var query = search.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function (item) {
+      var levelMatch = !level.value || item.dataset.level === level.value;
+      var searchMatch = !query || item.dataset.search.indexOf(query) !== -1;
+      var visible = levelMatch && searchMatch;
+      item.hidden = !visible;
+      if (visible) shown += 1;
+    });
+    empty.hidden = shown !== 0;
+  }
+  search.addEventListener('input', filterCourses);
+  level.addEventListener('change', filterCourses);
+})();
+</script>
