@@ -23,18 +23,8 @@ urls:
   wikidata: https://www.wikidata.org/wiki/Q115326400
   bluesky: https://bsky.app/profile/marcovanoppen.be
 aliases: []
-tags:
-- Marco Vanoppen Is a Belgium-Based Musician
-- Sound Artist
-- Author
-- Free Improvisation
-- And Critical Writing
-search_keywords:
-- Marco Vanoppen Is a Belgium-Based Musician
-- Sound Artist
-- Author
-- Free Improvisation
-- And Critical Writing
+tags: []
+search_keywords: []
 selected_works:
 - title: 'Brötzmann''s Untamed Graphics: The urgent, untamed graphic design of a free
     jazz icon.'
