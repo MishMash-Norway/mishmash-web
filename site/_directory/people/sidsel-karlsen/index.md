@@ -186,7 +186,12 @@ selected_works:
     url: /people/sidsel-karlsen/
 source_mentions:
 - about/organisation/wp-leaders/index.md
-summary: ''
+summary: Sidsel Karlsen is an internationally recognised scholar and professor of
+  music education at the Norwegian Academy of Music. She is also a docent at the University
+  of the Arts Helsinki and has previously worked as a professor of music education
+  and general education at the University of Inland Norway. Karlsen has conducted
+  research within the field of music education for over 20 years and has covered a
+  broad range of topics, often with various forms of diversity as the axis of interest.
 wps:
 - WP2
 - WP4
