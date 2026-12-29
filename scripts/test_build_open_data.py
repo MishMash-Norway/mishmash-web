@@ -100,6 +100,29 @@ class RowTests(unittest.TestCase):
             self.assertEqual(rows[0]["institution"], "university-of-oslo")
             self.assertEqual(rows[0]["institution_url"], "https://mishmash.no/institutions/university-of-oslo/")
             self.assertEqual(rows[0]["semesters"], ["autumn", "spring"])
+            self.assertEqual(rows[0]["url"], "")
+
+    def test_cpd_course_row_carries_its_page_and_course_url(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d); make_site(root)
+            (root / "_data").mkdir(exist_ok=True)
+            (root / "_data" / "courses.yml").write_text("""- slug: creative-interplay
+  title: Creative Interplay
+  title_nb: Skapende samspill
+  institution: university-of-oslo
+  level: cpd
+  credits: 7.5
+  semesters: [spring]
+  delivery: online
+  url: https://example.org/course
+""", encoding="utf-8")
+            row = b.course_rows(root)[0]
+            self.assertEqual(row["level"], "cpd")
+            self.assertEqual(row["title_nb"], "Skapende samspill")
+            self.assertEqual(row["url"], "https://mishmash.no/education/courses/creative-interplay/")
+            self.assertEqual(row["course_url"], "https://example.org/course")
+            self.assertEqual((row["code"], row["language"], row["year"]), ("", "", None))
+            self.assertEqual(row["work_packages"], [])
 
     def test_flatten_for_csv(self):
         flat = b.flatten({"slug": "a", "institutions": ["x", "y"], "identifiers": {"orcid": "o"}})
