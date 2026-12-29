@@ -10,6 +10,10 @@ institution: sintef
 institutions:
 - sintef
 projects: []
+other_projects:
+- title: SECASSURED
+  url: https://nva.sikt.no/projects/2783712
+  nva_id: '2783712'
 roles:
 - Member
 urls:
@@ -37,6 +41,31 @@ search_keywords:
 - Artificial Intelligence
 - Natural Language Generation
 selected_works:
+- title: An Agent-driven Digital Twin Architecture for Secure Operations in Critical
+    Infrastructures
+  year: '2026'
+  source: Book chapter
+  group_type: Book chapter
+  url: https://doi.org/10.1109/cloudcom71355.2026.00014
+  contributors:
+  - name: Adela Nedisan Videsjorden
+    role: Creator
+  - name: Phu Hong Nguyen
+    role: Creator
+  - name: Karthik Shivashankar
+    role: Creator
+    slug: karthik-shivashankar
+    url: /people/karthik-shivashankar/
+  - name: Hong-Linh Truong
+    role: Creator
+  - name: Hong-Tri Nguyen
+    role: Creator
+  - name: Manh-Dung Nguyen
+    role: Creator
+  - name: Eider Iturbe
+    role: Creator
+  - name: Angel Rego
+    role: Creator
 - title: 'Refactoring architectural smells with large language models: an exploratory
     study on cyclic dependencies'
   year: '2026'
@@ -168,23 +197,6 @@ selected_works:
     slug: karthik-shivashankar
     url: /people/karthik-shivashankar/
   - name: Ghadi al Hajj
-    role: Creator
-  - name: Antonio Martini
-    role: Creator
-- title: 'BEACon-TD: Classifying Technical Debt and its types across diverse software
-    projects issues using transformers'
-  year: '2025'
-  source: Journal article
-  group_type: Journal article
-  url: https://doi.org/10.1016/j.jss.2025.112435
-  contributors:
-  - name: Karthik Shivashankar
-    role: Creator
-    slug: karthik-shivashankar
-    url: /people/karthik-shivashankar/
-  - name: Mili Orucevic
-    role: Creator
-  - name: Maren Maritsdatter Kruke
     role: Creator
   - name: Antonio Martini
     role: Creator
