@@ -1,6 +1,7 @@
 /* Winter season: snowflakes fall from the header wordmark when a reader
-   hovers over it, focuses it or touches it. Active from 1 December to
-   6 January (or with ?snow=1 in the address, for testing). Readers who prefer
+   hovers over it, focuses it or touches it. Active from 2 December to
+   28 December and 2 January to 6 January (or with ?snow=1 in the address,
+   for testing). The New Year period uses its separate animation. Readers who prefer
    reduced motion see nothing. The flakes are decoration: aria-hidden, no
    pointer events, removed when they land. */
 (function () {
@@ -8,7 +9,8 @@
   var link = document.querySelector('.mm-wordmark');
   if (!link || !Element.prototype.animate || !window.matchMedia) { return; }
   var now = new Date(), m = now.getMonth(), d = now.getDate();
-  var season = (m === 11) || (m === 0 && d <= 6);
+  var winter = (m === 11 && d >= 2 && d <= 28) || (m === 0 && d >= 2 && d <= 6);
+  var season = winter;
   if (!season && !/[?&]snow=1\b/.test(location.search)) { return; }
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
 
