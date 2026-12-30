@@ -48,6 +48,18 @@ search_keywords:
 - Digital Humanities
 - Tradition
 selected_works:
+- title: How About a Game of Sáhkku? How a Digitised Archive Empowers Treasure Hunting
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.5617/dhnbpub.14153
+  contributors:
+  - name: Therese Foldvik
+    role: Creator
+  - name: Ida Tolgensbakk
+    role: Creator
+    slug: ida-tolgensbakk
+    url: /people/ida-tolgensbakk/
 - title: 'Juletrefest: A Norwegian Christmas Party. Reflections on the Fixed and the
     Flexible in Living Tradition'
   year: '2026'
@@ -154,23 +166,6 @@ selected_works:
     role: Creator
     slug: ida-tolgensbakk
     url: /people/ida-tolgensbakk/
-- title: 'A Frame Within a Frame within a Frame within...: Concluding Essay'
-  year: '2025'
-  source: Book chapter
-  group_type: Book chapter
-  contributors:
-  - name: Audun Kjus
-    role: Creator
-  - name: Simon Poole
-    role: Creator
-  - name: Ida Tolgensbakk
-    role: Creator
-    slug: ida-tolgensbakk
-    url: /people/ida-tolgensbakk/
-  - name: Jakob Löfgren
-    role: Creator
-  - name: Clíona O'Carroll
-    role: Creator
 source_mentions: []
 summary: null
 layout: person

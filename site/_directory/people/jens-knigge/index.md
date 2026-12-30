@@ -58,6 +58,23 @@ search_keywords:
 - Music Education
 - Music Didaktik
 selected_works:
+- title: 'Musical Practice in Early Childhood Education in Norway: The Significance
+    of Teachers’ Background, Beliefs, and Attitudes'
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.1177/02557614261518946
+  contributors:
+  - name: Liv Anna Hagen
+    role: Creator
+  - name: Jens Knigge
+    role: Creator
+    slug: jens-knigge
+    url: /people/jens-knigge/
+  - name: Tove Lafton
+    role: Creator
+  - name: Elise Torsnes
+    role: Creator
 - title: Hva påvirker sangrepertoaret i barnehagen? Resultater fra en nasjonal spørreundersøkelse
   year: '2026'
   source: Journal article
@@ -114,7 +131,7 @@ selected_works:
   year: '2026'
   source: Book chapter
   group_type: Book chapter
-  url: https://teacher-academy-music.eu/wp-content/uploads/2026/09/HE0080_EAS15_Gesamtversion_20260910.pdf
+  url: https://doi.org/10.25656/01:36787
   contributors:
   - name: Jens Knigge
     role: Creator
@@ -126,7 +143,7 @@ selected_works:
   year: '2026'
   source: Book chapter
   group_type: Book chapter
-  url: https://teacher-academy-music.eu/wp-content/uploads/2026/09/HE0082_EAS17_Gesamtversion_20260911.pdf
+  url: https://doi.org/10.25656/01:36798
   contributors:
   - name: Angeliki Triantafyllaki
     role: Creator
@@ -139,7 +156,7 @@ selected_works:
   year: '2026'
   source: Book chapter
   group_type: Book chapter
-  url: https://teacher-academy-music.eu/wp-content/uploads/2026/09/HE0082_EAS17_Gesamtversion_20260911.pdf
+  url: https://doi.org/10.25656/01:36799
   contributors:
   - name: Jens Knigge
     role: Creator
@@ -207,17 +224,6 @@ selected_works:
     role: Creator
   - name: Claudia Steinbrink
     role: Creator
-- title: Kompetenz und Expertise
-  year: '2026'
-  source: Book chapter
-  group_type: Book chapter
-  contributors:
-  - name: Johannes Hasselhorn
-    role: Creator
-  - name: Jens Knigge
-    role: Creator
-    slug: jens-knigge
-    url: /people/jens-knigge/
 source_mentions: []
 summary: ''
 layout: person

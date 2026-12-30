@@ -37,6 +37,12 @@ search_keywords:
 - Researcher
 - Performer-Controlled Interactive Audio Processing
 selected_works:
+- title: 'Sonic textiles and somatic listening: Interdisciplinary frictions between
+    fashion, music, costume and performance'
+  year: '2026'
+  source: Journal article
+  group_type: Journal article
+  url: https://doi.org/10.1386/jdsp_00171_1
 - title: 'The Performer-Composer: Dual Identities in New Music, Volume 1'
   year: '2026'
   source: Book
