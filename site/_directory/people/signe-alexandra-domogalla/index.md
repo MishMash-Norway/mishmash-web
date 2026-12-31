@@ -11,9 +11,6 @@ institutions:
 - kristiania-university-college
 projects: []
 other_projects:
-- title: FactArt – Samfunnet ser
-  url: https://nva.sikt.no/projects/2595371
-  nva_id: '2595371'
 - title: One Breath - One Sea
   url: https://nva.sikt.no/projects/2735625
   nva_id: '2735625'

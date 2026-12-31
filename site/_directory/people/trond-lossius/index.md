@@ -20,10 +20,6 @@ nva_affiliations:
   institution: university-of-inland-norway
 projects: []
 other_projects:
-- title: 'A portal to new worlds of sound: Artistic research into 3D audio in extended
-    reality (XR)'
-  url: https://nva.sikt.no/projects/2731892
-  nva_id: '2731892'
 - title: 'An Architecture of Chronic Illness: A Critical Exploration of Norwegian
     Buildings and Bodies from Post-War to Post-Pandemic'
   url: https://nva.sikt.no/projects/2732225

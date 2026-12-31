@@ -1,4 +1,5 @@
 ---
+layout: person
 type: person
 slug: pedro-lucas
 name: Pedro Lucas

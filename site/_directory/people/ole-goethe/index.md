@@ -1,20 +1,18 @@
 ---
+layout: person
 type: person
 slug: ole-goethe
 name: Ole Goethe
 title: Ole Goethe
 position: Senior lecturer
-department: Faculty of Social Sciences
+department: Faculty of Film, TV and Games
 image: /assets/images/portraits/Ole_Goethe_NORD.jpg
-institution: nord-university
+institution: university-of-inland-norway
 institutions:
 - kristiania-university-college
 - nord-university
 - university-of-inland-norway
 nva_affiliations:
-- role: Senior lecturer
-  unit: Faculty of Social Sciences
-  institution: nord-university
 - role: Senior lecturer
   unit: Faculty of Film, TV and Games
   institution: university-of-inland-norway
